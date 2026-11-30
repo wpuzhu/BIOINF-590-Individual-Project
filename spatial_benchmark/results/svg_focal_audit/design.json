@@ -1,0 +1,11 @@
+{
+  "seed_start": 7100,
+  "replicates": 8,
+  "pilot_draws": 32,
+  "null_draws": 199,
+  "neighborhoods": [
+    6,
+    8,
+    24
+  ]
+}

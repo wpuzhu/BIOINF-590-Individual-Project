@@ -1,0 +1,7 @@
+method,overlap,k,eligible
+Moran log,87,100,953
+75/25 ensemble,75,100,953
+Adjusted Moran,82,100,953
+Adjusted focal,36,100,953
+Adjusted joint,76,100,953
+Refit Moran,89,100,953

@@ -1,0 +1,9 @@
+{
+  "seed_start": 5100,
+  "replicates": 6,
+  "null_draws": 79,
+  "pilot_draws": 24,
+  "real": false,
+  "refit": true,
+  "refit_null_draws": 199
+}

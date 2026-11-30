@@ -131,7 +131,7 @@ def to_context(adata, label_col=None, min_spot_frac=0.05, max_genes=6000, n_clus
     keep = np.ones(adata.n_obs, bool)
     labels = None
     if label_col is not None:
-        lab = adata.obs[label_col].astype(str).values
+        lab = adata.obs[label_col].astype("string").fillna("nan").to_numpy(dtype=str)
         if drop_unlabelled:
             keep &= ~np.isin(lab, ["nan", "NA", "None", ""])
         labels = lab

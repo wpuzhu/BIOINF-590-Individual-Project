@@ -1,0 +1,10 @@
+{
+ "methods": [
+  "kmeans_pca",
+  "gmm_pca",
+  "kmeans_smooth",
+  "ward_spatial",
+  "spectral_spatial"
+ ],
+ "log": []
+}

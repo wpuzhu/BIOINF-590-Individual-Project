@@ -1,0 +1,6 @@
+approach,n_called,overlap_with_intersection,known_markers_present,known_markers_recovered
+global intersection_rescued,2958,1.0,18,18
+global acat,4887,0.6052793124616329,18,18
+Castl-like Cauchy+BY,3914,0.7141032192130813,18,18
+Castl-like NC-FDP,0,0.0,18,0
+Castl-like rank,600,1.0,18,17

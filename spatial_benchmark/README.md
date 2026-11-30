@@ -31,4 +31,12 @@ python scripts/make_combined_figures.py results/combined
 python scripts/run_real.py --config configs/real_quick.json             # real data (needs anndata, scanpy, huggingface_hub)
 ```
 
-The simulation needs Python only. For the real-data runner, install anndata, scanpy and huggingface_hub in the same environment. GPU profiles also use optional domain packages. See the [Colab runner](https://colab.research.google.com/github/wpuzhu/BIOINF-590-Individual-Project/blob/spatial-svg-benchmark/spatial_benchmark/notebooks/colab_spatial_svg_benchmark.ipynb).
+The simulation needs Python only. For the real-data runner, install anndata, scanpy and huggingface_hub in the same environment. GPU profiles also use optional domain packages. In the [Colab runner](https://colab.research.google.com/github/wpuzhu/BIOINF-590-Individual-Project/blob/main/spatial_benchmark/notebooks/colab_spatial_svg_benchmark.ipynb), select a GPU runtime and set `PROFILE = "gpu_quick"` for the two-section pilot. On a configured CUDA host, run this command from `spatial_benchmark`.
+
+```bash
+python scripts/run_real.py --config configs/real_gpu_quick.json --require-cuda
+```
+
+For a matched comparison with the CPU arm, put the two input files documented in the [CPU run provenance](results/dlpfc_cpu_comparator/provenance.json) in the `data/` directory before starting the GPU profile. Use a fresh output directory if reusing a path from a different profile. A completed CUDA run requires a checkpoint for each requested sample. Inspect each sample's log for any failures in downstream perturbation runs.
+
+With dependencies installed and those two files cached, the CPU comparator also runs offline. Set `cache_dir` to `data` in a copy of the [saved CPU configuration](results/dlpfc_cpu_comparator/config.json), then pass it to `run_real.py --config` with a separate `--out` directory.

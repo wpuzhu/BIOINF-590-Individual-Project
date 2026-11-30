@@ -1,0 +1,7 @@
+{
+  "seed_start": 3100,
+  "replicates": 8,
+  "null_draws": 79,
+  "pilot_draws": 24,
+  "real": true
+}

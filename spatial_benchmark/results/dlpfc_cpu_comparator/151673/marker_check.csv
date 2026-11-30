@@ -1,0 +1,11 @@
+gene,expected_layer,pi,selected,modal_layer,matches
+AQP4,L1,1.0,True,WM,False
+GFAP,L1,1.0,True,WM,False
+HPCAL1,L2,1.0,True,L3,False
+CUX2,L2/3,0.9,True,L3,True
+RORB,L4,0.9,True,L5,False
+PCP4,L5,1.0,True,L5,True
+KRT17,L6,1.0,True,WM,False
+MOBP,WM,1.0,True,WM,True
+MBP,WM,1.0,True,WM,True
+PLP1,WM,1.0,True,WM,True

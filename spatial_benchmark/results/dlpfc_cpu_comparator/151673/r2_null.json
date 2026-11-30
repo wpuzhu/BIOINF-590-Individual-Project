@@ -1,0 +1,14 @@
+{
+ "paper rule, same data (strict)": 0,
+ "paper rule, same data (liberal)": 131,
+ "v2 rule, same data": 0,
+ "v2 rule, count split": 0,
+ "v2 rule, count split + spatial gate": 0,
+ "v1 stability (liberal rule, same data)": 51,
+ "SplitStab strict (v2)": 0,
+ "SplitStab combined (proposed)": 0,
+ "global ACAT split + stability": 719,
+ "n_genes": 6000,
+ "global ACAT (BH<0.05)": 3216,
+ "global intersection": 320
+}

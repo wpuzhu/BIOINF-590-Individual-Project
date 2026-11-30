@@ -1,0 +1,18 @@
+{
+ "sample": "151673",
+ "source": "local:/tmp/bioinf590-nov27-data/DLPFC_151673.h5ad",
+ "k": 7,
+ "count_source": "X",
+ "label_col": "truth",
+ "n_spots": 3611,
+ "n_genes": 6000,
+ "label_names": [
+  "Layer_1",
+  "Layer_2",
+  "Layer_3",
+  "Layer_4",
+  "Layer_5",
+  "Layer_6",
+  "WM"
+ ]
+}

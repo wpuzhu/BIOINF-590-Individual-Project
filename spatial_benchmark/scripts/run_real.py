@@ -64,6 +64,11 @@ def run_sample(sample, cfg, methods, out):
 
     # R1: domains
     rows, members, ens, scores = R.r1_domains(ctx, k, methods, cfg.get("n_reps", 3), seed, log)
+    if cfg.get("require_cuda"):
+        incomplete = [name for name in cfg["gpu_methods"]
+                      if len(members.get(name, [])) != cfg.get("n_reps", 3)]
+        if incomplete:
+            raise RuntimeError(f"Requested methods did not complete R1: {incomplete}. {log}")
     pd.DataFrame(rows).to_csv(d / "r1_domains.csv", index=False)
     jdump({m: {kk: float(v) for kk, v in sc.items()} for m, sc in scores.items()}, d / "method_scores.json")
     np.savez_compressed(d / "domain_labels.npz", truth=ctx.extra["labels"], coords=ctx.coords,
@@ -132,6 +137,7 @@ def run_sample(sample, cfg, methods, out):
         say(sample, "R5 perturbations")
         pd.DataFrame(R.r5_perturb(ctx, k, svg_methods, lists, max(4, B // 2), seed + 5, log=log)).to_csv(d / "r5_perturb.csv", index=False)
     jdump(log, d / "log.json")
+    (d / "error.json").unlink(missing_ok=True)
     jdump({"finished": time.strftime("%Y-%m-%d %H:%M:%S")}, done)
     say(sample, "done")
 
@@ -153,20 +159,41 @@ def run_pairs(cfg, out, key="pairs", fname="r4_replication.csv"):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--config", required=True); ap.add_argument("--out")
     ap.add_argument("--samples", help="comma-separated override")
+    ap.add_argument("--require-cuda", action="store_true",
+                    help="Require CUDA and successful domain labels from every configured GPU-profile method")
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text())
+    cfg["require_cuda"] = args.require_cuda
+    if args.require_cuda:
+        if not {"GraphST", "STAGATE"}.intersection(cfg.get("gpu_methods", [])):
+            ap.error("--require-cuda needs a profile containing GraphST or STAGATE")
+        try:
+            import torch
+        except ImportError:
+            ap.error("PyTorch is unavailable. Use a CUDA runtime with PyTorch installed.")
+        if not torch.cuda.is_available():
+            ap.error("CUDA is unavailable. Select a CUDA runtime before running the GPU profile.")
+        say("CUDA device:", torch.cuda.get_device_name())
     if args.samples:
         cfg["samples"] = args.samples.split(",")
     out = Path(args.out or cfg.get("out", "results/real")); out.mkdir(parents=True, exist_ok=True)
+    if args.require_cuda and any(out.glob("*/done.json")):
+        prior = out / "config.json"
+        if not prior.exists() or json.loads(prior.read_text()) != cfg:
+            ap.error("Use a fresh output directory for this CUDA configuration.")
     jdump(cfg, out / "config.json")
     log = []
     methods = build_methods(cfg, log)
+    if args.require_cuda and log:
+        ap.error("Required methods are unavailable: " + " | ".join(log))
     say("methods:", list(methods))
     jdump({"methods": list(methods), "log": log}, out / "methods.json")
+    failures = []
     for s in cfg["samples"]:
         try:
             run_sample(s, cfg, methods, out)
         except Exception as e:
+            failures.append(s)
             say(f"{s} FAILED: {type(e).__name__}: {e}")
             (out / s).mkdir(exist_ok=True)
             jdump({"error": f"{type(e).__name__}: {e}"}, out / s / "error.json")
@@ -176,6 +203,8 @@ def main():
     from report_real import build_report
     path = build_report(out)
     say("report:", path)
+    if failures:
+        raise SystemExit(f"Incomplete run. Failed samples: {', '.join(failures)}")
 
 
 if __name__ == "__main__":

@@ -24,4 +24,4 @@ The all-null arm exposed reproducible false calls in the same-data stability pip
 
 ## What can be reproduced
 
-The simulator, earlier pilot, validation runs, combined runs and DLPFC runner are documented in the [run guide](README.md). The simulated pipeline also produced a [demo report](results/sim_pipeline_demo/report.html). Observed results are from simulations. Real-data and GPU-wrapper results remain pending.
+The simulator, earlier pilot, validation runs, combined runs and DLPFC runner are documented in the [run guide](README.md). The simulated pipeline also produced a [demo report](results/sim_pipeline_demo/report.html). The [summary report](../docs/summary-report.md) includes the completed two-section DLPFC CPU benchmark. The CUDA comparison remains pending.

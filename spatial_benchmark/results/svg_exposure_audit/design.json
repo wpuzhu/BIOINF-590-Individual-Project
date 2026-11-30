@@ -1,0 +1,10 @@
+{
+  "seed_start": 6100,
+  "replicates": 12,
+  "null_draws": 79,
+  "pilot_draws": 24,
+  "real": false,
+  "refit": false,
+  "exposure_only": true,
+  "refit_null_draws": null
+}
