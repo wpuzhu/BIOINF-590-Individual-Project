@@ -146,8 +146,13 @@ def splitstab(ctx, k, methods, B=20, spot_frac=0.8, eps=0.5, nc_frac=0.1, n_reps
             calls_ng[r][b] = called
             calls[r][b] = called & g_ok
             n_called[r].append(int(calls[r][b, :G].sum()))
-            Qm = np.where(hit, Q, np.inf)[:G]
-            best = np.where(calls[r][b, :G], np.argmin(Qm, 1), k)
+            # Modal domain: among significant domains, the one with the largest
+            # log rate ratio. (Taking the smallest q-value broke ties at q = 0,
+            # which happens for strong markers on real data, in favour of the
+            # first domain index; columns are also mapped back to domain ids.)
+            doms = np.unique(lab)
+            eff = np.where(hit, LFC, -np.inf)[:G]
+            best = np.where(calls[r][b, :G], doms[np.argmax(eff, 1)], k)
             np.add.at(dom_votes[r], (np.arange(G), best), 1)
         if progress is not None:
             progress(b + 1, B)

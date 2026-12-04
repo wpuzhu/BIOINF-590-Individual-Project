@@ -114,3 +114,31 @@ class CombinedFrameworkTests(unittest.TestCase):
         # gate can only remove calls
         for r in W.RULES:
             self.assertTrue((ss["by_rule"][r]["pi"] <= ss["by_rule_nogate"][r]["pi"] + 1e-12).all())
+
+
+class ModalDomainTieTests(unittest.TestCase):
+    def test_modal_domain_uses_effect_size_not_first_tied_q(self):
+        """When two domains are both significant with q = 0 (normal tail underflow for strong
+        markers such as MBP in WM and deep L6), the modal domain must be the one with the larger
+        effect, not the lower domain index."""
+        from unittest import mock
+        from stbench import workflow as W
+        rng = np.random.default_rng(0)
+        coords = np.c_[np.repeat(np.arange(30), 20), np.tile(np.arange(20), 30)].astype(float)
+        dom = (coords[:, 0] // 5).astype(int)            # six bands
+        ctx = W.Context(rng.poisson(5.0, (len(dom), 30)), coords)
+
+        def tied(X, labels, confidence=None, **kw):
+            doms = np.unique(labels); G = X.shape[1]
+            hit = np.zeros((G, len(doms)), bool); Q = np.ones((G, len(doms))); L = np.zeros((G, len(doms)))
+            for j, d in enumerate(doms):
+                if d in (1, 4):
+                    hit[:, j] = True; Q[:, j] = 0.0; L[:, j] = 1.0 if d == 1 else 3.0
+            return hit, Q, L
+
+        M = {"kmeans_smooth": W.CPU_METHODS["kmeans_smooth"]}
+        with mock.patch.object(W, "test_domains", tied), \
+             mock.patch.object(W, "spatial_gate", lambda X, c, **k: (np.ones(X.shape[1], bool), np.zeros(X.shape[1]))):
+            ss = W.splitstab(ctx, 6, M, B=2, n_reps=1, rng=np.random.default_rng(1), reference=dom)
+        md = ss["by_rule"]["liberal"]["modal_domain"][:30]
+        self.assertTrue((md == 4).all(), md)

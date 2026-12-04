@@ -1,0 +1,10 @@
+{
+  "seed_start": 8100,
+  "replicates": 12,
+  "null_draws": 199,
+  "panels": [
+    "240 genes (repository simulator)",
+    "960 genes (+720 null genes)"
+  ],
+  "bh_level": 0.1
+}
