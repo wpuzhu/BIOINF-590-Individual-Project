@@ -1,0 +1,145 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\input{numbers.tex}
+\newcommand{\repo}{\href{https://github.com/wpuzhu/BIOINF-590-Individual-Project}{\texttt{wpuzhu/BIOINF-590-Individual-Project}}}
+
+\title{Calibrated detection of spatially variable genes:\\ current results and next steps}
+\author{BIOINF 590 Individual Project}
+\date{Progress report, December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Spatial transcriptomics methods disagree about which genes are spatially variable (SVGs), and many report miscalibrated $p$-values. We asked whether combining or recalibrating SVG callers finds more true SVGs at a controlled false-discovery rate, and how much each call can be trusted. The project has two studies. (i)~For \emph{domain markers}, a pipeline that learns domains on one half of the counts (count splitting), tests markers on the other half among confident spots, and requires spatial evidence made no false calls on simulated tissues without spatial signal (versus 23--108 for Kang-style pipelines) and recovered 2.3$\times$ more true markers than the strict published rule. On two DLPFC sections it made no calls on a slice-calibrated null and traded spike-in recall for a 4--5$\times$ lower false-call rate than a same-data rule. (ii)~For \emph{overall SVGs}, a depth-adjusted Moran's~I with a refitted negative-binomial null (``Refit Moran'') raised average precision from 0.51 to 0.81 over log-normalised Moran's~I on held-out simulations and made no calls on all-null tissues at nominal 10\% FDR. This round we added three improvements: pooled standardised null draws, which remove the $p$-value floor that prevented any discovery in large panels (BH recall 0\% $\rightarrow$ \POOLRECBIG{} at \POOLFDPBIG{} realised FDP, with slightly liberal error control on all-null tissues); a fix to how the domain-marker pipeline assigns each gene its domain; and a quality-control audit of real-data lists. Comparisons with official published callers (SPARK-X, nnSVG, Castl) and independent-donor validation remain open.
+\end{abstract}
+
+\section{Background and research questions}
+
+A spatially variable gene is one whose expression depends on location in a tissue section. The phrase covers three different questions, which need different tests \citep{cai2024}:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{Overall SVG}: does expression vary with position anywhere in the section?
+\item \textbf{Domain marker}: is a gene enriched in one tissue region (domain) relative to the rest?
+\item \textbf{Cell-type-specific SVG}: does expression vary in space within one cell type?
+\end{itemize}
+Benchmarks agree on four points. Callers disagree substantially \citep{charitakis2023,chen2024}. Many methods' $p$-values are miscalibrated, and SPARK-X and Moran's~I are strong simple baselines \citep{li2025,chenx2025}. Winners depend on tissue and platform \citep{atlas2025,kang2025}. Real-data ``truth'' is always a proxy: intersections of callers, Moran's~I, or differential expression between annotated domains \citep{kang2025,chenx2025}. Our reference benchmark, \citet{kang2025}, derived domain markers by a majority vote over domain methods followed by a SpaGCN-style marker rule on the same counts. Castl \citep{castl2026} aggregates SVG callers by ranks, Cauchy-combined $p$-values or permuted negative controls.
+
+Two gaps motivate the project. No benchmark checks whether a combined or recalibrated score stays calibrated under realistic depth structure. And no domain-marker benchmark corrects for \emph{double dipping}, i.e.\ testing genes between domains that were found from the same counts \citep{neufeld2024}.
+
+\paragraph{Research questions.}
+\textbf{Q1} Can domain markers be called without false discoveries from count reuse or non-spatial cell states, and at what cost in recall?
+\textbf{Q2} Can a better count model make a single SVG statistic both more accurate and calibrated, compared with rank ensembles?
+\textbf{Q3} Which calls survive changes in depth, spot sampling and section, and is the reported uncertainty meaningful?
+\textbf{Q4} Do the gains hold against official published callers and across donors? (Open.)
+
+\section{Data}
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{Domain-marker simulator} (\texttt{stbench/simulate.py}). 2,300 hexagonal spots; six domains as curved layers or blobs with soft boundaries; 1,000 genes (150 domain markers, 50 gradients, 800 null, of which 100 follow non-spatial cell states); negative-binomial counts with uneven depth. Seeds 1--3 for development; held-out seeds 4--6 (signal) and 21--24 (all-null).
+\item \textbf{Overall-SVG simulator} (\texttt{scripts/run\_svg\_optimization.py}). $20\times20$ grid, 240 genes (200 null; 10 each of gradient, layer, focal and small-focal patterns), full or 25\% depth, with or without stress (irregular tissue mask, depth shift, spatially varying dispersion, noisy exposure proxy), mixed or all-null. Every round uses fresh seeds.
+\item \textbf{Real tissue.} Human DLPFC Visium sections 151673, 151674 (adjacent, same donor), 151507 and 151675 \citep{maynard2021}; mouse hypothalamus MERFISH Bregma $-14$ and $-19$ \citep{moffitt2018}; one seqFISH embryo and one Slide-seqV2 hippocampus section. Input checksums are recorded in each \texttt{manifest.json} or \texttt{provenance.json}.
+\end{itemize}
+
+\section{Methods}
+
+\subsection{Domain-marker pipeline (``Combined'')}
+Each of $B=20$ replicates (10 on real data):
+\begin{enumerate}\setlength\itemsep{0pt}
+\item Keep a random 80\% of spots; append 10\% synthetic negative-control genes drawn from NB($\mu_g s_i,\beta_g$) with real size factors $s_i$.
+\item Count-split each count, $X^{(1)}\mid X\sim\mathrm{BetaBinomial}(X,\varepsilon\beta,(1-\varepsilon)\beta)$, $X^{(2)}=X-X^{(1)}$, $\varepsilon=0.5$ \citep{neufeld2024}.
+\item Find domains on $X^{(1)}$ with five CPU methods, prune weak methods by label-free scores, and form a weighted consensus with per-spot confidence (PCE).
+\item On $X^{(2)}$, among spots with confidence $\ge 0.6$, test each gene and domain with a depth-offset NB rate test (one-sided Wald, BH; call if $q<0.1$ and rate ratio $\ge1.2$).
+\item Require spatial evidence on $X^{(2)}$: Cauchy combination \citep{liu2020} of Moran's~I and a kernel test, BH $<0.05$.
+\end{enumerate}
+Each gene gets a selection frequency $\pi$, a modal domain and a domain purity. The list threshold is the smallest $\pi$ whose negative-control false-discovery proportion is $\le 0.1$ \citep{meinshausen2010}.
+
+\subsection{Overall-SVG scores}
+\textbf{Refit Moran} fits $\mathbb{E}X_{ig}=e_i\,p_g$ with exposure $e_i$ (spot total) and gene abundance $p_g$, estimates NB dispersions separately in shallow and deep spots, and computes Moran's~I on Pearson residuals $r_{ig}=(X_{ig}-\hat\mu_{ig})/\sqrt{\hat\mu_{ig}+\hat\phi\hat\mu_{ig}^2}$ over a six-neighbour graph. Its null simulates counts from the fitted model, refits, and rescoring gives $B=199$ draws per gene; $p_g=(1+\#\{I^{*}_{gb}\ge I_g\})/(1+B)$. A focal extension adds smoothed neighbour-product scans over 8 and 24 neighbours, calibrated jointly. Baselines are log-normalised Moran's~I, the earlier 75/25 graph/kernel rank ensemble, and a prototype ACAT test.
+
+\subsection{New this round: pooled standardised null}
+With 199 draws per gene the smallest attainable $p$-value is $1/200=0.005$. Benjamini--Hochberg at level $\alpha$ needs at least one $p_{(1)}\le\alpha/G$, which is impossible once $G>20$ at $\alpha=0.1$ unless many genes are strongly significant together. Using the same draws, we standardise each gene's observed score and draws by the draws' mean and SD, $z_g=(I_g-\bar I^{*}_g)/\mathrm{sd}(I^{*}_g)$, and compare $z_g$ with the pooled standardised draws of all genes (\emph{pooled-z}), or of genes in the same expression quintile (\emph{stratified-z}). With $G$ genes this gives $199G$ reference values. We also test a normal tail on $z_g$. The design re-uses the repository simulator on 12 fresh seeds (8100--8111) and adds a large-panel arm with 720 extra null genes (960 genes in total), where the floor binds.
+
+\subsection{Evaluation}
+Known-truth metrics: precision, recall, average precision (AP), recall at an oracle 10\% false-discovery proportion (ranking quality), and BH at nominal 10\% (decisions). Validity: calls on all-null tissues and the fraction of null genes with $p\le0.05$. Real tissue: manual-layer ARI, calls on a slice-calibrated null, spike-in recovery, perturbation and adjacent-section overlap. Overlap measures agreement, not accuracy.
+
+\section{Results}
+
+\subsection{Domain markers in simulation (Q1)}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig1_domain_sim.png}
+\caption{Domain-marker pipelines on held-out simulated tissues. Left: false calls on four all-null tissues against recall on six signal tissues. Right: recall at full and 25\% depth.}\label{fig:sim}
+\end{figure}
+Same-data pipelines produced many false markers on tissues with no spatial genes (Figure~\ref{fig:sim}; Table~\ref{tab:sim}). Count splitting cut these from 108 to 37 per tissue; the spatial gate removed the rest, because the remaining calls tracked non-spatial cell states. The gated pipelines kept precision at 1.00 and recovered 2.3$\times$ (full depth) and about 14$\times$ (25\% depth) more true markers than the strict Kang-style rule. Repeating the analysis 20 times added little recall over a single split plus gate (+0.03 at full depth, $-0.02$ at 25\% depth). Its value is the uncertainty output: $\pi$ rose with true effect size (0.20, 0.71, 0.82 for weak to strong markers), and spot confidence fell at domain boundaries.
+
+\begin{table}[h]\centering\small
+\caption{Domain-marker pipelines on held-out simulations (6 signal, 4 all-null tissues).}\label{tab:sim}
+\begin{tabular}{lccc}\toprule
+Pipeline & False calls per null tissue & Full depth P / R & 25\% depth P / R\\\midrule
+Kang-style strict & 22.8 & 1.00 / 0.26 & 1.00 / 0.02\\
+Kang-style liberal & 107.8 & 0.90 / 0.85 & 0.73 / 0.48\\
+Same-data stability (v1) & 79.2 & 1.00 / 0.80 & 0.99 / 0.41\\
+Single split + gate & 0 & 1.00 / 0.55 & 1.00 / 0.32\\
+Combined & 0 & 1.00 / 0.58 & 1.00 / 0.30\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Domain markers on DLPFC (Q1, Q3)}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig2_dlpfc.png}
+\caption{CPU comparator on DLPFC 151673 and 151674. Left: agreement with manual layers. Middle: calls on one slice-calibrated null draw per section (log scale; 6,000 genes). Right: spike-in recall against calls among presumed-null genes.}\label{fig:dlpfc}
+\end{figure}
+CPU domain methods agreed weakly with manual layers (ARI 0.15--0.32; Figure~\ref{fig:dlpfc}). The best single method beat every consensus in 151673, and pruning (PCE) came close to the best in 151674 (0.307 vs 0.320). On a slice-calibrated null, Combined and the strict rule made no domain-marker calls, the liberal same-data rule 131--156 and same-data stability 51--98. The prototype overall-SVG ACAT test called 41--54\% of null genes, a clear calibration failure. In spike-ins, Combined recovered 34--40\% of planted markers versus 51--56\% for the liberal rule, while calling 2.7\% of presumed-null genes versus 11--15\%. Recall rose from 9\% for 1.5-fold to 67--83\% for 3-fold spikes. At 25\% depth, Combined kept a Jaccard overlap of 0.27--0.30 with its full-depth list, against 0.11--0.18 for the strict rule. Between adjacent sections its list overlap was 0.60 (strict rule 0.51).
+
+\subsection{Overall SVGs in simulation (Q2)}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig3_svg_opt.png}
+\caption{Overall-SVG scores on held-out simulations. Left: average precision and recall at an oracle 10\% FDP (round 2). Right: per-pattern recall with and without the focal scan (focal audit).}\label{fig:opt}
+\end{figure}
+Modelling counts mattered more than combining callers (Figure~\ref{fig:opt}). On 12 held-out seeds (96 scenarios), Refit Moran reached AP 0.81 and oracle recall 63\%, versus 0.51 and 23\% for log-normalised Moran and 0.46 and 19\% for the earlier 75/25 ensemble. The gain over adjusted Moran without refitting was 3.8 recall points (95\% seed-bootstrap interval 1.7--5.7). On six further seeds with BH at 10\%, Refit Moran recovered 59\% of true SVGs at 8.0\% realised FDP and made no calls on 24 all-null scenarios, while ACAT and the sign-flip joint test made false calls in all 24. Residual Moran beat log Moran even with the same exposure input (AP 0.81 vs 0.53), so the gain comes from the count model rather than from better depth estimates. Small focal patterns remain the weak point: the focal scan raised small-focal recall by 9.4 points (95\% interval 5.6--13.8) but lowered overall recall by 4.8 points, so broad Refit Moran stays the default.
+
+\subsection{Real-section agreement (Q3)}
+\begin{figure}[t]\centering
+\includegraphics[width=.92\linewidth]{figures/fig4_real_overlap.png}
+\caption{Top-$k$ overlap between real sections on shared genes for Moran's~I, an equal-family mean and the 75/25 ensemble.}\label{fig:real}
+\end{figure}
+Moran's~I had higher top-list overlap than the rank ensembles in all seven section pairs (Figure~\ref{fig:real}); Refit Moran shared 89 of 100 top genes between adjacent sections 151673 and 151674, versus 87 for log Moran and 75 for the ensemble. These pairs share donors and reuse sections, so they show agreement, not accuracy.
+
+\subsection{Improvements made this round}
+
+\paragraph{1. Pooled null removes the $p$-value floor.}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig5_pooled.png}
+\caption{Same Refit Moran draws, four ways to turn them into $p$-values (12 fresh seeds; mixed tissues for recall and FDP, all-null tissues for any-call rate). BH at nominal 10\%.}\label{fig:pool}
+\end{figure}
+\input{tab_pooled.tex}
+On real DLPFC, 658 of 953 genes in 151673 (652 in 151674) sat exactly at the floor $p=0.005$, so the per-gene $p$-values could neither rank nor separate most genes. In simulation (Figure~\ref{fig:pool}, Table~\ref{tab:pool}), the per-gene version could not make a single BH discovery in the 960-gene panel. Pooling the same draws restored recall to \POOLRECBIG{} (pooled-z) and 56\% (stratified-z) at 11--12\% mean realised FDP, close to the nominal 10\%, and kept the rejection rate of null genes at 5.1--5.2\% for $p\le0.05$. In the original 240-gene panel it also raised recall (\POOLRECSMALL{} vs \PERRECSMALL{}). The cost is calibration in the strictest check: on all-null tissues, where BH at 10\% should make a call in at most 10\% of tissues, pooled-z did so in 17--23\% and stratified-z in 8--21\%, against 0\% for the conservative per-gene version. The normal tail was clearly anti-conservative (52--60\%). Pooling assumes standardised draws are exchangeable across genes, which holds only approximately. We therefore adopt stratified-z as the provisional default for ranking and discovery, and flag that its error control is approximate; more draws per gene for the top candidates, or a gene-specific tail fit, are the next refinements.
+
+\paragraph{2. Domain assignment fix.}
+In 151674 the white-matter markers MBP, PLP1 and MOBP were assigned to Layer~1 with purity 0.5, and 600 of 1,365 selected genes were assigned to the first domain index, against 37 of 1,281 in the adjacent section. The pipeline chose each gene's domain by the smallest $q$-value; for strong markers the normal tail underflows to $q=0$ in several domains and the tie went to the lowest index. We now choose the significant domain with the largest log rate ratio and map columns back to domain identifiers. A unit test reproduces the tie and fails on the old code. The DLPFC comparator needs to be rerun to update modal layers; selection itself is unaffected.
+
+\paragraph{3. Quality-control audit of real-data lists.}
+Mitochondrial and ribosomal-protein genes make up 85 of the 953-gene Visium panel but 18--26 of Refit Moran's top 100 and 69--75 of the roughly 82 ribosomal genes selected as domain markers. Excluding them left adjacent-section top-100 overlap unchanged (89/100), so they are not what drives agreement, but they should be flagged in the deliverable. On real tissue Combined selects about 1,300 of 6,000 genes as domain markers (with $\pi=1$ for about 600), and Refit Moran gives $p\le0.05$ for 80\% of the panel: in cortex most expressed genes follow tissue composition. Rankings and effect sizes, rather than significance alone, are the useful real-data output.
+
+\section{Discussion}
+\textbf{What we can claim.} (1)~Same-data domain-marker pipelines make false calls that repetition does not remove; count splitting plus a spatial gate removes them in simulation and on a slice-calibrated real null, at a cost in recall. (2)~For overall SVGs, a refitted count model for a single, simple statistic beat our rank ensembles on held-out simulations and was calibrated there. (3)~With pooled null draws, Refit Moran can make BH discoveries in realistic panel sizes, at the price of approximate rather than exact error control.
+
+\textbf{What we cannot claim yet.} Every accuracy number comes from our own simulators. Real-data evidence is agreement between same-donor sections. Our kernel test is a proxy, not official SPARK-X, and Castl, nnSVG and GPU domain methods (GraphST, STAGATE) have not been run. The negative-binomial null assumes the specified depth and dispersion structure; correlated technical noise or composition changes could break it.
+
+\textbf{Next steps.} (i)~Run official SPARK-X, nnSVG and Castl on the same simulations and DLPFC sections (CPU; R required). (ii)~Rerun the DLPFC comparator with the domain fix and with GPU domain methods on Colab. (iii)~Tighten the pooled null (more draws for top genes, stratification) until all-null tissues stay at or below 10\% any-call, then re-check with an external simulator (scDesign3, SRTsim). (iv)~Validate across donors: all 12 DLPFC sections with held-out donors.
+
+\paragraph{Reproducibility.} Code and saved results: \repo{}, branch \texttt{main}. New this round: \texttt{scripts/run\_pooled\_null.py}, \texttt{scripts/make\_report\_figures.py}, the domain-assignment fix in \texttt{stbench/workflow.py} and its test in \texttt{tests/test\_v2.py}.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}
