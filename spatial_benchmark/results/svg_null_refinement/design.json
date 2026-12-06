@@ -1,0 +1,10 @@
+{
+  "seed_start": 8200,
+  "replicates": 12,
+  "first_stage_draws": 199,
+  "second_stage_draws": 1999,
+  "screen": 0.01,
+  "bh_level": 0.1,
+  "tissues": 192,
+  "hotspot_note": "re-implementation of Hotspot's danb null with analytic variance, not the hotspotsc package"
+}

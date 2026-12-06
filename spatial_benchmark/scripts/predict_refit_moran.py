@@ -12,7 +12,8 @@ import pandas as pd
 from scipy import sparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from stbench.multiscale_svg import calibrated_moran
+from stbench.methods import bh
+from stbench.refit_null import RefitMoran, per_gene_p, two_stage_p
 from stbench.real.io import get_counts
 
 
@@ -24,6 +25,9 @@ def main():
     parser.add_argument("--min-detection", type=float, default=.05)
     parser.add_argument("--null-draws", type=int, default=199)
     parser.add_argument("--seed", type=int, default=2026)
+    parser.add_argument("--refine-draws", type=int, default=1999,
+                        help="second-stage draws for genes whose pooled p-value passes --screen (0 = skip)")
+    parser.add_argument("--screen", type=float, default=0.01)
     args = parser.parse_args()
     if args.max_genes < 1 or args.null_draws < 1 or not 0 < args.min_detection <= 1:
         parser.error("Use positive gene/draw limits and a detection threshold in (0, 1].")
@@ -50,11 +54,17 @@ def main():
     cols = eligible[np.argsort(-totals[eligible], kind="stable")[:args.max_genes]]
     panel = counts[:, cols]
     panel = panel.toarray() if sparse.issparse(panel) else panel
-    score, p = calibrated_moran(panel, exposure[keep], coordinates[keep],
-                               np.random.default_rng(args.seed), null_draws=args.null_draws)
-    table = pd.DataFrame({"gene": np.asarray(genes)[cols], "feature_index": cols,
-                          "detection_fraction": detections[cols], "moran_score": score,
-                          "nominal_p": p})
+    rng = np.random.default_rng(args.seed)
+    model = RefitMoran(panel, exposure[keep], coordinates[keep])
+    null = model.draws(rng, args.null_draws)
+    score, p = model.observed, per_gene_p(model.observed, null)
+    columns = {"gene": np.asarray(genes)[cols], "feature_index": cols,
+               "detection_fraction": detections[cols], "moran_score": score, "nominal_p": p}
+    if args.refine_draws > 0:
+        # Two-stage null: pooled screen, then an exact refit bootstrap for screened genes.
+        p2, _, screened = two_stage_p(model, rng, R=args.refine_draws, screen=args.screen, null=null)
+        columns.update(p_two_stage=p2, bh_q_two_stage=bh(p2), refined=np.isin(np.arange(len(cols)), screened))
+    table = pd.DataFrame(columns)
     table = table.sort_values(["moran_score", "feature_index"], ascending=[False, True])
     table.insert(0, "rank", np.arange(1, len(table) + 1))
     with args.input.open("rb") as handle:
@@ -65,6 +75,8 @@ def main():
         input=str(args.input), sha256=checksum, count_source=source, locations=int(keep.sum()),
         genes=len(table), seed=args.seed, min_detection=args.min_detection, max_genes=args.max_genes,
         null_draws=args.null_draws, minimum_nominal_p=1 / (args.null_draws + 1),
+        refine_draws=args.refine_draws, screen=args.screen,
+        minimum_two_stage_p=(1 / (args.refine_draws + 1)) if args.refine_draws > 0 else None,
         device="CPU", numpy=np.__version__, anndata=version("anndata")), indent=2) + "\n")
 
 

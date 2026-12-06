@@ -15,7 +15,8 @@ python scripts/predict_refit_moran.py data/DLPFC_151673.h5ad \
 2. Compute spot totals from the full count matrix. Keep genes detected in at least 5% of remaining spots by default, and cap the panel by total count. The gene screen and spot totals are held fixed for calibration. The output describes the tested panel.
 3. Fit the expected count under constant relative abundance, using the spot total as exposure. Fit separate dispersions above and below median exposure, then standardize deviations by the fitted count variance.
 4. Compute positive spatial autocorrelation on the six-neighbor graph. Draw synthetic counts from the fitted negative-binomial null and refit the mean and dispersion on each draw. Report the fraction of simulated scores exceeding or equaling the observed score, with a plus-one correction.
-5. Export `svg_candidates.csv` with score, rank, nominal p-value and detection fraction, and `manifest.json` with the input checksum, settings and p-value floor. Rankings are the primary deliverable on real tissue. A nominal p-value is model-dependent, and 199 draws give a minimum of 0.005. Gene filtering and the use of total counts as exposure are additional assumptions.
+5. Refine p-values in two stages: genes whose pooled stratified p-value is at most 0.01 get 1,999 more refitted draws and an exact parametric-bootstrap p-value (`--refine-draws 0` turns this off). See [calibrated BH calls](null-refinement.md).
+6. Export `svg_candidates.csv` with score, rank, per-gene `nominal_p`, `p_two_stage`, `bh_q_two_stage`, `refined` and detection fraction, and `manifest.json` with the input checksum, settings and p-value floors. Rankings are the primary deliverable on real tissue. A nominal p-value is model-dependent; 199 draws alone give a minimum of 0.005, the second stage 0.0005. Gene filtering and the use of total counts as exposure are additional assumptions.
 
 ## Verify an improvement
 

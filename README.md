@@ -6,6 +6,7 @@
 
 - [Six DLPFC sections from three donors](docs/real-data-results.md) compares Refit Moran, log-normalized Moran and the earlier ensemble on a common gene panel across four list sizes.
 - [Choosing a candidate list without ground truth](docs/real-data-decisions.md) explains how to use replication, negative controls and follow-up budgets to judge the precision–recall trade-off.
+- [Calibrated BH calls for Refit Moran](docs/null-refinement.md): a two-stage null that removes the 0.005 p-value floor while keeping false calls at nominal levels in simulation, with a Hotspot-style comparison.
 - [Run the CPU pipeline](docs/pipeline.md) to rank candidates from a local count H5AD.
 
 Refit Moran tests spatial autocorrelation after adjusting for spot depth and gene count variance. It is the lead **candidate method** from the known-truth benchmark. The real-data audit asks whether its rankings recur across sections and donors. Agreement measures reproducibility. Realized false-discovery rates require known truth or an independently justified reference.

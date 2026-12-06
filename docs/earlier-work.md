@@ -8,4 +8,4 @@ The current project leads with real-tissue overall-SVG ranking. Earlier experime
 - [Original study report](summary-report.md), [benchmark protocol](benchmark.md), and [novelty audit](novelty.md)
 - [Reproduction guide](../spatial_benchmark/README.md)
 
-The separate [December report branch](https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/report-dec2026) contains an exploratory pooled-null simulation, a domain-assignment code change, and the accompanying report source. This real-tissue audit used the main-branch ranking pipeline. The pooled-null experiment does not estimate false discoveries on measured tissue.
+The December pooled-null simulation (`results/svg_pooled_null/`), the domain-assignment fix and the progress report source (`report/`) are now on this branch; the pooled p-values were superseded by the [two-stage null](null-refinement.md). This real-tissue audit used the main-branch ranking pipeline. The pooled-null experiment does not estimate false discoveries on measured tissue.
