@@ -1,0 +1,5 @@
+variant,eligible,top50,top100,bh_calls,bh_markers
+Moran 1 strata fixed,4,2,3,351,4
+Moran 1 strata refit,4,2,3,351,4
+Moran 2 strata fixed,4,2,3,351,4
+Moran 2 strata refit,4,2,3,351,4

@@ -1,0 +1,25 @@
+sample,a,b,shared,only_a,only_b
+151507,Moran 1 strata fixed,Moran 1 strata refit,990,1,20
+151507,Moran 2 strata fixed,Moran 2 strata refit,973,1,26
+151507,Moran 1 strata fixed,Moran 2 strata fixed,897,94,77
+151507,Moran 1 strata refit,Moran 2 strata refit,921,89,78
+151508,Moran 1 strata fixed,Moran 1 strata refit,722,0,9
+151508,Moran 2 strata fixed,Moran 2 strata refit,708,1,12
+151508,Moran 1 strata fixed,Moran 2 strata fixed,653,69,56
+151508,Moran 1 strata refit,Moran 2 strata refit,664,67,56
+151669,Moran 1 strata fixed,Moran 1 strata refit,638,0,15
+151669,Moran 2 strata fixed,Moran 2 strata refit,638,4,22
+151669,Moran 1 strata fixed,Moran 2 strata fixed,566,72,76
+151669,Moran 1 strata refit,Moran 2 strata refit,577,76,83
+151670,Moran 1 strata fixed,Moran 1 strata refit,647,1,15
+151670,Moran 2 strata fixed,Moran 2 strata refit,641,1,20
+151670,Moran 1 strata fixed,Moran 2 strata fixed,581,67,61
+151670,Moran 1 strata refit,Moran 2 strata refit,597,65,64
+151673,Moran 1 strata fixed,Moran 1 strata refit,2101,1,35
+151673,Moran 2 strata fixed,Moran 2 strata refit,2086,1,41
+151673,Moran 1 strata fixed,Moran 2 strata fixed,1991,111,96
+151673,Moran 1 strata refit,Moran 2 strata refit,2031,105,96
+151674,Moran 1 strata fixed,Moran 1 strata refit,2111,1,29
+151674,Moran 2 strata fixed,Moran 2 strata refit,2099,1,34
+151674,Moran 1 strata fixed,Moran 2 strata fixed,2024,88,76
+151674,Moran 1 strata refit,Moran 2 strata refit,2048,92,85

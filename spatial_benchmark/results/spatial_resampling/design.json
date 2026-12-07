@@ -1,0 +1,67 @@
+{
+  "repeats": 40,
+  "grid_width_fraction": 0.16666666666666666,
+  "target_deleted_fraction": 0.2,
+  "sections": {
+    "151507": {
+      "locations": 4226,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151507,
+      "min_retained": 0.7884524372929484,
+      "max_retained": 0.8156649313771889
+    },
+    "151508": {
+      "locations": 4384,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151508,
+      "min_retained": 0.7862682481751825,
+      "max_retained": 0.8140967153284672
+    },
+    "151669": {
+      "locations": 3661,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151669,
+      "min_retained": 0.7828462168806337,
+      "max_retained": 0.8164435946462715
+    },
+    "151670": {
+      "locations": 3498,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151670,
+      "min_retained": 0.7830188679245284,
+      "max_retained": 0.8176100628930818
+    },
+    "151673": {
+      "locations": 3639,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151673,
+      "min_retained": 0.7867546029128881,
+      "max_retained": 0.8164330860126409
+    },
+    "151674": {
+      "locations": 3673,
+      "genes": 5913,
+      "draws": 199,
+      "seed": 151674,
+      "min_retained": 0.7857337326436156,
+      "max_retained": 0.8159542608222162
+    },
+    "seqfish_embryo1_z2": {
+      "locations": 10129,
+      "genes": 351,
+      "draws": 199,
+      "seed": 2026,
+      "min_retained": 0.783690393918452,
+      "max_retained": 0.8227860598282161
+    }
+  },
+  "score_interval": "2.5th and 97.5th spatial deletion percentiles",
+  "tail_interval": "95% pointwise Clopper-Pearson conditional on fitted count null",
+  "contrast_interval": "Bonferroni difference of two 97.5% pointwise tail intervals",
+  "bh_envelopes": "Sensitivity bounds formed from marginal intervals, not simultaneous CIs"
+}

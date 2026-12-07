@@ -1,0 +1,15 @@
+sample,model,fixed_calls,refit_calls,fixed_only,refit_only,refit_lower_tail_interval,refit_higher_tail_interval
+151507,Moran 1 strata,991,1010,1,20,0,0
+151507,Moran 2 strata,974,999,1,26,0,0
+151508,Moran 1 strata,722,731,0,9,0,0
+151508,Moran 2 strata,709,720,1,12,0,0
+151669,Moran 1 strata,638,653,0,15,0,0
+151669,Moran 2 strata,642,660,4,22,0,0
+151670,Moran 1 strata,648,662,1,15,0,0
+151670,Moran 2 strata,642,661,1,20,0,0
+151673,Moran 1 strata,2102,2136,1,35,0,0
+151673,Moran 2 strata,2087,2127,1,41,0,0
+151674,Moran 1 strata,2112,2140,1,29,0,0
+151674,Moran 2 strata,2100,2133,1,34,0,0
+seqfish_embryo1_z2,Moran 1 strata,351,351,0,0,0,0
+seqfish_embryo1_z2,Moran 2 strata,351,351,0,0,0,0

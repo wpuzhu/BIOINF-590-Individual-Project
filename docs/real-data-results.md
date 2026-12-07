@@ -72,3 +72,5 @@ At top 100, Refit Moran tied log Moran in donor 1 (14 vs. 14), led in donor 2 (1
 ```bash
 python scripts/audit_dlpfc_markers.py --ranks results/refit_donor_audit --data /path/to/local/h5ad --reference configs/dlpfc_marker_reference_expanded.json --out results/new_expanded_marker_audit
 ```
+
+See the [real-tissue Moran ablation](real-moran-ablation.md) for the one- versus two-dispersion and fixed- versus refitted comparisons on DLPFC and seqFISH.

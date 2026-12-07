@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 
 import anndata as ad
-import hotspot
 import numpy as np
 import pandas as pd
 
@@ -51,6 +50,8 @@ def matched_scores(counts, exposure, coords, seed, draws):
 
 
 def official_scores(counts, exposure, coords):
+    import hotspot
+
     keep = counts.sum(0) > 0
     data = ad.AnnData(counts[:, keep], obs=pd.DataFrame({"depth": exposure}))
     data.obsm["spatial"] = coords

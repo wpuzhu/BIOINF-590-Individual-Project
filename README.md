@@ -12,6 +12,8 @@ Refit Moran tests spatial autocorrelation after adjusting for spot depth and gen
 
 - [Confirmatory benchmark](docs/confirmatory-benchmark.md) covers the official Hotspot comparison, the refitting ablation, and the external and real-tissue validation protocols.
 
+- [Spatial resampling](docs/spatial-resampling.md) compares per-gene score and rank stability and Monte Carlo uncertainty across calibration methods.
+
 ## Supporting material
 
 [Literature review](docs/literature.md) · [Dataset and software catalog](docs/resources.md) · [Earlier experiments and reports](docs/earlier-work.md)

@@ -1,0 +1,103 @@
+{
+  "draws": 199,
+  "bh_level": 0.1,
+  "reference": {
+    "independent_spatial_study": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142279/pdf/#page=6",
+      "genes": {
+        "AQP4": "L1",
+        "HPCAL1": "L2/3",
+        "PVALB": "L4",
+        "PCP4": "L5",
+        "KRT17": "L6",
+        "MBP": "white matter"
+      }
+    },
+    "original_dataset_landmarks": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8095368/pdf/#page=5",
+      "genes": {
+        "SNAP25": "gray matter",
+        "MOBP": "white matter",
+        "PCP4": "L5"
+      }
+    },
+    "expanded_external_exploratory": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142279/pdf/#page=6",
+      "genes": {
+        "AQP4": "L1",
+        "HPCAL1": "L2/3",
+        "PVALB": "L4",
+        "PCP4": "L5",
+        "KRT17": "L6",
+        "MBP": "white matter",
+        "MT-RNR2": "L1",
+        "TMEM59L": "L2/3",
+        "NEFM": "L4",
+        "TUBB2A": "L5",
+        "DIRAS2": "L6",
+        "PLP1": "white matter"
+      }
+    }
+  },
+  "input_manifest": {
+    "pairs": [
+      [
+        "151507",
+        "151508"
+      ],
+      [
+        "151669",
+        "151670"
+      ],
+      [
+        "151673",
+        "151674"
+      ]
+    ],
+    "genes": 5913,
+    "section_inputs": {
+      "151507": {
+        "sha256": "b6126703d219af09a0102696505f7cbe7fc02545a2e082d220ce6669bc6cb688",
+        "source": "X",
+        "locations": 4226,
+        "url": "https://huggingface.co/datasets/han-shu/st_datasets/resolve/1027c607bd43acd75cefc1b6911286b132483eb0/DLPFC/DLPFC_151507.h5ad"
+      },
+      "151508": {
+        "sha256": "ef75dd7f6be47128bcff65e9008726303838b3626586d88a37360af5e829f124",
+        "source": "X",
+        "locations": 4384,
+        "url": "https://huggingface.co/datasets/han-shu/st_datasets/resolve/1027c607bd43acd75cefc1b6911286b132483eb0/DLPFC/DLPFC_151508.h5ad"
+      },
+      "151669": {
+        "sha256": "fe3e8ee6d6b1a82cd20d3ce522cddc4c40ec14d54eefdf4ac84f442379451a33",
+        "source": "X",
+        "locations": 3661,
+        "url": "https://huggingface.co/datasets/han-shu/st_datasets/resolve/1027c607bd43acd75cefc1b6911286b132483eb0/DLPFC/DLPFC_151669.h5ad"
+      },
+      "151670": {
+        "sha256": "e6df46a6fbb1518e52242740c69823a04492054bb2db37bc7ee9d2840acbca6d",
+        "source": "X",
+        "locations": 3498,
+        "url": "https://huggingface.co/datasets/han-shu/st_datasets/resolve/1027c607bd43acd75cefc1b6911286b132483eb0/DLPFC/DLPFC_151670.h5ad"
+      },
+      "151673": {
+        "sha256": "5e9763eeb23156ddb92bf376a3a8217832753a8947be1b4b3d303b3c37b0668b",
+        "source": "X",
+        "locations": 3639,
+        "url": "https://huggingface.co/datasets/prism-oncology/novae/resolve/main/human/brain/DLPFC_151673.h5ad"
+      },
+      "151674": {
+        "sha256": "51a5ad4e6c405100552b479e0215ee649bf8b3fa6468a46a933b474ed599e5f3",
+        "source": "X",
+        "locations": 3673,
+        "url": "https://huggingface.co/datasets/prism-oncology/novae/resolve/main/human/brain/DLPFC_151674.h5ad"
+      }
+    },
+    "normalization": "full-library exposure for all methods",
+    "numpy": "2.5.5",
+    "note": "Ranking-only evaluation. No FDR or accuracy estimates on measured tissue."
+  },
+  "p_floor": 0.005,
+  "batch_size": 400,
+  "seed": "sample + batch_start"
+}

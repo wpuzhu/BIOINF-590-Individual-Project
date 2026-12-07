@@ -1,0 +1,24 @@
+{
+  "section": "embryo1_z2",
+  "cells": 10129,
+  "genes": 351,
+  "draws": 199,
+  "seed": 2026,
+  "bh": 0.1,
+  "marker_reference": "https://www.nature.com/articles/s41587-021-01006-2",
+  "markers": {
+    "Otx2": "midbrain/forebrain",
+    "Gbx2": "hindbrain",
+    "Foxa1": "gut endoderm",
+    "Cldn4": "gut endoderm"
+  },
+  "eligible": [
+    "Cldn4",
+    "Foxa1",
+    "Gbx2",
+    "Otx2"
+  ],
+  "min_detection": 0.05,
+  "sha256": "7e544c0ede7538067537da69c52748ad01522ef7fc8691e077fd73c9434019f7",
+  "input_url": "https://ndownloader.figshare.com/files/26098403"
+}
