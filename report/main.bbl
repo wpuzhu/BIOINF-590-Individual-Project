@@ -1,0 +1,101 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Cai et~al.(2024)Cai, Robinson, and Tiberi]{cai2024}
+P.~Cai, M.~D. Robinson, and S.~Tiberi.
+\newblock {DESpace}: spatially variable gene detection via differential
+  expression testing of spatial clusters.
+\newblock \emph{Bioinformatics}, 40\penalty0 (2):\penalty0 btae027, 2024.
+
+\bibitem[Charitakis et~al.(2023)]{charitakis2023}
+N.~Charitakis et~al.
+\newblock Disparities in spatially variable gene calling highlight the need for
+  benchmarking spatial transcriptomics methods.
+\newblock \emph{Genome Biology}, 24:\penalty0 209, 2023.
+
+\bibitem[Chen et~al.(2024)Chen, Kim, and Yang]{chen2024}
+C.~Chen, H.~J. Kim, and P.~Yang.
+\newblock Evaluating spatially variable gene detection methods for spatial
+  transcriptomics data.
+\newblock \emph{Genome Biology}, 25:\penalty0 18, 2024.
+
+\bibitem[Li et~al.(2025)Li, Patel, et~al.]{li2025}
+Z.~Li, Z.~M. Patel, et~al.
+\newblock Systematic benchmarking of computational methods to identify
+  spatially variable genes.
+\newblock \emph{Genome Biology}, 26:\penalty0 285, 2025.
+\newblock \doi{10.1186/s13059-025-03731-2}.
+
+\bibitem[Chen et~al.(2025{\natexlab{a}})Chen, Ran, Tang, Chen, Huang, Shi, and
+  Xi]{chenx2025}
+X.~Chen, Q.~Ran, J.~Tang, Z.~Chen, S.~Huang, X.~Shi, and R.~Xi.
+\newblock Benchmarking algorithms for spatially variable gene identification in
+  spatial transcriptomics.
+\newblock \emph{Bioinformatics}, 41\penalty0 (4):\penalty0 btaf131,
+  2025{\natexlab{a}}.
+
+\bibitem[Chen et~al.(2025{\natexlab{b}})Chen, Zhang, Peng, Song, Ruan, Li, and
+  Li]{atlas2025}
+J.~Chen, J.~Zhang, D.~Peng, Y.~Song, A.~Ruan, Y.~Li, and D.~Li.
+\newblock Large-scale spatial variable gene atlas for spatial transcriptomics,
+  2025{\natexlab{b}}.
+\newblock arXiv:2510.07653.
+
+\bibitem[Kang et~al.(2025)]{kang2025}
+L.~Kang et~al.
+\newblock Benchmarking computational methods for detecting spatial domains and
+  domain-specific spatially variable genes from spatial transcriptomics data.
+\newblock \emph{Nucleic Acids Research}, 53:\penalty0 gkaf303, 2025.
+\newblock \doi{10.1093/nar/gkaf303}.
+
+\bibitem[{Castl authors}(2026)]{castl2026}
+{Castl authors}.
+\newblock Castl: robust aggregation of spatially variable gene detection
+  methods.
+\newblock \emph{Briefings in Bioinformatics}, page bbag074, 2026.
+\newblock \doi{10.1093/bib/bbag074}.
+
+\bibitem[Neufeld et~al.(2024)Neufeld, Gao, Popp, Battle, and
+  Witten]{neufeld2024}
+A.~Neufeld, L.~L. Gao, J.~Popp, A.~Battle, and D.~Witten.
+\newblock Inference after latent variable estimation for single-cell {RNA}
+  sequencing data.
+\newblock \emph{Biostatistics}, 2024.
+\newblock \doi{10.1093/biostatistics/kxac047}.
+
+\bibitem[Maynard et~al.(2021)]{maynard2021}
+K.~R. Maynard et~al.
+\newblock Transcriptome-scale spatial gene expression in the human dorsolateral
+  prefrontal cortex.
+\newblock \emph{Nature Neuroscience}, 24:\penalty0 425--436, 2021.
+
+\bibitem[Moffitt et~al.(2018)]{moffitt2018}
+J.~R. Moffitt et~al.
+\newblock Molecular, spatial, and functional single-cell profiling of the
+  hypothalamic preoptic region.
+\newblock \emph{Science}, 362, 2018.
+
+\bibitem[Liu and Xie(2020)]{liu2020}
+Y.~Liu and J.~Xie.
+\newblock Cauchy combination test: a powerful test with analytic p-value
+  calculation under arbitrary dependency structures.
+\newblock \emph{Journal of the American Statistical Association}, 115:\penalty0
+  393--402, 2020.
+
+\bibitem[Meinshausen and B{\"u}hlmann(2010)]{meinshausen2010}
+N.~Meinshausen and P.~B{\"u}hlmann.
+\newblock Stability selection.
+\newblock \emph{Journal of the Royal Statistical Society B}, 72:\penalty0
+  417--473, 2010.
+
+\bibitem[DeTomaso and Yosef(2021)]{detomaso2021}
+D.~DeTomaso and N.~Yosef.
+\newblock Hotspot identifies informative gene modules across modalities of
+  single-cell genomics.
+\newblock \emph{Cell Systems}, 12:\penalty0 446--456, 2021.
+
+\end{thebibliography}

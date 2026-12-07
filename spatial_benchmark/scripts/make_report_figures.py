@@ -37,15 +37,8 @@ axes[1].set_xticks(x); axes[1].set_xticklabels(labs, fontsize=8); axes[1].set_yl
 axes[1].set_title("Recall by depth (precision of gated methods = 1.00)", fontsize=9)
 save(fig, "fig1_domain_sim.png")
 
-# 2. DLPFC comparator
-fig, axes = plt.subplots(1, 3, figsize=(11, 3.3))
-appr = ["kmeans_smooth", "ward_spatial", "majority (Kang 2025)", "STCC-average", "EnSDD-weights", "PCE (proposed)"]
-short = ["k-means\nsmooth", "Ward\nspatial", "majority", "STCC", "EnSDD", "PCE"]
-for j, s in enumerate(["151673", "151674"]):
-    d = pd.read_csv(R / f"dlpfc_cpu_comparator/{s}/r1_domains.csv").set_index("approach")
-    axes[0].bar(np.arange(6) + (j - .5) * .38, d.loc[appr, "ari"], .38, color=[MID, MID, BASE, LIGHT, LIGHT, ACC], alpha=1 if j == 0 else .55, label=s)
-axes[0].set_xticks(range(6)); axes[0].set_xticklabels(short, fontsize=7.5); axes[0].set_ylabel("ARI to manual layers")
-axes[0].set_title("Domains (dark = 151673, light = 151674)", fontsize=9)
+# 2. DLPFC comparator: null calls and spike-ins
+fig, axes = plt.subplots(1, 2, figsize=(9, 3.3)); axes = [None, *axes]
 keys = [("paper rule, same data (liberal)", "Kang liberal"), ("v1 stability (liberal rule, same data)", "v1 stability"),
         ("SplitStab combined (proposed)", "Combined"), ("global ACAT (BH<0.05)", "global ACAT")]
 for j, s in enumerate(["151673", "151674"]):
@@ -55,7 +48,7 @@ for j, s in enumerate(["151673", "151674"]):
     for i, v in enumerate(vals):
         axes[1].text(i + (j - .5) * .38, v + 1.5, str(v), ha="center", fontsize=6.5)
 axes[1].set_yscale("log"); axes[1].set_xticks(range(4)); axes[1].set_xticklabels([l for _, l in keys], fontsize=7.5)
-axes[1].set_ylabel("calls on a slice-calibrated null (of 6,000)"); axes[1].set_title("Null calls on real-slice null", fontsize=9)
+axes[1].set_ylabel("calls on a slice-calibrated null (of 6,000)"); axes[1].set_title("Null calls (dark = 151673, light = 151674)", fontsize=9)
 sp = []
 for s in ["151673", "151674"]:
     d = pd.read_csv(R / f"dlpfc_cpu_comparator/{s}/r3_spikein.csv"); d["s"] = s; sp.append(d)
@@ -69,23 +62,17 @@ axes[2].set_xlabel("% of presumed-null genes called"); axes[2].set_ylabel("% of 
 axes[2].set_title("Spike-ins (mean of 2 sections)", fontsize=9)
 save(fig, "fig2_dlpfc.png")
 
-# 3. Overall-SVG optimization (round 2) + focal audit
+# 3. Overall-SVG optimization (round 2)
 r = pd.read_csv(R / "svg_optimization_v2/ranking.csv")
 order = ["75/25 ensemble", "Moran log", "Adjusted Moran", "Refit Moran"]
 pats = ["gradient", "layer", "focal", "small_focal"]
 m = r.groupby("method")[["ap", "recall_at_realized_fdp_10", *pats]].mean().loc[order]
-f = pd.read_csv(R / "svg_focal_audit/ranking.csv").groupby("method")[pats].mean()
-fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.3))
+fig, ax0 = plt.subplots(figsize=(5.5, 3.3)); axes = [ax0]
 x = np.arange(len(order))
 axes[0].bar(x - .2, m.ap, .4, color=[BASE, BASE, MID, ACC], label="average precision")
 axes[0].bar(x + .2, m.recall_at_realized_fdp_10, .4, color=[BASE, BASE, MID, ACC], alpha=.45, label="recall at oracle 10 % FDP")
 axes[0].set_xticks(x); axes[0].set_xticklabels(["75/25\nensemble", "log Moran", "adjusted\nMoran", "Refit\nMoran"], fontsize=8)
 axes[0].set_ylim(0, 1); axes[0].legend(frameon=False, fontsize=7.5); axes[0].set_title("Round 2: 12 held-out seeds, 96 scenarios", fontsize=9)
-xx = np.arange(4)
-axes[1].bar(xx - .2, f.loc["Refit Moran"], .4, color=ACC, label="Refit Moran")
-axes[1].bar(xx + .2, f.loc["Refit Moran + focal"], .4, color=MID, label="Refit Moran + focal scan")
-axes[1].set_xticks(xx); axes[1].set_xticklabels(["gradient", "layer", "focal", "small focal"]); axes[1].set_ylim(0, 1)
-axes[1].set_ylabel("recall at oracle 10 % FDP"); axes[1].legend(frameon=False, fontsize=7.5); axes[1].set_title("Focal audit: 8 fresh seeds", fontsize=9)
 save(fig, "fig3_svg_opt.png")
 
 # 4. Real-section agreement

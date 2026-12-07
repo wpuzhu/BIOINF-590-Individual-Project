@@ -10,7 +10,7 @@ The project asks whether combining spatially variable gene (SVG) detectors finds
 |---|---|---|---|
 | Domain-marker simulation | Genes associated with inferred tissue domains | Six held-out signal tissues with layers or blobs and four all-null tissues. Compare same-count baselines, a single count split plus spatial gate, and the repeated combined pipeline at full and 25% depth. | Known truth for precision and recall. All-null calls measure false calls under the simulated nuisance conditions. |
 | Overall-SVG scoring | Genes with spatial variation anywhere in a section | Score eight measured inputs across Visium, MERFISH, seqFISH and Slide-seqV2 with a fixed rank ensemble. Compare component methods on shared eligible genes. | Cross-section overlap where pairs exist and top-list stability under location subsampling. |
-| DLPFC domain benchmark | Domain recovery and downstream domain-marker reliability | Compare CPU clustering with a profile that adds GraphST, STAGATE and SpaGCN. Use the same sections, seeds, gene cap and perturbation settings. | Manual-layer agreement, slice-calibrated null calls, spike-in recovery, adjacent-section overlap, depth/spot sensitivity and descriptive overall-SVG calls. |
+| DLPFC domain benchmark | Domain-marker reliability | Compare CPU clustering with a profile that adds GraphST, STAGATE and SpaGCN. Use the same sections, seeds, gene cap and perturbation settings. | Slice-calibrated null calls, spike-in recovery, adjacent-section overlap, depth/spot sensitivity and descriptive overall-SVG calls. |
 
 The domain pipeline learns regions on one count split, tests markers on the held-out counts and screens for spatial evidence. The repeated version also reports gene selection frequencies and uncertainty in inferred domains. The overall-SVG prototype instead aggregates graph and kernel ranks without learning regions. The proposed jointly calibrated family-level test is a separate future experiment.
 
@@ -44,9 +44,6 @@ The two input files and software versions are recorded in the [run provenance](.
 
 | Endpoint | Section 151673 | Section 151674 |
 |---|---:|---:|
-| Layer agreement, best single CPU caller (adjusted Rand index) | 0.239 | 0.320 |
-| Layer agreement, majority vote | 0.220 | 0.252 |
-| Layer agreement, pruned domain consensus | 0.205 | 0.307 |
 | Null calls, strict same-data domain rule | 0 | 0 |
 | Null calls, liberal same-data domain rule | 131 | 156 |
 | Null calls, same-data domain stability | 51 | 98 |
@@ -54,7 +51,7 @@ The two input files and software versions are recorded in the [run provenance](.
 | Null calls, prototype overall-SVG ACAT | 3,216 | 2,469 |
 | Null calls, prototype overall-SVG ACAT with split and stability | 719 | 424 |
 
-A single CPU caller had the highest layer agreement in each section. On one synthetic null draw per section, Combined and the strict baseline made zero domain-marker calls. The prototype overall-SVG ACAT called 41–54% of the 6,000 null genes per section. Splitting and stability reduced those counts, although hundreds of false calls remained. This flags calibration problems under the fitted slice nuisance model. [151673 null results](../spatial_benchmark/results/dlpfc_cpu_comparator/151673/r2_null.json) · [151674 null results](../spatial_benchmark/results/dlpfc_cpu_comparator/151674/r2_null.json)
+On one synthetic null draw per section, Combined and the strict baseline made zero domain-marker calls. The prototype overall-SVG ACAT called 41–54% of the 6,000 null genes per section. Splitting and stability reduced those counts, although hundreds of false calls remained. This flags calibration problems under the fitted slice nuisance model. [151673 null results](../spatial_benchmark/results/dlpfc_cpu_comparator/151673/r2_null.json) · [151674 null results](../spatial_benchmark/results/dlpfc_cpu_comparator/151674/r2_null.json)
 
 | Spike-in marker endpoint | Section 151673 | Section 151674 |
 |---|---:|---:|

@@ -6,7 +6,7 @@ See the [pilot findings](FRAMEWORK.md) and [proposed benchmark](../docs/benchmar
 |---|---|
 | `stbench/simulate.py` | Simulator with known domains and SVGs: Visium-like hex grid, layered or blob domains, soft boundaries, NB counts, non-spatial cell states. Also perturbation operators (depth thinning, spot dropout, coordinate jitter) |
 | `stbench/methods.py` | Domain callers (expression-only and spatial). Global SVG tests: Moran's I, Geary's C, a SPARK-X-style kernel test, HVG. The SpaGCN domain-SVG rule. ACAT and BH |
-| `stbench/ensemble.py` | Majority vote (paper baseline). Proposed co-association consensus with label-free weights and pruning, plus per-spot confidence |
+| `stbench/ensemble.py` | Domain consensus used by the marker pipeline (co-association with pruning and per-spot confidence), plus the majority-vote baseline |
 | `stbench/svg_aggregate.py` | Intersection reference (paper) vs ACAT and rank aggregation. Agreement score. Perturbation selection frequencies and stability diagnostics |
 | `scripts/run_pilot.py` | Pilot experiments E1–E5 |
 | `scripts/make_figures.py` | Figures and `results/pilot/summary.json` |

@@ -20,7 +20,7 @@ Six signal tissues (layered and blob-shaped) and four all-null tissues were eval
 | Single split and gate | 0 | 1.00 / 0.55 | 1.00 / 0.32 |
 | Combined | 0 | 1.00 / 0.58 | 1.00 / 0.30 |
 
-The all-null arm exposed reproducible false calls in the same-data stability pipeline. A single split and gate performed similarly to the combined procedure, making it an essential comparator. The pilot had limited independent tissues, and the branch's previous validation found modest and uncertain gains from pruning relative to majority vote. The recorded precision and null counts characterize this simulator configuration. [Validation data](results/validation/summary.json), [spot uncertainty](results/combined/figures/c2_spot_uncertainty.png), [gene uncertainty](results/combined/figures/c3_gene_uncertainty.png).
+The all-null arm exposed reproducible false calls in the same-data stability pipeline. A single split and gate performed similarly to the combined procedure, making it an essential comparator. The pilot had limited independent tissues. The recorded precision and null counts characterize this simulator configuration. [Validation data](results/validation/summary.json), [spot uncertainty](results/combined/figures/c2_spot_uncertainty.png), [gene uncertainty](results/combined/figures/c3_gene_uncertainty.png).
 
 ## What can be reproduced
 

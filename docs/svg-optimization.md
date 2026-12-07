@@ -38,26 +38,9 @@ On DLPFC sections 151673 and 151674, Refit Moran shared **89 of 100** top-ranked
 
 Round three used six fresh seeds and 48 scenarios to apply a fixed 10% BH procedure. On 24 mixed scenarios, Refit Moran recovered **58.5%** of true genes at **8.0% mean realized FDP**. It made zero calls across 24 entirely null scenarios. The prototype ACAT and sign-flip joint approaches made false calls in all 24. In a separate 12-seed ablation, residual Moran improved mean AP over log-normalized Moran even when given the **same spot totals** (0.806 versus 0.521) or the **same background exposure** (0.811 versus 0.525). [Fixed-threshold results](../spatial_benchmark/results/svg_optimization_v3/null_calibration.csv) · [Exposure ablation](../spatial_benchmark/results/svg_exposure_audit/ranking.csv)
 
-## Follow-up CPU experiment on focal signals
-
-The initial local scan could reward a single extreme residual. The new focal statistic smooths products of neighboring residuals over 8- and 24-neighbor windows. A single extreme value must interact with nearby residuals to contribute, and multiple positive products strengthen the local score. A pilot bank of 32 fitted-null draws standardizes the broad and local statistics. Another 199 draws calibrate the maximum over those statistics. The broad-only comparator uses the same fitted model and the same 199 draws.
-
-We used eight fresh seeds (7100–7107), with full and quarter depth, standard and stressed tissue geometry, and mixed and all-null tissues. This produced 64 scenarios. The broad score and focal extension saw the same genes, counts, coordinates and exposure in each scenario.
-
-| Endpoint | Refit Moran | Refit Moran + focal |
-|---|---:|---:|
-| Average precision | 0.800 | 0.783 |
-| Overall recall at the oracle 10% FDP cutoff | 62.7% | 57.9% |
-| Small-focal recall at that cutoff | 35.9% | 45.3% |
-| Overall recall with fixed nominal 10% BH | 59.0% | 53.7% |
-| Mean realized FDP with fixed nominal 10% BH | 7.3% | 9.9% |
-| Scenarios with any calls across 32 all-null scenarios | 0 | 0 |
-
-The small-focal gain was 9.4 percentage points (paired seed-bootstrap 95% percentile interval 5.6–13.8 points). Overall recall fell 4.8 points (interval for the change −7.7 to −2.1 points), with especially large losses for gradients and layers. Both methods made zero calls on entirely null tissues. In mixed tissues, where null and signal genes competed in the same decision, the focal extension produced a higher average false-discovery proportion. **Keep broad Refit Moran as the default for overall SVGs.** The focal score is a useful research option when small patches are the primary target. [Ranking by seed and pattern](../spatial_benchmark/results/svg_focal_audit/ranking.csv) · [Null and fixed-threshold results](../spatial_benchmark/results/svg_focal_audit/calibration.csv) · [Run configuration](../spatial_benchmark/results/svg_focal_audit/design.json)
-
 ## Decision and limitations
 
-The observed calibration is specific to these simulations. The count null assumes the specified depth mean and dispersion structure. Correlated technical noise, a mismeasured exposure, or a change in tissue composition could invalidate that null. With 199 draws, the smallest empirical p-value is 0.005, which limits BH power for sparse signals in large panels. The adjacent Visium sections share a donor and provide agreement evidence only. The next benchmark should compare official SPARK-X, nnSVG, Castl and a focal method such as Maxspin, with known-truth simulations from an external generator and independent donor sections. For a focal-first study, predefine focal recall and calibrate its decision separately. [Literature review](literature.md) · [Current CPU pipeline](pipeline.md)
+The observed calibration is specific to these simulations. The count null assumes the specified depth mean and dispersion structure. Correlated technical noise, a mismeasured exposure, or a change in tissue composition could invalidate that null. With 199 draws, the smallest empirical p-value is 0.005, which limits BH power for sparse signals in large panels. The adjacent Visium sections share a donor and provide agreement evidence only. The next benchmark should compare official SPARK-X, nnSVG, Hotspot and Castl, with known-truth simulations from an external generator and independent donor sections. The [two-stage null](null-refinement.md) removes the 0.005 floor. [Literature review](literature.md) · [Current CPU pipeline](pipeline.md)
 
 ## Reproduction
 
@@ -68,6 +51,6 @@ python scripts/run_svg_optimization.py --out results/reproduce_v1 --real
 python scripts/run_svg_optimization.py --out results/reproduce_v2 --seed-start 4100 --replicates 12 --refit --real
 python scripts/run_svg_optimization.py --out results/reproduce_v3 --seed-start 5100 --replicates 6 --refit
 python scripts/run_svg_optimization.py --out results/reproduce_exposure --seed-start 6100 --replicates 12 --exposure-only
-python scripts/run_focal_audit.py --out results/reproduce_focal_audit
+python scripts/run_null_refinement.py --out results/reproduce_null_refinement
 python -m unittest discover -s tests
 ```

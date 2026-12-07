@@ -33,11 +33,3 @@ class TestOverallSVG(unittest.TestCase):
         self.assertEqual(p[1], .05)
         self.assertEqual(p[2], 1.)
 
-    def test_focal_scan_uses_the_same_broad_score(self):
-        score, _ = calibrated_moran(self.counts, self.exposure, self.coords,
-                                   np.random.default_rng(2), null_draws=19)
-        broad, joint = calibrated_moran(self.counts, self.exposure, self.coords,
-                                       np.random.default_rng(2), null_draws=19, focal=True)
-        np.testing.assert_array_equal(score, broad[0])
-        self.assertTrue(np.isfinite(joint[0]).all())
-        self.assertEqual(joint[1][2], 1.)

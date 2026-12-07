@@ -50,18 +50,18 @@ def multiscale_svg(residuals, coordinates, rng, pilot_draws=24, null_draws=79):
     return observed, joint, (1 + exceedances) / (1 + null_draws)
 
 
-def calibrated_moran(counts, exposure, coordinates, rng, null_draws=199, *, focal=False):
+def calibrated_moran(counts, exposure, coordinates, rng, null_draws=199):
     """Refit an exposure-offset count model for each parametric null draw.
 
     Estimate dispersion separately above and below median exposure to allow
-    different count variances in shallow and deep locations. With focal=True,
-    also return a jointly calibrated scan of neighboring residual products.
+    different count variances in shallow and deep locations. Returns the
+    broad residual Moran score and its per-gene empirical p-value; see
+    stbench.refit_null for the two-stage p-values used by the pipeline.
     """
     graph = knn_weights(coordinates, 6).tocsr()
     exposure_total = exposure.sum()
     shallow = exposure <= np.median(exposure)
     depth_groups = (shallow, ~shallow)
-    windows = [knn_weights(coordinates, k).tocsr() for k in (8, 24)] if focal else []
 
     def fit(values):
         mean = exposure[:, None] * (values.sum(0) / exposure_total)
@@ -75,33 +75,13 @@ def calibrated_moran(counts, exposure, coordinates, rng, null_draws=199, *, foca
         return mean, dispersion, residuals
 
     def score(values):
-        products = values * (graph @ values)
-        energy = np.maximum((values**2).sum(0), 1e-12)
-        broad = products.sum(0) / energy
-        local = [np.max(window @ products, axis=0) * len(values) / energy for window in windows]
-        return np.stack([broad, *local])
+        return (values * (graph @ values)).sum(0) / np.maximum((values**2).sum(0), 1e-12)
 
     mean, dispersion, residuals = fit(counts)
     observed = score(residuals)
     size = 1 / dispersion
     probability = size / (size + mean)
-    def draw():
-        return score(fit(rng.negative_binomial(size, probability))[2])
-
-    # Independent pilot draws put the broad and local statistics on comparable scales.
-    if focal:
-        pilot = np.stack([draw() for _ in range(32)])
-        center = pilot.mean(0)
-        scale = np.maximum(pilot.std(0, ddof=1), 1e-8)
-        joint_observed = ((observed - center) / scale).max(0)
-        joint_exceed = np.zeros(counts.shape[1], dtype=int)
     exceed = np.zeros(counts.shape[1], dtype=int)
     for _ in range(null_draws):
-        null = draw()
-        exceed += null[0] >= observed[0]
-        if focal:
-            joint_exceed += ((null - center) / scale).max(0) >= joint_observed
-    broad = (observed[0], (1 + exceed) / (1 + null_draws))
-    if focal:
-        return broad, (joint_observed, (1 + joint_exceed) / (1 + null_draws))
-    return broad
+        exceed += score(fit(rng.negative_binomial(size, probability))[2]) >= observed
+    return observed, (1 + exceed) / (1 + null_draws)

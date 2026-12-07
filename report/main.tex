@@ -28,11 +28,10 @@ Spatial transcriptomics methods disagree about which genes are spatially variabl
 
 \section{Background and research questions}
 
-A spatially variable gene is one whose expression depends on location in a tissue section. The phrase covers three different questions, which need different tests \citep{cai2024}:
+A spatially variable gene is one whose expression depends on location in a tissue section. This report addresses two related questions, which need different tests \citep{cai2024}:
 \begin{itemize}\setlength\itemsep{0pt}
 \item \textbf{Overall SVG}: does expression vary with position anywhere in the section?
-\item \textbf{Domain marker}: is a gene enriched in one tissue region (domain) relative to the rest?
-\item \textbf{Cell-type-specific SVG}: does expression vary in space within one cell type?
+\item \textbf{Domain marker} (subtopic): is a gene enriched in one tissue region (domain) relative to the rest?
 \end{itemize}
 Benchmarks agree on four points. Callers disagree substantially \citep{charitakis2023,chen2024}. Many methods' $p$-values are miscalibrated, and SPARK-X and Moran's~I are strong simple baselines \citep{li2025,chenx2025}. Winners depend on tissue and platform \citep{atlas2025,kang2025}. Real-data ``truth'' is always a proxy: intersections of callers, Moran's~I, or differential expression between annotated domains \citep{kang2025,chenx2025}. Our reference benchmark, \citet{kang2025}, derived domain markers by a majority vote over domain methods followed by a SpaGCN-style marker rule on the same counts. Castl \citep{castl2026} aggregates SVG callers by ranks, Cauchy-combined $p$-values or permuted negative controls.
 
@@ -58,7 +57,7 @@ Each of $B=20$ replicates (10 on real data):
 \begin{enumerate}\setlength\itemsep{0pt}
 \item Keep a random 80\% of spots; append 10\% synthetic negative-control genes drawn from NB($\mu_g s_i,\beta_g$) with real size factors $s_i$.
 \item Count-split each count, $X^{(1)}\mid X\sim\mathrm{BetaBinomial}(X,\varepsilon\beta,(1-\varepsilon)\beta)$, $X^{(2)}=X-X^{(1)}$, $\varepsilon=0.5$ \citep{neufeld2024}.
-\item Find domains on $X^{(1)}$ with five CPU methods, prune weak methods by label-free scores, and form a weighted consensus with per-spot confidence (PCE).
+\item Find domains on $X^{(1)}$ with five CPU methods, prune weak methods by label-free scores, and form a weighted consensus with per-spot confidence.
 \item On $X^{(2)}$, among spots with confidence $\ge 0.6$, test each gene and domain with a depth-offset NB rate test (one-sided Wald, BH; call if $q<0.1$ and rate ratio $\ge1.2$).
 \item Require spatial evidence on $X^{(2)}$: Cauchy combination \citep{liu2020} of Moran's~I and a kernel test, BH $<0.05$.
 \end{enumerate}
@@ -97,16 +96,16 @@ Combined & 0 & 1.00 / 0.58 & 1.00 / 0.30\\\bottomrule
 \subsection{Domain markers on DLPFC (Q1, Q3)}
 \begin{figure}[t]\centering
 \includegraphics[width=\linewidth]{figures/fig2_dlpfc.png}
-\caption{CPU comparator on DLPFC 151673 and 151674. Left: agreement with manual layers. Middle: calls on one slice-calibrated null draw per section (log scale; 6,000 genes). Right: spike-in recall against calls among presumed-null genes.}\label{fig:dlpfc}
+\caption{CPU comparator on DLPFC 151673 and 151674. Left: calls on one slice-calibrated null draw per section (log scale; 6,000 genes). Right: spike-in recall against calls among presumed-null genes.}\label{fig:dlpfc}
 \end{figure}
-CPU domain methods agreed weakly with manual layers (ARI 0.15--0.32; Figure~\ref{fig:dlpfc}). The best single method beat every consensus in 151673, and pruning (PCE) came close to the best in 151674 (0.307 vs 0.320). On a slice-calibrated null, Combined and the strict rule made no domain-marker calls, the liberal same-data rule 131--156 and same-data stability 51--98. The prototype overall-SVG ACAT test called 41--54\% of null genes, a clear calibration failure. In spike-ins, Combined recovered 34--40\% of planted markers versus 51--56\% for the liberal rule, while calling 2.7\% of presumed-null genes versus 11--15\%. Recall rose from 9\% for 1.5-fold to 67--83\% for 3-fold spikes. At 25\% depth, Combined kept a Jaccard overlap of 0.27--0.30 with its full-depth list, against 0.11--0.18 for the strict rule. Between adjacent sections its list overlap was 0.60 (strict rule 0.51).
+On a slice-calibrated null (Figure~\ref{fig:dlpfc}), Combined and the strict rule made no domain-marker calls, the liberal same-data rule 131--156 and same-data stability 51--98. The prototype overall-SVG ACAT test called 41--54\% of null genes, a clear calibration failure. In spike-ins, Combined recovered 34--40\% of planted markers versus 51--56\% for the liberal rule, while calling 2.7\% of presumed-null genes versus 11--15\%. Recall rose from 9\% for 1.5-fold to 67--83\% for 3-fold spikes. At 25\% depth, Combined kept a Jaccard overlap of 0.27--0.30 with its full-depth list, against 0.11--0.18 for the strict rule. Between adjacent sections its list overlap was 0.60 (strict rule 0.51).
 
 \subsection{Overall SVGs in simulation (Q2)}
 \begin{figure}[t]\centering
-\includegraphics[width=\linewidth]{figures/fig3_svg_opt.png}
-\caption{Overall-SVG scores on held-out simulations. Left: average precision and recall at an oracle 10\% FDP (round 2). Right: per-pattern recall with and without the focal scan (focal audit).}\label{fig:opt}
+\includegraphics[width=0.6\linewidth]{figures/fig3_svg_opt.png}
+\caption{Overall-SVG scores on held-out simulations. Average precision and recall at an oracle 10\% FDP (round 2, 12 held-out seeds).}\label{fig:opt}
 \end{figure}
-Modelling counts mattered more than combining callers (Figure~\ref{fig:opt}). On 12 held-out seeds (96 scenarios), Refit Moran reached AP 0.81 and oracle recall 63\%, versus 0.51 and 23\% for log-normalised Moran and 0.46 and 19\% for the earlier 75/25 ensemble. The gain over adjusted Moran without refitting was 3.8 recall points (95\% seed-bootstrap interval 1.7--5.7). On six further seeds with BH at 10\%, Refit Moran recovered 59\% of true SVGs at 8.0\% realised FDP and made no calls on 24 all-null scenarios, while ACAT and the sign-flip joint test made false calls in all 24. Residual Moran beat log Moran even with the same exposure input (AP 0.81 vs 0.53), so the gain comes from the count model rather than from better depth estimates. Small focal patterns remain the weak point: the focal scan raised small-focal recall by 9.4 points (95\% interval 5.6--13.8) but lowered overall recall by 4.8 points, so broad Refit Moran stays the default.
+Modelling counts mattered more than combining callers (Figure~\ref{fig:opt}). On 12 held-out seeds (96 scenarios), Refit Moran reached AP 0.81 and oracle recall 63\%, versus 0.51 and 23\% for log-normalised Moran and 0.46 and 19\% for the earlier 75/25 ensemble. The gain over adjusted Moran without refitting was 3.8 recall points (95\% seed-bootstrap interval 1.7--5.7). On six further seeds with BH at 10\%, Refit Moran recovered 59\% of true SVGs at 8.0\% realised FDP and made no calls on 24 all-null scenarios, while ACAT and the sign-flip joint test made false calls in all 24. Residual Moran beat log Moran even with the same exposure input (AP 0.81 vs 0.53), so the gain comes from the count model rather than from better depth estimates. Small focal patterns remain the weakest pattern for every method.
 
 \subsection{Real-section agreement (Q3)}
 \begin{figure}[t]\centering

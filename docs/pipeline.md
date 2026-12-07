@@ -22,9 +22,9 @@ python scripts/predict_refit_moran.py data/DLPFC_151673.h5ad \
 
 ```bash
 python -m unittest discover -s tests
-python scripts/run_focal_audit.py --out results/reproduce_focal_audit
+python scripts/run_null_refinement.py --out results/reproduce_null_refinement
 ```
 
-The focal audit pairs two methods on identical simulated spots and genes. Use average precision and pattern-specific recall at a known-truth cutoff to study ranking. Use the fixed 10% Benjamini–Hochberg procedure and all-null tissues to study decisions. Treat repeated conditions from one seed as paired observations. Use adjacent-section overlap for technical agreement, and independent donors for biological reproducibility.
+The null-refinement run pairs all p-value methods on identical simulated spots and genes. Use average precision and pattern-specific recall at a known-truth cutoff to study ranking. Use the fixed 10% Benjamini–Hochberg procedure and all-null tissues to study decisions. Treat repeated conditions from one seed as paired observations. Use adjacent-section overlap for technical agreement, and independent donors for biological reproducibility.
 
 The [domain-marker workflow](../spatial_benchmark/FRAMEWORK.md) addresses a different question and has its own tests and saved results.
