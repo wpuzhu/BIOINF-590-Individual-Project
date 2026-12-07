@@ -1,0 +1,10 @@
+{
+  "independent_spatial_study": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142279/pdf/#page=6",
+    "genes": {"AQP4": "L1", "HPCAL1": "L2/3", "PVALB": "L4", "PCP4": "L5", "KRT17": "L6", "MBP": "white matter"}
+  },
+  "original_dataset_landmarks": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8095368/pdf/#page=5",
+    "genes": {"SNAP25": "gray matter", "MOBP": "white matter", "PCP4": "L5"}
+  }
+}

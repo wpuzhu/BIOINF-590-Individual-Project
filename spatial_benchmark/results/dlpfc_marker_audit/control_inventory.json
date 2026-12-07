@@ -1,0 +1,68 @@
+[
+  {
+    "sample": "151507",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  },
+  {
+    "sample": "151508",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  },
+  {
+    "sample": "151669",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  },
+  {
+    "sample": "151670",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  },
+  {
+    "sample": "151673",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  },
+  {
+    "sample": "151674",
+    "features": 33538,
+    "feature_columns": [
+      "gene_ids",
+      "feature_types",
+      "genome"
+    ],
+    "candidate_control_names": [],
+    "candidate_control_metadata": 0
+  }
+]

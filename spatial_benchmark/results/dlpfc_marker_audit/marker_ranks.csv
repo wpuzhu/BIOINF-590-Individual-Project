@@ -1,0 +1,163 @@
+donor,sample,method,panel,gene,region,rank
+1,151507,log_moran,independent_spatial_study,AQP4,L1,111
+1,151507,log_moran,independent_spatial_study,HPCAL1,L2/3,59
+1,151507,log_moran,independent_spatial_study,PVALB,L4,393
+1,151507,log_moran,independent_spatial_study,PCP4,L5,76
+1,151507,log_moran,independent_spatial_study,KRT17,L6,186
+1,151507,log_moran,independent_spatial_study,MBP,white matter,4
+1,151507,log_moran,original_dataset_landmarks,SNAP25,gray matter,26
+1,151507,log_moran,original_dataset_landmarks,MOBP,white matter,30
+1,151507,log_moran,original_dataset_landmarks,PCP4,L5,76
+1,151507,prior_ensemble,independent_spatial_study,AQP4,L1,112
+1,151507,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,105
+1,151507,prior_ensemble,independent_spatial_study,PVALB,L4,164
+1,151507,prior_ensemble,independent_spatial_study,PCP4,L5,117
+1,151507,prior_ensemble,independent_spatial_study,KRT17,L6,174
+1,151507,prior_ensemble,independent_spatial_study,MBP,white matter,12
+1,151507,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,15
+1,151507,prior_ensemble,original_dataset_landmarks,MOBP,white matter,33
+1,151507,prior_ensemble,original_dataset_landmarks,PCP4,L5,117
+1,151507,refit_moran,independent_spatial_study,AQP4,L1,59
+1,151507,refit_moran,independent_spatial_study,HPCAL1,L2/3,50
+1,151507,refit_moran,independent_spatial_study,PVALB,L4,368
+1,151507,refit_moran,independent_spatial_study,PCP4,L5,67
+1,151507,refit_moran,independent_spatial_study,KRT17,L6,138
+1,151507,refit_moran,independent_spatial_study,MBP,white matter,1
+1,151507,refit_moran,original_dataset_landmarks,SNAP25,gray matter,43
+1,151507,refit_moran,original_dataset_landmarks,MOBP,white matter,22
+1,151507,refit_moran,original_dataset_landmarks,PCP4,L5,67
+1,151508,log_moran,independent_spatial_study,AQP4,L1,84
+1,151508,log_moran,independent_spatial_study,HPCAL1,L2/3,52
+1,151508,log_moran,independent_spatial_study,PVALB,L4,635
+1,151508,log_moran,independent_spatial_study,PCP4,L5,65
+1,151508,log_moran,independent_spatial_study,KRT17,L6,515
+1,151508,log_moran,independent_spatial_study,MBP,white matter,15
+1,151508,log_moran,original_dataset_landmarks,SNAP25,gray matter,29
+1,151508,log_moran,original_dataset_landmarks,MOBP,white matter,50
+1,151508,log_moran,original_dataset_landmarks,PCP4,L5,65
+1,151508,prior_ensemble,independent_spatial_study,AQP4,L1,142
+1,151508,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,113
+1,151508,prior_ensemble,independent_spatial_study,PVALB,L4,574
+1,151508,prior_ensemble,independent_spatial_study,PCP4,L5,121
+1,151508,prior_ensemble,independent_spatial_study,KRT17,L6,338
+1,151508,prior_ensemble,independent_spatial_study,MBP,white matter,62
+1,151508,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,25
+1,151508,prior_ensemble,original_dataset_landmarks,MOBP,white matter,56
+1,151508,prior_ensemble,original_dataset_landmarks,PCP4,L5,121
+1,151508,refit_moran,independent_spatial_study,AQP4,L1,52
+1,151508,refit_moran,independent_spatial_study,HPCAL1,L2/3,49
+1,151508,refit_moran,independent_spatial_study,PVALB,L4,1081
+1,151508,refit_moran,independent_spatial_study,PCP4,L5,60
+1,151508,refit_moran,independent_spatial_study,KRT17,L6,235
+1,151508,refit_moran,independent_spatial_study,MBP,white matter,2
+1,151508,refit_moran,original_dataset_landmarks,SNAP25,gray matter,42
+1,151508,refit_moran,original_dataset_landmarks,MOBP,white matter,33
+1,151508,refit_moran,original_dataset_landmarks,PCP4,L5,60
+2,151669,log_moran,independent_spatial_study,AQP4,L1,479
+2,151669,log_moran,independent_spatial_study,HPCAL1,L2/3,51
+2,151669,log_moran,independent_spatial_study,PVALB,L4,148
+2,151669,log_moran,independent_spatial_study,PCP4,L5,40
+2,151669,log_moran,independent_spatial_study,KRT17,L6,54
+2,151669,log_moran,independent_spatial_study,MBP,white matter,6
+2,151669,log_moran,original_dataset_landmarks,SNAP25,gray matter,15
+2,151669,log_moran,original_dataset_landmarks,MOBP,white matter,93
+2,151669,log_moran,original_dataset_landmarks,PCP4,L5,40
+2,151669,prior_ensemble,independent_spatial_study,AQP4,L1,361
+2,151669,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,55
+2,151669,prior_ensemble,independent_spatial_study,PVALB,L4,60
+2,151669,prior_ensemble,independent_spatial_study,PCP4,L5,83
+2,151669,prior_ensemble,independent_spatial_study,KRT17,L6,48
+2,151669,prior_ensemble,independent_spatial_study,MBP,white matter,5
+2,151669,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,22
+2,151669,prior_ensemble,original_dataset_landmarks,MOBP,white matter,37
+2,151669,prior_ensemble,original_dataset_landmarks,PCP4,L5,83
+2,151669,refit_moran,independent_spatial_study,AQP4,L1,127
+2,151669,refit_moran,independent_spatial_study,HPCAL1,L2/3,28
+2,151669,refit_moran,independent_spatial_study,PVALB,L4,114
+2,151669,refit_moran,independent_spatial_study,PCP4,L5,43
+2,151669,refit_moran,independent_spatial_study,KRT17,L6,54
+2,151669,refit_moran,independent_spatial_study,MBP,white matter,2
+2,151669,refit_moran,original_dataset_landmarks,SNAP25,gray matter,34
+2,151669,refit_moran,original_dataset_landmarks,MOBP,white matter,70
+2,151669,refit_moran,original_dataset_landmarks,PCP4,L5,43
+2,151670,log_moran,independent_spatial_study,AQP4,L1,242
+2,151670,log_moran,independent_spatial_study,HPCAL1,L2/3,72
+2,151670,log_moran,independent_spatial_study,PVALB,L4,210
+2,151670,log_moran,independent_spatial_study,PCP4,L5,26
+2,151670,log_moran,independent_spatial_study,KRT17,L6,90
+2,151670,log_moran,independent_spatial_study,MBP,white matter,3
+2,151670,log_moran,original_dataset_landmarks,SNAP25,gray matter,15
+2,151670,log_moran,original_dataset_landmarks,MOBP,white matter,58
+2,151670,log_moran,original_dataset_landmarks,PCP4,L5,26
+2,151670,prior_ensemble,independent_spatial_study,AQP4,L1,236
+2,151670,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,119
+2,151670,prior_ensemble,independent_spatial_study,PVALB,L4,253
+2,151670,prior_ensemble,independent_spatial_study,PCP4,L5,38
+2,151670,prior_ensemble,independent_spatial_study,KRT17,L6,31
+2,151670,prior_ensemble,independent_spatial_study,MBP,white matter,4
+2,151670,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,12
+2,151670,prior_ensemble,original_dataset_landmarks,MOBP,white matter,25
+2,151670,prior_ensemble,original_dataset_landmarks,PCP4,L5,38
+2,151670,refit_moran,independent_spatial_study,AQP4,L1,82
+2,151670,refit_moran,independent_spatial_study,HPCAL1,L2/3,34
+2,151670,refit_moran,independent_spatial_study,PVALB,L4,170
+2,151670,refit_moran,independent_spatial_study,PCP4,L5,31
+2,151670,refit_moran,independent_spatial_study,KRT17,L6,64
+2,151670,refit_moran,independent_spatial_study,MBP,white matter,1
+2,151670,refit_moran,original_dataset_landmarks,SNAP25,gray matter,22
+2,151670,refit_moran,original_dataset_landmarks,MOBP,white matter,44
+2,151670,refit_moran,original_dataset_landmarks,PCP4,L5,31
+3,151673,log_moran,independent_spatial_study,AQP4,L1,337
+3,151673,log_moran,independent_spatial_study,HPCAL1,L2/3,137
+3,151673,log_moran,independent_spatial_study,PVALB,L4,429
+3,151673,log_moran,independent_spatial_study,PCP4,L5,76
+3,151673,log_moran,independent_spatial_study,KRT17,L6,217
+3,151673,log_moran,independent_spatial_study,MBP,white matter,1
+3,151673,log_moran,original_dataset_landmarks,SNAP25,gray matter,28
+3,151673,log_moran,original_dataset_landmarks,MOBP,white matter,5
+3,151673,log_moran,original_dataset_landmarks,PCP4,L5,76
+3,151673,prior_ensemble,independent_spatial_study,AQP4,L1,355
+3,151673,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,132
+3,151673,prior_ensemble,independent_spatial_study,PVALB,L4,324
+3,151673,prior_ensemble,independent_spatial_study,PCP4,L5,15
+3,151673,prior_ensemble,independent_spatial_study,KRT17,L6,45
+3,151673,prior_ensemble,independent_spatial_study,MBP,white matter,106
+3,151673,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,3
+3,151673,prior_ensemble,original_dataset_landmarks,MOBP,white matter,91
+3,151673,prior_ensemble,original_dataset_landmarks,PCP4,L5,15
+3,151673,refit_moran,independent_spatial_study,AQP4,L1,189
+3,151673,refit_moran,independent_spatial_study,HPCAL1,L2/3,111
+3,151673,refit_moran,independent_spatial_study,PVALB,L4,450
+3,151673,refit_moran,independent_spatial_study,PCP4,L5,89
+3,151673,refit_moran,independent_spatial_study,KRT17,L6,201
+3,151673,refit_moran,independent_spatial_study,MBP,white matter,1
+3,151673,refit_moran,original_dataset_landmarks,SNAP25,gray matter,35
+3,151673,refit_moran,original_dataset_landmarks,MOBP,white matter,6
+3,151673,refit_moran,original_dataset_landmarks,PCP4,L5,89
+3,151674,log_moran,independent_spatial_study,AQP4,L1,475
+3,151674,log_moran,independent_spatial_study,HPCAL1,L2/3,148
+3,151674,log_moran,independent_spatial_study,PVALB,L4,375
+3,151674,log_moran,independent_spatial_study,PCP4,L5,111
+3,151674,log_moran,independent_spatial_study,KRT17,L6,363
+3,151674,log_moran,independent_spatial_study,MBP,white matter,1
+3,151674,log_moran,original_dataset_landmarks,SNAP25,gray matter,37
+3,151674,log_moran,original_dataset_landmarks,MOBP,white matter,7
+3,151674,log_moran,original_dataset_landmarks,PCP4,L5,111
+3,151674,prior_ensemble,independent_spatial_study,AQP4,L1,547
+3,151674,prior_ensemble,independent_spatial_study,HPCAL1,L2/3,218
+3,151674,prior_ensemble,independent_spatial_study,PVALB,L4,278
+3,151674,prior_ensemble,independent_spatial_study,PCP4,L5,23
+3,151674,prior_ensemble,independent_spatial_study,KRT17,L6,101
+3,151674,prior_ensemble,independent_spatial_study,MBP,white matter,241
+3,151674,prior_ensemble,original_dataset_landmarks,SNAP25,gray matter,9
+3,151674,prior_ensemble,original_dataset_landmarks,MOBP,white matter,54
+3,151674,prior_ensemble,original_dataset_landmarks,PCP4,L5,23
+3,151674,refit_moran,independent_spatial_study,AQP4,L1,281
+3,151674,refit_moran,independent_spatial_study,HPCAL1,L2/3,126
+3,151674,refit_moran,independent_spatial_study,PVALB,L4,457
+3,151674,refit_moran,independent_spatial_study,PCP4,L5,114
+3,151674,refit_moran,independent_spatial_study,KRT17,L6,356
+3,151674,refit_moran,independent_spatial_study,MBP,white matter,1
+3,151674,refit_moran,original_dataset_landmarks,SNAP25,gray matter,38
+3,151674,refit_moran,original_dataset_landmarks,MOBP,white matter,7
+3,151674,refit_moran,original_dataset_landmarks,PCP4,L5,114

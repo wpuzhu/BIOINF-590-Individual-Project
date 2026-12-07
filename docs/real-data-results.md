@@ -38,3 +38,22 @@ python scripts/audit_refit_donors.py --data /path/to/local/h5ad --out results/ne
 ```
 
 The output includes the raw ranking scores for every shared gene and section, pairwise overlaps at four budgets, and input checksums.
+
+## Recovery of published cortical landmarks
+
+We scored the saved rankings against six cortical and white-matter markers reported in a separate spatial study. Its marker list was informed by earlier DLPFC literature, so it serves as an external positive reference for these sections. Three landmarks used in the original DLPFC study were analyzed separately. All listed genes were eligible. A recovery is one marker appearing in one section's top list. [Separate spatial study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11142279/pdf/#page=6) · [Original DLPFC study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8095368/pdf/#page=5)
+
+| Reference | Budget | Log Moran | Earlier ensemble | Refit Moran |
+|---|---:|---:|---:|---:|
+| Separate study, 36 marker–section opportunities | 50 | 8 | 9 | 12 |
+| Separate study, 36 marker–section opportunities | 100 | 18 | 13 | 20 |
+| Original landmarks, 18 opportunities | 50 | 12 | 12 | 13 |
+| Original landmarks, 18 opportunities | 100 | 17 | 16 | 17 |
+
+Refit Moran's gains over log Moran on the six-gene reference came from two donors. The third tied at both budgets. The six sections are paired within donors, and multiple sections can recover the same gene. These descriptive counts measure recovery of selected published positives. The inventory found no explicitly identifiable negative-control probes in the six cached inputs, so there is no measured negative-control call rate or real-tissue FDR estimate. [Per-section results](../spatial_benchmark/results/dlpfc_marker_audit/by_section.csv) · [Individual marker ranks](../spatial_benchmark/results/dlpfc_marker_audit/marker_ranks.csv) · [Control inventory](../spatial_benchmark/results/dlpfc_marker_audit/control_inventory.json)
+
+From `spatial_benchmark/`, reproduce the audit using the six downloaded H5AD files and saved rankings:
+
+```bash
+python scripts/audit_dlpfc_markers.py --ranks results/refit_donor_audit --data /path/to/local/h5ad --out results/new_marker_audit
+```
