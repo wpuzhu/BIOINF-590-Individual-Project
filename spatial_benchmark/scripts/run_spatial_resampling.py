@@ -61,15 +61,17 @@ def spatial_masks(coords, rng, repeats):
         order = rng.permutation(len(sizes))
         # Choose the deletion prefix closest to 20% while retaining >= 60%.
         sizes_removed = np.cumsum(sizes[order])
-        valid = np.flatnonzero(sizes_removed <= .4 * len(coords))
+        valid = np.flatnonzero((sizes_removed <= .4 * len(coords))
+                               & (len(coords) - sizes_removed >= 7))
         if not valid.size:
             raise ValueError("No usable spatial blocks")
         index = valid[np.argmin(abs(sizes_removed[valid] - .2 * len(coords)))]
         yield ~np.isin(assignment, order[:index + 1])
 
 
-def rank_values(scores):
-    order = np.argsort(-scores, kind="stable")
+def rank_values(scores, tie_break=None):
+    order = (np.argsort(-scores, kind="stable") if tie_break is None
+             else np.lexsort((tie_break, -scores)))
     ranks = np.empty_like(order)
     ranks[order] = np.arange(1, len(order) + 1)
     return ranks
