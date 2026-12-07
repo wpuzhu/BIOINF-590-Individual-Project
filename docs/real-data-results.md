@@ -57,3 +57,18 @@ From `spatial_benchmark/`, reproduce the audit using the six downloaded H5AD fil
 ```bash
 python scripts/audit_dlpfc_markers.py --ranks results/refit_donor_audit --data /path/to/local/h5ad --out results/new_marker_audit
 ```
+
+### Expanded exploratory panel
+
+We added six further markers reported in the same external spatial study to the original six-gene reference. Eleven of the twelve markers passed the common-panel eligibility screen. MT-RNR2 was absent from the ranked panel and was excluded from the denominator. This yields 66 marker–section opportunities. The expansion uses the same six sections and is a sensitivity check on the reference panel. [External study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11142279/pdf/#page=6)
+
+| Budget | Log Moran | Earlier ensemble | Refit Moran |
+|---|---:|---:|---:|
+| Top 50 | 20/66 | 23/66 | 21/66 |
+| Top 100 | 37/66 | 31/66 | 36/66 |
+
+At top 100, Refit Moran tied log Moran in donor 1 (14 vs. 14), led in donor 2 (17 vs. 16), and trailed in donor 3 (5 vs. 7). The earlier apparent gain depends on which published positives are used. There is still no measured assay negative-control endpoint in these Visium files. [Donor-level results](../spatial_benchmark/results/dlpfc_marker_audit_expanded/by_donor.csv) · [Marker ranks](../spatial_benchmark/results/dlpfc_marker_audit_expanded/marker_ranks.csv)
+
+```bash
+python scripts/audit_dlpfc_markers.py --ranks results/refit_donor_audit --data /path/to/local/h5ad --reference configs/dlpfc_marker_reference_expanded.json --out results/new_expanded_marker_audit
+```

@@ -10,6 +10,8 @@
 
 Refit Moran tests spatial autocorrelation after adjusting for spot depth and gene count variance. It is the lead **candidate method** from the known-truth benchmark. The real-data audit asks whether its rankings recur across sections and donors. Agreement measures reproducibility. Realized false-discovery rates require known truth or an independently justified reference.
 
+- [Confirmatory benchmark](docs/confirmatory-benchmark.md) covers the official Hotspot comparison, the refitting ablation, and the external and real-tissue validation protocols.
+
 ## Supporting material
 
 [Literature review](docs/literature.md) · [Dataset and software catalog](docs/resources.md) · [Earlier experiments and reports](docs/earlier-work.md)

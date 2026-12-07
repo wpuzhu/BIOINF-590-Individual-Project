@@ -1,0 +1,321 @@
+seed,depth,stress,all_null,method,null_fraction_at_005,bh_calls,bh_false_discovery_proportion,bh_recall
+9100,1.0,False,False,Moran 1 strata fixed,0.035,33,0.06060606060606061,0.775
+9100,1.0,False,False,Moran 1 strata refit,0.055,36,0.08333333333333333,0.825
+9100,1.0,False,False,Moran 2 strata fixed,0.05,33,0.09090909090909091,0.75
+9100,1.0,False,False,Moran 2 strata refit,0.055,33,0.09090909090909091,0.75
+9100,1.0,False,False,Official Hotspot,0.045,39,0.15384615384615385,0.825
+9100,1.0,False,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9100,1.0,False,True,Moran 1 strata refit,0.03333333333333333,0,0.0,
+9100,1.0,False,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9100,1.0,False,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9100,1.0,False,True,Official Hotspot,0.05416666666666667,0,0.0,
+9100,1.0,True,False,Moran 1 strata fixed,0.065,31,0.0967741935483871,0.7
+9100,1.0,True,False,Moran 1 strata refit,0.08,36,0.16666666666666666,0.75
+9100,1.0,True,False,Moran 2 strata fixed,0.055,30,0.1,0.675
+9100,1.0,True,False,Moran 2 strata refit,0.07,29,0.06896551724137931,0.675
+9100,1.0,True,False,Official Hotspot,0.075,32,0.1875,0.65
+9100,1.0,True,True,Moran 1 strata fixed,0.058333333333333334,0,0.0,
+9100,1.0,True,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9100,1.0,True,True,Moran 2 strata fixed,0.04583333333333333,0,0.0,
+9100,1.0,True,True,Moran 2 strata refit,0.05416666666666667,0,0.0,
+9100,1.0,True,True,Official Hotspot,0.05416666666666667,0,0.0,
+9100,0.25,False,False,Moran 1 strata fixed,0.045,14,0.0,0.35
+9100,0.25,False,False,Moran 1 strata refit,0.05,14,0.0,0.35
+9100,0.25,False,False,Moran 2 strata fixed,0.025,14,0.0,0.35
+9100,0.25,False,False,Moran 2 strata refit,0.035,14,0.0,0.35
+9100,0.25,False,False,Official Hotspot,0.03,14,0.0,0.35
+9100,0.25,False,True,Moran 1 strata fixed,0.03333333333333333,0,0.0,
+9100,0.25,False,True,Moran 1 strata refit,0.0375,0,0.0,
+9100,0.25,False,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9100,0.25,False,True,Moran 2 strata refit,0.0375,0,0.0,
+9100,0.25,False,True,Official Hotspot,0.029166666666666667,0,0.0,
+9100,0.25,True,False,Moran 1 strata fixed,0.04,15,0.06666666666666667,0.35
+9100,0.25,True,False,Moran 1 strata refit,0.05,15,0.06666666666666667,0.35
+9100,0.25,True,False,Moran 2 strata fixed,0.05,16,0.0625,0.375
+9100,0.25,True,False,Moran 2 strata refit,0.05,17,0.11764705882352941,0.375
+9100,0.25,True,False,Official Hotspot,0.05,20,0.2,0.4
+9100,0.25,True,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9100,0.25,True,True,Moran 1 strata refit,0.0375,0,0.0,
+9100,0.25,True,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9100,0.25,True,True,Moran 2 strata refit,0.0375,0,0.0,
+9100,0.25,True,True,Official Hotspot,0.025,0,0.0,
+9101,1.0,False,False,Moran 1 strata fixed,0.05,36,0.08333333333333333,0.825
+9101,1.0,False,False,Moran 1 strata refit,0.055,39,0.1282051282051282,0.85
+9101,1.0,False,False,Moran 2 strata fixed,0.055,32,0.0,0.8
+9101,1.0,False,False,Moran 2 strata refit,0.055,36,0.08333333333333333,0.825
+9101,1.0,False,False,Official Hotspot,0.04,36,0.05555555555555555,0.85
+9101,1.0,False,True,Moran 1 strata fixed,0.016666666666666666,0,0.0,
+9101,1.0,False,True,Moran 1 strata refit,0.020833333333333332,0,0.0,
+9101,1.0,False,True,Moran 2 strata fixed,0.025,0,0.0,
+9101,1.0,False,True,Moran 2 strata refit,0.025,0,0.0,
+9101,1.0,False,True,Official Hotspot,0.029166666666666667,0,0.0,
+9101,1.0,True,False,Moran 1 strata fixed,0.04,34,0.08823529411764706,0.775
+9101,1.0,True,False,Moran 1 strata refit,0.045,34,0.08823529411764706,0.775
+9101,1.0,True,False,Moran 2 strata fixed,0.045,38,0.15789473684210525,0.8
+9101,1.0,True,False,Moran 2 strata refit,0.04,37,0.13513513513513514,0.8
+9101,1.0,True,False,Official Hotspot,0.04,32,0.0625,0.75
+9101,1.0,True,True,Moran 1 strata fixed,0.05416666666666667,0,0.0,
+9101,1.0,True,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9101,1.0,True,True,Moran 2 strata fixed,0.04583333333333333,0,0.0,
+9101,1.0,True,True,Moran 2 strata refit,0.058333333333333334,0,0.0,
+9101,1.0,True,True,Official Hotspot,0.0375,0,0.0,
+9101,0.25,False,False,Moran 1 strata fixed,0.05,21,0.14285714285714285,0.45
+9101,0.25,False,False,Moran 1 strata refit,0.05,21,0.14285714285714285,0.45
+9101,0.25,False,False,Moran 2 strata fixed,0.05,19,0.05263157894736842,0.45
+9101,0.25,False,False,Moran 2 strata refit,0.065,19,0.05263157894736842,0.45
+9101,0.25,False,False,Official Hotspot,0.05,28,0.21428571428571427,0.55
+9101,0.25,False,True,Moran 1 strata fixed,0.020833333333333332,0,0.0,
+9101,0.25,False,True,Moran 1 strata refit,0.020833333333333332,0,0.0,
+9101,0.25,False,True,Moran 2 strata fixed,0.025,0,0.0,
+9101,0.25,False,True,Moran 2 strata refit,0.025,0,0.0,
+9101,0.25,False,True,Official Hotspot,0.016666666666666666,0,0.0,
+9101,0.25,True,False,Moran 1 strata fixed,0.055,19,0.0,0.475
+9101,0.25,True,False,Moran 1 strata refit,0.075,24,0.041666666666666664,0.575
+9101,0.25,True,False,Moran 2 strata fixed,0.07,25,0.08,0.575
+9101,0.25,True,False,Moran 2 strata refit,0.065,26,0.11538461538461539,0.575
+9101,0.25,True,False,Official Hotspot,0.04,23,0.08695652173913043,0.525
+9101,0.25,True,True,Moran 1 strata fixed,0.05416666666666667,0,0.0,
+9101,0.25,True,True,Moran 1 strata refit,0.07083333333333333,0,0.0,
+9101,0.25,True,True,Moran 2 strata fixed,0.058333333333333334,0,0.0,
+9101,0.25,True,True,Moran 2 strata refit,0.0625,0,0.0,
+9101,0.25,True,True,Official Hotspot,0.06666666666666667,2,1.0,
+9102,1.0,False,False,Moran 1 strata fixed,0.025,29,0.034482758620689655,0.7
+9102,1.0,False,False,Moran 1 strata refit,0.035,29,0.034482758620689655,0.7
+9102,1.0,False,False,Moran 2 strata fixed,0.025,30,0.03333333333333333,0.725
+9102,1.0,False,False,Moran 2 strata refit,0.03,30,0.03333333333333333,0.725
+9102,1.0,False,False,Official Hotspot,0.04,31,0.0,0.775
+9102,1.0,False,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9102,1.0,False,True,Moran 1 strata refit,0.03333333333333333,0,0.0,
+9102,1.0,False,True,Moran 2 strata fixed,0.03333333333333333,0,0.0,
+9102,1.0,False,True,Moran 2 strata refit,0.041666666666666664,0,0.0,
+9102,1.0,False,True,Official Hotspot,0.05,0,0.0,
+9102,1.0,True,False,Moran 1 strata fixed,0.035,33,0.0,0.825
+9102,1.0,True,False,Moran 1 strata refit,0.035,34,0.0,0.85
+9102,1.0,True,False,Moran 2 strata fixed,0.015,34,0.029411764705882353,0.825
+9102,1.0,True,False,Moran 2 strata refit,0.015,34,0.029411764705882353,0.825
+9102,1.0,True,False,Official Hotspot,0.03,32,0.03125,0.775
+9102,1.0,True,True,Moran 1 strata fixed,0.020833333333333332,0,0.0,
+9102,1.0,True,True,Moran 1 strata refit,0.03333333333333333,0,0.0,
+9102,1.0,True,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9102,1.0,True,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9102,1.0,True,True,Official Hotspot,0.029166666666666667,0,0.0,
+9102,0.25,False,False,Moran 1 strata fixed,0.055,29,0.13793103448275862,0.625
+9102,0.25,False,False,Moran 1 strata refit,0.055,29,0.13793103448275862,0.625
+9102,0.25,False,False,Moran 2 strata fixed,0.045,26,0.038461538461538464,0.625
+9102,0.25,False,False,Moran 2 strata refit,0.05,28,0.10714285714285714,0.625
+9102,0.25,False,False,Official Hotspot,0.05,33,0.18181818181818182,0.675
+9102,0.25,False,True,Moran 1 strata fixed,0.025,0,0.0,
+9102,0.25,False,True,Moran 1 strata refit,0.0375,0,0.0,
+9102,0.25,False,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9102,0.25,False,True,Moran 2 strata refit,0.041666666666666664,0,0.0,
+9102,0.25,False,True,Official Hotspot,0.03333333333333333,0,0.0,
+9102,0.25,True,False,Moran 1 strata fixed,0.055,17,0.0,0.425
+9102,0.25,True,False,Moran 1 strata refit,0.075,19,0.05263157894736842,0.45
+9102,0.25,True,False,Moran 2 strata fixed,0.045,20,0.05,0.475
+9102,0.25,True,False,Moran 2 strata refit,0.06,21,0.09523809523809523,0.475
+9102,0.25,True,False,Official Hotspot,0.04,20,0.1,0.45
+9102,0.25,True,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9102,0.25,True,True,Moran 1 strata refit,0.029166666666666667,0,0.0,
+9102,0.25,True,True,Moran 2 strata fixed,0.025,0,0.0,
+9102,0.25,True,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9102,0.25,True,True,Official Hotspot,0.03333333333333333,1,1.0,
+9103,1.0,False,False,Moran 1 strata fixed,0.02,28,0.0,0.7
+9103,1.0,False,False,Moran 1 strata refit,0.025,28,0.0,0.7
+9103,1.0,False,False,Moran 2 strata fixed,0.025,28,0.03571428571428571,0.675
+9103,1.0,False,False,Moran 2 strata refit,0.03,28,0.03571428571428571,0.675
+9103,1.0,False,False,Official Hotspot,0.035,28,0.0,0.7
+9103,1.0,False,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9103,1.0,False,True,Moran 1 strata refit,0.0375,0,0.0,
+9103,1.0,False,True,Moran 2 strata fixed,0.03333333333333333,0,0.0,
+9103,1.0,False,True,Moran 2 strata refit,0.0375,0,0.0,
+9103,1.0,False,True,Official Hotspot,0.041666666666666664,0,0.0,
+9103,1.0,True,False,Moran 1 strata fixed,0.045,32,0.09375,0.725
+9103,1.0,True,False,Moran 1 strata refit,0.045,32,0.0625,0.75
+9103,1.0,True,False,Moran 2 strata fixed,0.045,29,0.10344827586206896,0.65
+9103,1.0,True,False,Moran 2 strata refit,0.045,29,0.06896551724137931,0.675
+9103,1.0,True,False,Official Hotspot,0.02,30,0.06666666666666667,0.7
+9103,1.0,True,True,Moran 1 strata fixed,0.025,0,0.0,
+9103,1.0,True,True,Moran 1 strata refit,0.029166666666666667,0,0.0,
+9103,1.0,True,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9103,1.0,True,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9103,1.0,True,True,Official Hotspot,0.0375,1,1.0,
+9103,0.25,False,False,Moran 1 strata fixed,0.05,17,0.058823529411764705,0.4
+9103,0.25,False,False,Moran 1 strata refit,0.06,17,0.058823529411764705,0.4
+9103,0.25,False,False,Moran 2 strata fixed,0.06,19,0.10526315789473684,0.425
+9103,0.25,False,False,Moran 2 strata refit,0.07,20,0.15,0.425
+9103,0.25,False,False,Official Hotspot,0.055,22,0.13636363636363635,0.475
+9103,0.25,False,True,Moran 1 strata fixed,0.025,0,0.0,
+9103,0.25,False,True,Moran 1 strata refit,0.025,0,0.0,
+9103,0.25,False,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9103,0.25,False,True,Moran 2 strata refit,0.03333333333333333,0,0.0,
+9103,0.25,False,True,Official Hotspot,0.029166666666666667,0,0.0,
+9103,0.25,True,False,Moran 1 strata fixed,0.055,15,0.0,0.375
+9103,0.25,True,False,Moran 1 strata refit,0.06,15,0.0,0.375
+9103,0.25,True,False,Moran 2 strata fixed,0.06,17,0.058823529411764705,0.4
+9103,0.25,True,False,Moran 2 strata refit,0.055,16,0.0,0.4
+9103,0.25,True,False,Official Hotspot,0.04,18,0.1111111111111111,0.4
+9103,0.25,True,True,Moran 1 strata fixed,0.0625,0,0.0,
+9103,0.25,True,True,Moran 1 strata refit,0.07083333333333333,0,0.0,
+9103,0.25,True,True,Moran 2 strata fixed,0.05,0,0.0,
+9103,0.25,True,True,Moran 2 strata refit,0.06666666666666667,0,0.0,
+9103,0.25,True,True,Official Hotspot,0.03333333333333333,0,0.0,
+9104,1.0,False,False,Moran 1 strata fixed,0.045,38,0.07894736842105263,0.875
+9104,1.0,False,False,Moran 1 strata refit,0.055,38,0.07894736842105263,0.875
+9104,1.0,False,False,Moran 2 strata fixed,0.035,37,0.10810810810810811,0.825
+9104,1.0,False,False,Moran 2 strata refit,0.045,38,0.10526315789473684,0.85
+9104,1.0,False,False,Official Hotspot,0.04,39,0.1282051282051282,0.85
+9104,1.0,False,True,Moran 1 strata fixed,0.03333333333333333,0,0.0,
+9104,1.0,False,True,Moran 1 strata refit,0.041666666666666664,0,0.0,
+9104,1.0,False,True,Moran 2 strata fixed,0.020833333333333332,0,0.0,
+9104,1.0,False,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9104,1.0,False,True,Official Hotspot,0.016666666666666666,0,0.0,
+9104,1.0,True,False,Moran 1 strata fixed,0.055,35,0.08571428571428572,0.8
+9104,1.0,True,False,Moran 1 strata refit,0.07,34,0.08823529411764706,0.775
+9104,1.0,True,False,Moran 2 strata fixed,0.045,37,0.10810810810810811,0.825
+9104,1.0,True,False,Moran 2 strata refit,0.07,32,0.0625,0.75
+9104,1.0,True,False,Official Hotspot,0.04,34,0.08823529411764706,0.775
+9104,1.0,True,True,Moran 1 strata fixed,0.04583333333333333,0,0.0,
+9104,1.0,True,True,Moran 1 strata refit,0.05416666666666667,0,0.0,
+9104,1.0,True,True,Moran 2 strata fixed,0.0375,0,0.0,
+9104,1.0,True,True,Moran 2 strata refit,0.05,0,0.0,
+9104,1.0,True,True,Official Hotspot,0.03333333333333333,0,0.0,
+9104,0.25,False,False,Moran 1 strata fixed,0.03,18,0.0,0.45
+9104,0.25,False,False,Moran 1 strata refit,0.04,19,0.0,0.475
+9104,0.25,False,False,Moran 2 strata fixed,0.03,18,0.0,0.45
+9104,0.25,False,False,Moran 2 strata refit,0.03,25,0.0,0.625
+9104,0.25,False,False,Official Hotspot,0.045,25,0.04,0.6
+9104,0.25,False,True,Moran 1 strata fixed,0.058333333333333334,0,0.0,
+9104,0.25,False,True,Moran 1 strata refit,0.06666666666666667,0,0.0,
+9104,0.25,False,True,Moran 2 strata fixed,0.05,0,0.0,
+9104,0.25,False,True,Moran 2 strata refit,0.0625,0,0.0,
+9104,0.25,False,True,Official Hotspot,0.0375,2,1.0,
+9104,0.25,True,False,Moran 1 strata fixed,0.04,25,0.08,0.575
+9104,0.25,True,False,Moran 1 strata refit,0.05,26,0.11538461538461539,0.575
+9104,0.25,True,False,Moran 2 strata fixed,0.04,25,0.12,0.55
+9104,0.25,True,False,Moran 2 strata refit,0.04,25,0.12,0.55
+9104,0.25,True,False,Official Hotspot,0.03,25,0.12,0.55
+9104,0.25,True,True,Moran 1 strata fixed,0.058333333333333334,0,0.0,
+9104,0.25,True,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9104,0.25,True,True,Moran 2 strata fixed,0.04583333333333333,0,0.0,
+9104,0.25,True,True,Moran 2 strata refit,0.05,0,0.0,
+9104,0.25,True,True,Official Hotspot,0.029166666666666667,0,0.0,
+9105,1.0,False,False,Moran 1 strata fixed,0.04,39,0.10256410256410256,0.875
+9105,1.0,False,False,Moran 1 strata refit,0.06,39,0.10256410256410256,0.875
+9105,1.0,False,False,Moran 2 strata fixed,0.05,38,0.10526315789473684,0.85
+9105,1.0,False,False,Moran 2 strata refit,0.055,38,0.10526315789473684,0.85
+9105,1.0,False,False,Official Hotspot,0.05,38,0.07894736842105263,0.875
+9105,1.0,False,True,Moran 1 strata fixed,0.04583333333333333,0,0.0,
+9105,1.0,False,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9105,1.0,False,True,Moran 2 strata fixed,0.05416666666666667,0,0.0,
+9105,1.0,False,True,Moran 2 strata refit,0.06666666666666667,0,0.0,
+9105,1.0,False,True,Official Hotspot,0.06666666666666667,1,1.0,
+9105,1.0,True,False,Moran 1 strata fixed,0.08,33,0.09090909090909091,0.75
+9105,1.0,True,False,Moran 1 strata refit,0.08,32,0.125,0.7
+9105,1.0,True,False,Moran 2 strata fixed,0.065,29,0.06896551724137931,0.675
+9105,1.0,True,False,Moran 2 strata refit,0.07,31,0.06451612903225806,0.725
+9105,1.0,True,False,Official Hotspot,0.04,33,0.15151515151515152,0.7
+9105,1.0,True,True,Moran 1 strata fixed,0.0625,0,0.0,
+9105,1.0,True,True,Moran 1 strata refit,0.07916666666666666,0,0.0,
+9105,1.0,True,True,Moran 2 strata fixed,0.075,0,0.0,
+9105,1.0,True,True,Moran 2 strata refit,0.0875,0,0.0,
+9105,1.0,True,True,Official Hotspot,0.0375,1,1.0,
+9105,0.25,False,False,Moran 1 strata fixed,0.02,24,0.041666666666666664,0.575
+9105,0.25,False,False,Moran 1 strata refit,0.025,24,0.041666666666666664,0.575
+9105,0.25,False,False,Moran 2 strata fixed,0.025,20,0.05,0.475
+9105,0.25,False,False,Moran 2 strata refit,0.035,24,0.08333333333333333,0.55
+9105,0.25,False,False,Official Hotspot,0.03,23,0.0,0.575
+9105,0.25,False,True,Moran 1 strata fixed,0.05,0,0.0,
+9105,0.25,False,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9105,0.25,False,True,Moran 2 strata fixed,0.041666666666666664,0,0.0,
+9105,0.25,False,True,Moran 2 strata refit,0.058333333333333334,0,0.0,
+9105,0.25,False,True,Official Hotspot,0.05,0,0.0,
+9105,0.25,True,False,Moran 1 strata fixed,0.055,19,0.05263157894736842,0.45
+9105,0.25,True,False,Moran 1 strata refit,0.065,19,0.05263157894736842,0.45
+9105,0.25,True,False,Moran 2 strata fixed,0.04,19,0.05263157894736842,0.45
+9105,0.25,True,False,Moran 2 strata refit,0.045,19,0.05263157894736842,0.45
+9105,0.25,True,False,Official Hotspot,0.045,23,0.08695652173913043,0.525
+9105,0.25,True,True,Moran 1 strata fixed,0.0625,0,0.0,
+9105,0.25,True,True,Moran 1 strata refit,0.0625,0,0.0,
+9105,0.25,True,True,Moran 2 strata fixed,0.05,0,0.0,
+9105,0.25,True,True,Moran 2 strata refit,0.0625,0,0.0,
+9105,0.25,True,True,Official Hotspot,0.05416666666666667,4,1.0,
+9106,1.0,False,False,Moran 1 strata fixed,0.06,39,0.10256410256410256,0.875
+9106,1.0,False,False,Moran 1 strata refit,0.065,38,0.07894736842105263,0.875
+9106,1.0,False,False,Moran 2 strata fixed,0.05,36,0.08333333333333333,0.825
+9106,1.0,False,False,Moran 2 strata refit,0.055,40,0.1,0.9
+9106,1.0,False,False,Official Hotspot,0.055,42,0.09523809523809523,0.95
+9106,1.0,False,True,Moran 1 strata fixed,0.0375,0,0.0,
+9106,1.0,False,True,Moran 1 strata refit,0.0375,0,0.0,
+9106,1.0,False,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9106,1.0,False,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9106,1.0,False,True,Official Hotspot,0.03333333333333333,0,0.0,
+9106,1.0,True,False,Moran 1 strata fixed,0.065,39,0.07692307692307693,0.9
+9106,1.0,True,False,Moran 1 strata refit,0.07,41,0.0975609756097561,0.925
+9106,1.0,True,False,Moran 2 strata fixed,0.06,38,0.07894736842105263,0.875
+9106,1.0,True,False,Moran 2 strata refit,0.06,38,0.07894736842105263,0.875
+9106,1.0,True,False,Official Hotspot,0.055,40,0.15,0.85
+9106,1.0,True,True,Moran 1 strata fixed,0.04583333333333333,0,0.0,
+9106,1.0,True,True,Moran 1 strata refit,0.05416666666666667,0,0.0,
+9106,1.0,True,True,Moran 2 strata fixed,0.0375,0,0.0,
+9106,1.0,True,True,Moran 2 strata refit,0.029166666666666667,0,0.0,
+9106,1.0,True,True,Official Hotspot,0.025,0,0.0,
+9106,0.25,False,False,Moran 1 strata fixed,0.035,18,0.05555555555555555,0.425
+9106,0.25,False,False,Moran 1 strata refit,0.04,18,0.05555555555555555,0.425
+9106,0.25,False,False,Moran 2 strata fixed,0.03,20,0.1,0.45
+9106,0.25,False,False,Moran 2 strata refit,0.03,21,0.09523809523809523,0.475
+9106,0.25,False,False,Official Hotspot,0.06,22,0.13636363636363635,0.475
+9106,0.25,False,True,Moran 1 strata fixed,0.05,0,0.0,
+9106,0.25,False,True,Moran 1 strata refit,0.05,0,0.0,
+9106,0.25,False,True,Moran 2 strata fixed,0.05,0,0.0,
+9106,0.25,False,True,Moran 2 strata refit,0.05,0,0.0,
+9106,0.25,False,True,Official Hotspot,0.058333333333333334,2,1.0,
+9106,0.25,True,False,Moran 1 strata fixed,0.045,26,0.07692307692307693,0.6
+9106,0.25,True,False,Moran 1 strata refit,0.055,26,0.07692307692307693,0.6
+9106,0.25,True,False,Moran 2 strata fixed,0.045,24,0.041666666666666664,0.575
+9106,0.25,True,False,Moran 2 strata refit,0.055,25,0.08,0.575
+9106,0.25,True,False,Official Hotspot,0.04,25,0.08,0.575
+9106,0.25,True,True,Moran 1 strata fixed,0.04583333333333333,0,0.0,
+9106,0.25,True,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9106,0.25,True,True,Moran 2 strata fixed,0.04583333333333333,0,0.0,
+9106,0.25,True,True,Moran 2 strata refit,0.05416666666666667,0,0.0,
+9106,0.25,True,True,Official Hotspot,0.04583333333333333,2,1.0,
+9107,1.0,False,False,Moran 1 strata fixed,0.045,34,0.058823529411764705,0.8
+9107,1.0,False,False,Moran 1 strata refit,0.05,34,0.058823529411764705,0.8
+9107,1.0,False,False,Moran 2 strata fixed,0.055,33,0.030303030303030304,0.8
+9107,1.0,False,False,Moran 2 strata refit,0.06,37,0.10810810810810811,0.825
+9107,1.0,False,False,Official Hotspot,0.04,38,0.13157894736842105,0.825
+9107,1.0,False,True,Moran 1 strata fixed,0.05,0,0.0,
+9107,1.0,False,True,Moran 1 strata refit,0.058333333333333334,0,0.0,
+9107,1.0,False,True,Moran 2 strata fixed,0.041666666666666664,0,0.0,
+9107,1.0,False,True,Moran 2 strata refit,0.05416666666666667,0,0.0,
+9107,1.0,False,True,Official Hotspot,0.0625,0,0.0,
+9107,1.0,True,False,Moran 1 strata fixed,0.065,32,0.125,0.7
+9107,1.0,True,False,Moran 1 strata refit,0.075,32,0.125,0.7
+9107,1.0,True,False,Moran 2 strata fixed,0.06,32,0.125,0.7
+9107,1.0,True,False,Moran 2 strata refit,0.06,32,0.125,0.7
+9107,1.0,True,False,Official Hotspot,0.06,30,0.1,0.675
+9107,1.0,True,True,Moran 1 strata fixed,0.029166666666666667,0,0.0,
+9107,1.0,True,True,Moran 1 strata refit,0.029166666666666667,0,0.0,
+9107,1.0,True,True,Moran 2 strata fixed,0.029166666666666667,0,0.0,
+9107,1.0,True,True,Moran 2 strata refit,0.03333333333333333,0,0.0,
+9107,1.0,True,True,Official Hotspot,0.03333333333333333,0,0.0,
+9107,0.25,False,False,Moran 1 strata fixed,0.035,21,0.09523809523809523,0.475
+9107,0.25,False,False,Moran 1 strata refit,0.035,22,0.13636363636363635,0.475
+9107,0.25,False,False,Moran 2 strata fixed,0.035,25,0.16,0.525
+9107,0.25,False,False,Moran 2 strata refit,0.05,26,0.19230769230769232,0.525
+9107,0.25,False,False,Official Hotspot,0.04,22,0.13636363636363635,0.475
+9107,0.25,False,True,Moran 1 strata fixed,0.0375,0,0.0,
+9107,0.25,False,True,Moran 1 strata refit,0.05416666666666667,0,0.0,
+9107,0.25,False,True,Moran 2 strata fixed,0.04583333333333333,0,0.0,
+9107,0.25,False,True,Moran 2 strata refit,0.05,0,0.0,
+9107,0.25,False,True,Official Hotspot,0.04583333333333333,1,1.0,
+9107,0.25,True,False,Moran 1 strata fixed,0.035,20,0.05,0.475
+9107,0.25,True,False,Moran 1 strata refit,0.04,20,0.05,0.475
+9107,0.25,True,False,Moran 2 strata fixed,0.04,20,0.05,0.475
+9107,0.25,True,False,Moran 2 strata refit,0.04,20,0.05,0.475
+9107,0.25,True,False,Official Hotspot,0.03,22,0.09090909090909091,0.5
+9107,0.25,True,True,Moran 1 strata fixed,0.05,0,0.0,
+9107,0.25,True,True,Moran 1 strata refit,0.05,0,0.0,
+9107,0.25,True,True,Moran 2 strata fixed,0.05,0,0.0,
+9107,0.25,True,True,Moran 2 strata refit,0.05416666666666667,0,0.0,
+9107,0.25,True,True,Official Hotspot,0.016666666666666666,2,1.0,

@@ -1,0 +1,14 @@
+{
+  "seed_start": 9100,
+  "seeds": 8,
+  "draws": 199,
+  "neighbors": 6,
+  "software": {
+    "hotspotsc": "1.1.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "anndata": "0.14.0"
+  },
+  "exposure": "simulator exposure supplied to all methods",
+  "device": "CPU"
+}

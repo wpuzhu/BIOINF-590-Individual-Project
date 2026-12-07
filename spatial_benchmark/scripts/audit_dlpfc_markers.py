@@ -52,6 +52,8 @@ def main():
     results.to_csv(args.out / "by_section.csv", index=False)
     results.groupby(["panel", "method", "k"], as_index=False)[["eligible", "recovered"]].sum().to_csv(
         args.out / "summary.csv", index=False)
+    results.groupby(["donor", "panel", "k", "method"], as_index=False)[["recovered", "eligible"]].sum().to_csv(
+        args.out / "by_donor.csv", index=False)
     pd.DataFrame(detail).to_csv(args.out / "marker_ranks.csv", index=False)
     (args.out / "control_inventory.json").write_text(json.dumps(controls, indent=2) + "\n")
 
