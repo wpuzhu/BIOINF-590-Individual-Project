@@ -28,4 +28,4 @@ Acquire raw or minimally processed counts, coordinates and sample metadata. Reco
 
 Cross-language exchange should preserve sparse integer counts, stable gene and location IDs, x/y units, section IDs, sample grouping, and layer or marker labels where present. Standardize outputs to section, gene, method, score, raw p-value, effect if defined, run/seed, input gene universe and status. Check spot and gene order after conversion between AnnData and SpatialExperiment.
 
-Official detector wrappers and external acquisitions are planned for the new benchmark. The branch contains CPU stand-ins plus a DLPFC runner and optional domain callers. The latter's mirror input should be checked against spatialLIBD before benchmark use.
+Official Hotspot and the external scDesign3 pilot are documented in the current benchmark. Official SPARK-X, nnSVG and Castl comparisons remain planned.

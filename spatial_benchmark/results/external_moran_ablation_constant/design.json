@@ -1,0 +1,47 @@
+{
+  "source": "https://zenodo.org/records/18193366",
+  "input_files": {
+    "19_10x_Visium_Human_Breast_Cancer.h5ad": {
+      "seed": 20261208,
+      "sha256": "6d7b28faa066c603d81eee84fbbc2c2ce19cbfe6b3ea5316f5d314bbaa2d0dfa",
+      "locations": 1000,
+      "available_locations": 2518,
+      "null_features": 50
+    },
+    "24_slide_seqv2_Mouse_Hippocampus.h5ad": {
+      "seed": 20261209,
+      "sha256": "d64e7daf7d7f4fe4446de8c480677f19254dc43e0c666b9944bebf6fd0876316",
+      "locations": 1000,
+      "available_locations": 29309,
+      "null_features": 10
+    },
+    "32_10x_Xenium_Human_Colon_Cancer.h5ad": {
+      "seed": 20261210,
+      "sha256": "cc0402bc17342379a09e59535a12f83c2bdcab232099ec9ef871b440761186d4",
+      "locations": 1000,
+      "available_locations": 5561,
+      "null_features": 50
+    },
+    "34_MERFISH_Human_cortex.h5ad": {
+      "seed": 20261211,
+      "sha256": "bfcc2e0f25f16b72cbb0a9bee6467295ea5cfdb4bb57b07f545dcb23f8d48819",
+      "locations": 1000,
+      "available_locations": 9259,
+      "null_features": 25
+    }
+  },
+  "draws": 199,
+  "bh_level": 0.1,
+  "positive_strengths": [
+    0.05,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "exposure": "constant mean synthetic library size",
+  "panel": "zero spatial variance copy and one positive copy per template; zero copies only for all-null",
+  "depths": [
+    1,
+    0.25
+  ]
+}

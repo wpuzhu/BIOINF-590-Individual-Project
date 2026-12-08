@@ -19,8 +19,9 @@ Official Hotspot 1.1.3 and four matched Moran calibration variants completed 64 
 | Two strata, fixed fit | 62.2% | 7.1% | 0/32 |
 | Two strata, refitted | 63.5% | 8.2% | 0/32 |
 | Official Hotspot | 64.5% | 10.0% | 11/32 |
+| Log Moran, normal-approximation p-values | 91.5% | 81.9% | 32/32 |
 
-Ranking was close. AP was 0.822 for both Moran variants and 0.818 for Hotspot. At fixed dispersion stratification, refitting modestly increased both recall and realised FDP. Two dispersion strata conferred no clear advantage on this batch. The 199-draw floor can make the Moran procedures conservative, especially on all-null tissues. The contrast with Hotspot cannot isolate calibration because the official workflows also differ in graph weighting, statistic, and count model. These are results on the project generator. [Raw rankings](../spatial_benchmark/results/refit_hotspot_cpu/ranking.csv) · [Calibration](../spatial_benchmark/results/refit_hotspot_cpu/calibration.csv) · [Versions and design](../spatial_benchmark/results/refit_hotspot_cpu/design.json)
+Ranking was close among depth-aware methods. AP was 0.822 for both residual Moran variants and 0.818 for Hotspot. Log Moran used classical Moran’s I on log-normalized counts with each simulated spot’s observed library total. Its AP was 0.549, and its high nominal-threshold recall came with substantial false discovery. At fixed dispersion stratification, refitting modestly increased both recall and realised FDP. Two dispersion strata conferred no clear advantage on this batch. The 199-draw floor can make the Moran procedures conservative, especially on all-null tissues. The contrast with Hotspot cannot isolate calibration because the official workflows also differ in graph weighting, statistic, and count model. These are results on the project generator. [Raw rankings](../spatial_benchmark/results/refit_hotspot_cpu/ranking.csv) · [Calibration](../spatial_benchmark/results/refit_hotspot_cpu/calibration.csv) · [Versions and design](../spatial_benchmark/results/refit_hotspot_cpu/design.json)
 
 ## 2. External benchmark and official comparators
 
@@ -36,4 +37,7 @@ From `spatial_benchmark/`, install the usual scientific Python dependencies and 
 
 ```bash
 python scripts/run_refit_hotspot.py --out results/new_refit_hotspot
+python scripts/run_log_moran_baseline.py --existing results/new_refit_hotspot --out results/new_log_moran
 ```
+
+The [external Experiment B pilot](external-moran-ablation.md) applies the four Moran variants to four public scDesign3 datasets and checks exposure sensitivity.

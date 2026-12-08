@@ -1,0 +1,81 @@
+dataset,depth,all_null,genes,positives,method,calls,false_calls,realized_fdp,recall,marginal_null_rate
+19_10x_Visium_Human_Breast_Cancer,1.0,False,100,50,Moran 1 strata fixed,33,3,0.09090909090909091,0.6,0.08
+19_10x_Visium_Human_Breast_Cancer,1.0,False,100,50,Moran 1 strata refit,33,3,0.09090909090909091,0.6,0.1
+19_10x_Visium_Human_Breast_Cancer,1.0,False,100,50,Moran 2 strata fixed,33,3,0.09090909090909091,0.6,0.08
+19_10x_Visium_Human_Breast_Cancer,1.0,False,100,50,Moran 2 strata refit,33,3,0.09090909090909091,0.6,0.1
+19_10x_Visium_Human_Breast_Cancer,0.25,False,100,50,Moran 1 strata fixed,32,4,0.125,0.56,0.1
+19_10x_Visium_Human_Breast_Cancer,0.25,False,100,50,Moran 1 strata refit,36,4,0.1111111111111111,0.64,0.12
+19_10x_Visium_Human_Breast_Cancer,0.25,False,100,50,Moran 2 strata fixed,32,4,0.125,0.56,0.1
+19_10x_Visium_Human_Breast_Cancer,0.25,False,100,50,Moran 2 strata refit,36,4,0.1111111111111111,0.64,0.12
+19_10x_Visium_Human_Breast_Cancer,1.0,True,50,0,Moran 1 strata fixed,0,0,0.0,,0.08
+19_10x_Visium_Human_Breast_Cancer,1.0,True,50,0,Moran 1 strata refit,0,0,0.0,,0.1
+19_10x_Visium_Human_Breast_Cancer,1.0,True,50,0,Moran 2 strata fixed,0,0,0.0,,0.08
+19_10x_Visium_Human_Breast_Cancer,1.0,True,50,0,Moran 2 strata refit,0,0,0.0,,0.1
+19_10x_Visium_Human_Breast_Cancer,0.25,True,50,0,Moran 1 strata fixed,0,0,0.0,,0.06
+19_10x_Visium_Human_Breast_Cancer,0.25,True,50,0,Moran 1 strata refit,0,0,0.0,,0.08
+19_10x_Visium_Human_Breast_Cancer,0.25,True,50,0,Moran 2 strata fixed,0,0,0.0,,0.06
+19_10x_Visium_Human_Breast_Cancer,0.25,True,50,0,Moran 2 strata refit,0,0,0.0,,0.08
+24_slide_seqv2_Mouse_Hippocampus,1.0,False,20,10,Moran 1 strata fixed,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,False,20,10,Moran 1 strata refit,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,False,20,10,Moran 2 strata fixed,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,False,20,10,Moran 2 strata refit,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,False,20,10,Moran 1 strata fixed,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,False,20,10,Moran 1 strata refit,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,False,20,10,Moran 2 strata fixed,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,False,20,10,Moran 2 strata refit,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,True,10,0,Moran 1 strata fixed,0,0,0.0,,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,True,10,0,Moran 1 strata refit,0,0,0.0,,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,True,10,0,Moran 2 strata fixed,0,0,0.0,,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,True,10,0,Moran 2 strata refit,0,0,0.0,,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,True,10,0,Moran 1 strata fixed,0,0,0.0,,0.1
+24_slide_seqv2_Mouse_Hippocampus,0.25,True,10,0,Moran 1 strata refit,0,0,0.0,,0.1
+24_slide_seqv2_Mouse_Hippocampus,0.25,True,10,0,Moran 2 strata fixed,0,0,0.0,,0.1
+24_slide_seqv2_Mouse_Hippocampus,0.25,True,10,0,Moran 2 strata refit,0,0,0.0,,0.1
+32_10x_Xenium_Human_Colon_Cancer,1.0,False,100,50,Moran 1 strata fixed,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,False,100,50,Moran 1 strata refit,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,False,100,50,Moran 2 strata fixed,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,False,100,50,Moran 2 strata refit,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,False,100,50,Moran 1 strata fixed,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,False,100,50,Moran 1 strata refit,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,False,100,50,Moran 2 strata fixed,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,False,100,50,Moran 2 strata refit,25,0,0.0,0.5,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,True,50,0,Moran 1 strata fixed,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,True,50,0,Moran 1 strata refit,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,True,50,0,Moran 2 strata fixed,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,1.0,True,50,0,Moran 2 strata refit,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,True,50,0,Moran 1 strata fixed,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,True,50,0,Moran 1 strata refit,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,True,50,0,Moran 2 strata fixed,0,0,0.0,,0.0
+32_10x_Xenium_Human_Colon_Cancer,0.25,True,50,0,Moran 2 strata refit,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,1.0,False,50,25,Moran 1 strata fixed,0,0,0.0,0.0,0.0
+34_MERFISH_Human_cortex,1.0,False,50,25,Moran 1 strata refit,0,0,0.0,0.0,0.0
+34_MERFISH_Human_cortex,1.0,False,50,25,Moran 2 strata fixed,0,0,0.0,0.0,0.0
+34_MERFISH_Human_cortex,1.0,False,50,25,Moran 2 strata refit,0,0,0.0,0.0,0.0
+34_MERFISH_Human_cortex,0.25,False,50,25,Moran 1 strata fixed,0,0,0.0,0.0,0.04
+34_MERFISH_Human_cortex,0.25,False,50,25,Moran 1 strata refit,0,0,0.0,0.0,0.04
+34_MERFISH_Human_cortex,0.25,False,50,25,Moran 2 strata fixed,0,0,0.0,0.0,0.04
+34_MERFISH_Human_cortex,0.25,False,50,25,Moran 2 strata refit,0,0,0.0,0.0,0.04
+34_MERFISH_Human_cortex,1.0,True,25,0,Moran 1 strata fixed,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,1.0,True,25,0,Moran 1 strata refit,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,1.0,True,25,0,Moran 2 strata fixed,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,1.0,True,25,0,Moran 2 strata refit,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,0.25,True,25,0,Moran 1 strata fixed,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,0.25,True,25,0,Moran 1 strata refit,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,0.25,True,25,0,Moran 2 strata fixed,0,0,0.0,,0.0
+34_MERFISH_Human_cortex,0.25,True,25,0,Moran 2 strata refit,0,0,0.0,,0.0
+19_10x_Visium_Human_Breast_Cancer,1.0,False,100,50,Log Moran,94,47,0.5,0.94,0.94
+19_10x_Visium_Human_Breast_Cancer,0.25,False,100,50,Log Moran,78,38,0.48717948717948717,0.8,0.68
+19_10x_Visium_Human_Breast_Cancer,1.0,True,50,0,Log Moran,47,47,1.0,,0.94
+19_10x_Visium_Human_Breast_Cancer,0.25,True,50,0,Log Moran,41,41,1.0,,0.78
+24_slide_seqv2_Mouse_Hippocampus,1.0,False,20,10,Log Moran,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,False,20,10,Log Moran,4,0,0.0,0.4,0.0
+24_slide_seqv2_Mouse_Hippocampus,1.0,True,10,0,Log Moran,0,0,0.0,,0.0
+24_slide_seqv2_Mouse_Hippocampus,0.25,True,10,0,Log Moran,1,1,1.0,,0.1
+32_10x_Xenium_Human_Colon_Cancer,1.0,False,100,50,Log Moran,51,19,0.37254901960784315,0.64,0.36
+32_10x_Xenium_Human_Colon_Cancer,0.25,False,100,50,Log Moran,40,10,0.25,0.6,0.2
+32_10x_Xenium_Human_Colon_Cancer,1.0,True,50,0,Log Moran,18,18,1.0,,0.36
+32_10x_Xenium_Human_Colon_Cancer,0.25,True,50,0,Log Moran,7,7,1.0,,0.22
+34_MERFISH_Human_cortex,1.0,False,50,25,Log Moran,2,0,0.0,0.08,0.08
+34_MERFISH_Human_cortex,0.25,False,50,25,Log Moran,2,0,0.0,0.08,0.16
+34_MERFISH_Human_cortex,1.0,True,25,0,Log Moran,0,0,0.0,,0.08
+34_MERFISH_Human_cortex,0.25,True,25,0,Log Moran,0,0,0.0,,0.08

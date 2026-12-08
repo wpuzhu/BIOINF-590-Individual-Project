@@ -1,19 +1,20 @@
-# BIOINF 590 · Spatially variable genes in real tissue
+# BIOINF 590 · Overall spatially variable genes
 
-**Can we find spatial expression patterns worth following up at a fixed discovery budget?** The project uses measured tissue to compare reproducibility and known-truth controls to check the trade-off between finding more signals and making more false calls.
+**Does modeling RNA count variation improve which spatial genes we follow up, and are the resulting lists reliable?** We compare classical log-normalized Moran’s I with depth-adjusted residual Moran. The primary target is section-wide spatial variation in expression.
 
-## Start with the real results
+## Main findings
 
-- [Six DLPFC sections from three donors](docs/real-data-results.md) compares Refit Moran, log-normalized Moran and the earlier ensemble on a common gene panel across four list sizes.
-- [Choosing a candidate list without ground truth](docs/real-data-decisions.md) explains how to use replication, negative controls and follow-up budgets to judge the precision–recall trade-off.
-- [Run the CPU pipeline](docs/pipeline.md) to rank candidates from a local count H5AD.
+| Question | Current evidence |
+|---|---|
+| Does count adjustment help? | Residual Moran improved ranking in our simulations. On the public simulation pilot with synthetic library exposure, log-Moran ranked better, and the expanded real DLPFC marker audit showed similar recovery. [Original benchmark](docs/confirmatory-benchmark.md) · [External benchmark](docs/external-moran-ablation.md) · [Real tissue](docs/real-data-results.md) |
+| Do depth strata or refitting help? | In matched tests they shifted some calls without clear improvements in real marker recovery or rank stability. One-dispersion fixed fit is the simpler residual comparator. [Ablation on Visium and seqFISH](docs/real-moran-ablation.md) |
+| Can we trust a call? | Nominal FDR and realized false discoveries diverged on external simulations. On real data, prioritize a fixed budget and quantify rank stability. Report Monte Carlo precision separately. [Spatial resampling](docs/spatial-resampling.md) · [Decision guide](docs/real-data-decisions.md) |
 
-Refit Moran tests spatial autocorrelation after adjusting for spot depth and gene count variance. It is the lead **candidate method** from the known-truth benchmark. The real-data audit asks whether its rankings recur across sections and donors. Agreement measures reproducibility. Realized false-discovery rates require known truth or an independently justified reference.
+## Pipeline and evidence
 
-- [Confirmatory benchmark](docs/confirmatory-benchmark.md) covers the official Hotspot comparison, the refitting ablation, and the external and real-tissue validation protocols.
+- [CPU prediction pipeline](docs/pipeline.md) exports spatial scores, ranks, top-50/top-100 frequencies and Monte Carlo tail intervals.
+- [Benchmark protocol](docs/benchmark.md) explains the matched comparisons and remaining validation.
+- [Reproduction index](spatial_benchmark/README.md) maps the runnable scripts to their outputs.
+- [Literature review](docs/literature.md) · [Dataset and software catalog](docs/resources.md) · [Earlier overall-SVG experiments](docs/earlier-work.md)
 
-- [Spatial resampling](docs/spatial-resampling.md) compares per-gene score and rank stability and Monte Carlo uncertainty across calibration methods.
-
-## Supporting material
-
-[Literature review](docs/literature.md) · [Dataset and software catalog](docs/resources.md) · [Earlier experiments and reports](docs/earlier-work.md)
+Domain-specific SVGs are a future extension. The [domain-SVG extension branch](https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/domain-svg-extension) preserves that pilot, code, and outputs.

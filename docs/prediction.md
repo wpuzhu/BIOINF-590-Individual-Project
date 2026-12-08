@@ -1,6 +1,6 @@
 # Direct SVG prediction on measured tissues
 
-The direct runner scores **overall SVG candidates** using the branch's existing spatial statistics and a fixed rank ensemble. It reads each measured section independently. It fits no model, tunes no weights against annotations, and runs no simulation benchmark. The domain-marker pilot has its own [workflow and results](../spatial_benchmark/FRAMEWORK.md).
+The direct runner scores **overall SVG candidates** using the branch's existing spatial statistics and a fixed rank ensemble. It reads each measured section independently. It fits no model, tunes no weights against annotations, and runs no simulation benchmark. The domain-marker pilot has its own [workflow and results](https://github.com/wpuzhu/BIOINF-590-Individual-Project/blob/domain-svg-extension/spatial_benchmark/FRAMEWORK.md).
 
 ```mermaid
 flowchart TD

@@ -1,6 +1,6 @@
 # CPU pipeline for overall SVGs
 
-**Raw counts and spot coordinates → exposure and gene filtering → depth-adjusted residuals → spatial scores and simulated null → ranked candidates.** Refit Moran is the current lead. Use the [optimization report](svg-optimization.md) for the evidence and the [literature review](literature.md) for external comparators.
+**Raw counts and spot coordinates → exposure and gene filtering → depth-adjusted residuals → spatial scores and simulated null → ranked candidates.** This command uses two depth strata and refitted calibration. Benchmark comparisons also include simpler fixed-fit variants and classical log-Moran. Use the [optimization report](svg-optimization.md) for the evidence and the [literature review](literature.md) for external comparators.
 
 ## Run a local section
 
@@ -35,4 +35,4 @@ python scripts/run_focal_audit.py --out results/reproduce_focal_audit
 
 The focal audit pairs two methods on identical simulated spots and genes. Use average precision and pattern-specific recall at a known-truth cutoff to study ranking. Use the fixed 10% Benjamini–Hochberg procedure and all-null tissues to study decisions. Treat repeated conditions from one seed as paired observations. Use adjacent-section overlap for technical agreement, and independent donors for biological reproducibility.
 
-The [domain-marker workflow](../spatial_benchmark/FRAMEWORK.md) addresses a different question and has its own tests and saved results.
+The [domain-marker workflow](https://github.com/wpuzhu/BIOINF-590-Individual-Project/blob/domain-svg-extension/spatial_benchmark/FRAMEWORK.md) addresses a different question and has its own tests and saved results.
