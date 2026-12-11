@@ -1,0 +1,27 @@
+{
+  "question": "Does estimating dispersion by depth stratum (S1) fix calibration when dispersion differs by depth?",
+  "ratios": [
+    0.125,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": 6,
+  "seed_start": 9300,
+  "depths": [
+    1.0,
+    0.25
+  ],
+  "draws": 199,
+  "grid": "20x20",
+  "null_genes": 400,
+  "svg_genes": "20 gradient + 20 layer + 20 focal (mixed panels only)",
+  "dispersion": "phi_shallow/phi_deep = ratio; geometric mean = base phi ~ 1/logU(2, 30)",
+  "null": "fixed-fit parametric bootstrap, same draws for both variants",
+  "graph": "6-NN, row-normalised",
+  "calls": "BH at 10% within each scenario",
+  "device": "CPU"
+}
