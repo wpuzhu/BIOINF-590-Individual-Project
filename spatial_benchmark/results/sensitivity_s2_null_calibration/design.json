@@ -1,0 +1,21 @@
+{
+  "question": "Are fixed-fit (primary) and refit (S2) null p-values calibrated when parameters are estimated?",
+  "reference": "oracle null using the true mean and dispersion",
+  "genes_per_regime": 2000,
+  "draws": 999,
+  "spots": [
+    100,
+    400
+  ],
+  "nb_size": [
+    1.0,
+    5.0,
+    50.0
+  ],
+  "mean_count_per_spot": "log-uniform 0.03 to 20",
+  "exposure": "left-to-right gradient as in the project simulator",
+  "all_genes_null": true,
+  "graph": "6-NN, row-normalised",
+  "dispersion_model": "one per gene (primary)",
+  "device": "CPU"
+}
