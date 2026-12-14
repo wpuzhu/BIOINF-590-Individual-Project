@@ -1,0 +1,83 @@
+method,p_best,mean_rank,rank_lo,rank_hi,friedman_p,scenario
+Stouffer [screened],0.564,2.6425,1.0,9.0,8.086495106068734e-59,inject_global
+Residual Moran k=20,0.119,4.7945,1.0,13.0,8.086495106068734e-59,inject_global
+Castl rank (official) [screened],0.01,5.1595,2.0,10.024999999999864,8.086495106068734e-59,inject_global
+Moran log k=20,0.108,6.036,1.0,14.0,8.086495106068734e-59,inject_global
+Residual Moran k=10,0.0895,6.04,1.0,16.0,8.086495106068734e-59,inject_global
+Mean rank [screened],0.0,6.2465,3.0,12.0,8.086495106068734e-59,inject_global
+Moran log k=10,0.0945,6.268,1.0,16.0,8.086495106068734e-59,inject_global
+Stouffer,0.006,7.712,2.0,13.0,8.086495106068734e-59,inject_global
+Hotspot normal model,0.0035,8.6135,3.0,15.0,8.086495106068734e-59,inject_global
+Fisher [screened],0.005,9.9815,2.0,19.0,8.086495106068734e-59,inject_global
+RRA (Kolde) [screened],0.0,10.1235,5.0,16.0,8.086495106068734e-59,inject_global
+Mean rank,0.0,12.1365,8.0,19.0,8.086495106068734e-59,inject_global
+Residual Moran,0.0005,12.31,4.0,20.0,8.086495106068734e-59,inject_global
+Castl rank (official),0.0,13.449,8.0,21.0,8.086495106068734e-59,inject_global
+RRA (Kolde),0.0,15.464,12.0,22.0,8.086495106068734e-59,inject_global
+Moran log,0.0,16.8515,13.0,23.0,8.086495106068734e-59,inject_global
+Cauchy/ACAT [screened],0.0,17.7425,4.0,23.0,8.086495106068734e-59,inject_global
+Harmonic mean p [screened],0.0,18.4185,4.0,24.0,8.086495106068734e-59,inject_global
+Geary log,0.0,18.733,15.0,25.0,8.086495106068734e-59,inject_global
+Refit Moran,0.0,19.912,14.0,25.0,8.086495106068734e-59,inject_global
+Residual Moran k=4,0.0,20.8035,14.0,27.0,8.086495106068734e-59,inject_global
+Bonferroni min-p [screened],0.0,21.0265,9.0,26.0,8.086495106068734e-59,inject_global
+Hotspot k=10,0.0,23.243,13.0,29.0,8.086495106068734e-59,inject_global
+Moran log k=4,0.0,23.361,17.0,29.0,8.086495106068734e-59,inject_global
+Fisher,0.0,23.507,18.0,28.0,8.086495106068734e-59,inject_global
+Castl p-value (official) [screened],0.0,23.684,11.975000000000001,31.0,8.086495106068734e-59,inject_global
+Hotspot,0.0,26.07,20.0,30.0,8.086495106068734e-59,inject_global
+Hotspot k=6,0.0,27.085,21.0,32.0,8.086495106068734e-59,inject_global
+Moran raw counts,0.0,28.883,26.0,30.0,8.086495106068734e-59,inject_global
+SpaGFT,0.0,29.243,22.0,31.0,8.086495106068734e-59,inject_global
+SPARK-X lognorm,0.0,31.473,26.0,35.0,8.086495106068734e-59,inject_global
+SPARK-X + depth covariate,0.0,31.748,30.0,35.0,8.086495106068734e-59,inject_global
+Harmonic mean p,0.0,33.596,31.0,36.0,8.086495106068734e-59,inject_global
+SPARK-X (native BY 5%),0.0,34.7965,33.475,36.5,8.086495106068734e-59,inject_global
+SPARK-X,0.0,34.7965,33.475,36.5,8.086495106068734e-59,inject_global
+Cauchy/ACAT,0.0,34.8125,32.0,37.0,8.086495106068734e-59,inject_global
+Bonferroni min-p,0.0,36.376,34.0,38.0,8.086495106068734e-59,inject_global
+BinSpect,0.0,37.861,35.0,38.0,8.086495106068734e-59,inject_global
+Castl p-value (official),0.0,39.2425,39.0,40.0,8.086495106068734e-59,inject_global
+Spanve,0.0,39.7575,39.0,40.0,8.086495106068734e-59,inject_global
+HVG (non-spatial),0.0,41.0,41.0,41.0,8.086495106068734e-59,inject_global
+Hotspot normal model,0.983,1.04,1.0,1.0,5.4705793275533746e-68,inject_depth
+Residual Moran k=10,0.0095,2.5075,2.0,5.0,5.4705793275533746e-68,inject_depth
+Castl rank (official) [screened],0.0015,3.662,2.0,6.0,5.4705793275533746e-68,inject_depth
+Mean rank [screened],0.0,4.6565,3.0,7.0,5.4705793275533746e-68,inject_depth
+Residual Moran k=20,0.0,5.1755,3.0,10.0,5.4705793275533746e-68,inject_depth
+Residual Moran,0.0,6.705,3.0,11.0,5.4705793275533746e-68,inject_depth
+Stouffer [screened],0.005,7.0595,2.0,11.0,5.4705793275533746e-68,inject_depth
+RRA (Kolde) [screened],0.0,7.2745,5.0,10.0,5.4705793275533746e-68,inject_depth
+Residual Moran k=4,0.0,9.0135,4.0,16.0,5.4705793275533746e-68,inject_depth
+Moran log k=10,0.001,10.524,6.0,17.0,5.4705793275533746e-68,inject_depth
+Stouffer,0.0,12.1575,8.0,19.0,5.4705793275533746e-68,inject_depth
+Moran log k=20,0.0,12.8395,8.0,19.0,5.4705793275533746e-68,inject_depth
+Fisher [screened],0.0,13.2155,6.0,20.0,5.4705793275533746e-68,inject_depth
+Moran log,0.0,15.9145,12.0,23.0,5.4705793275533746e-68,inject_depth
+Refit Moran,0.0,15.962,11.0,21.0,5.4705793275533746e-68,inject_depth
+Castl rank (official),0.0,16.135,12.0,23.0,5.4705793275533746e-68,inject_depth
+Geary log,0.0,16.4705,12.0,24.0,5.4705793275533746e-68,inject_depth
+Moran log k=4,0.0,17.2915,11.0,26.0,5.4705793275533746e-68,inject_depth
+Hotspot k=10,0.0,19.182,13.0,24.0,5.4705793275533746e-68,inject_depth
+Harmonic mean p [screened],0.0,19.8365,11.975000000000001,25.0,5.4705793275533746e-68,inject_depth
+Cauchy/ACAT [screened],0.0,20.6075,12.0,26.0,5.4705793275533746e-68,inject_depth
+Bonferroni min-p [screened],0.0,22.43,14.0,27.0,5.4705793275533746e-68,inject_depth
+Hotspot k=6,0.0,22.5065,17.0,27.0,5.4705793275533746e-68,inject_depth
+Mean rank,0.0,23.255,18.0,27.0,5.4705793275533746e-68,inject_depth
+Fisher,0.0,24.99,20.0,28.0,5.4705793275533746e-68,inject_depth
+SPARK-X + depth covariate,0.0,25.3285,15.0,29.0,5.4705793275533746e-68,inject_depth
+RRA (Kolde),0.0,25.8245,20.0,29.0,5.4705793275533746e-68,inject_depth
+Hotspot,0.0,25.976,19.0,29.0,5.4705793275533746e-68,inject_depth
+Castl p-value (official) [screened],0.0,27.512,19.0,30.0,5.4705793275533746e-68,inject_depth
+SPARK-X lognorm,0.0,30.748,30.0,34.0,5.4705793275533746e-68,inject_depth
+Moran raw counts,0.0,32.081,29.0,36.0,5.4705793275533746e-68,inject_depth
+SpaGFT,0.0,32.284,30.0,36.0,5.4705793275533746e-68,inject_depth
+Cauchy/ACAT,0.0,32.91,31.0,35.0,5.4705793275533746e-68,inject_depth
+Harmonic mean p,0.0,33.2665,31.0,35.0,5.4705793275533746e-68,inject_depth
+BinSpect,0.0,34.4875,30.0,38.0,5.4705793275533746e-68,inject_depth
+Bonferroni min-p,0.0,35.3335,33.0,38.0,5.4705793275533746e-68,inject_depth
+SPARK-X (native BY 5%),0.0,37.5225,36.5,38.5,5.4705793275533746e-68,inject_depth
+SPARK-X,0.0,37.5225,36.5,38.5,5.4705793275533746e-68,inject_depth
+Spanve,0.0,38.792,37.0,39.0,5.4705793275533746e-68,inject_depth
+Castl p-value (official),0.0,40.0,40.0,40.0,5.4705793275533746e-68,inject_depth
+HVG (non-spatial),0.0,41.0,41.0,41.0,5.4705793275533746e-68,inject_depth

@@ -28,4 +28,4 @@ Acquire raw or minimally processed counts, coordinates and sample metadata. Reco
 
 Cross-language exchange should preserve sparse integer counts, stable gene and location IDs, x/y units, section IDs, sample grouping, and layer or marker labels where present. Standardize outputs to section, gene, method, score, raw p-value, effect if defined, run/seed, input gene universe and status. Check spot and gene order after conversion between AnnData and SpatialExperiment.
 
-Official Hotspot and the external scDesign3 pilot are documented in the current benchmark. Official SPARK-X, nnSVG and Castl comparisons remain planned.
+Official Hotspot and the external scDesign3 pilot are documented in the current benchmark. The [real-data benchmark](real-benchmark.md) adds SpatialDE, Spanve, SpaGFT, a SPARK-X port, a BinSpect port and Castl's official aggregation modules on 31 public sections. nnSVG, SPARK and the R SPARK-X remain planned (they need R).

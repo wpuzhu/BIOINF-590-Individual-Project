@@ -16,3 +16,16 @@ Run the commands from this directory with NumPy, SciPy, pandas, scikit-learn and
 python -m unittest discover -s tests
 python scripts/predict_refit_moran.py data/DLPFC_151673.h5ad --out results/new_section
 ```
+
+## Real-data benchmark (branch `real-data-benchmark`)
+
+| Script | Output |
+|---|---|
+| `scripts/fetch_public_data.sh` | public sections from GitHub mirrors (pinned commits) |
+| `scripts/run_realbench.py` | `results/realbench/raw/<section>/<control>_s<seed>.csv.gz`, one score and p-value column per method |
+| `scripts/analyze_realbench.py` | `metrics_long.csv`, `summary.csv` (cluster-bootstrap intervals), `rank_probability.csv`, breakdowns, robustness, replicates |
+| `scripts/realbench_extra_stats.py` | `extra_*.csv`: depth-gain correlations, per-section winners, abundance tracking, calibration by sparsity |
+| `scripts/make_realbench_figures.py` | `results/realbench/figures/` |
+| `realbench/` | loaders, detectors, aggregations and controls; tests in `tests/test_realbench.py` |
+
+See [docs/real-benchmark.md](../docs/real-benchmark.md).
