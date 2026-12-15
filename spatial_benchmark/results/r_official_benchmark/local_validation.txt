@@ -1,0 +1,8 @@
+Verified before environment outage:
+64 main cases; 576 base-method gene-level test outputs; null labels preserved.
+24 pre-existing Python unit tests passed.
+Official SPARK-X batching test: max absolute p difference 0.
+Official nnSVG batching test: max absolute LR difference 0.
+8 paired ablations reproduced saved residual-Moran p-values with identical NB draws.
+Numeric means in local_verified_means.csv are rounded to three decimals from the completed summary.
+Follow-up real-data and control completion is not asserted.

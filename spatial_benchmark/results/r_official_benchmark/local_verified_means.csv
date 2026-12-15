@@ -1,0 +1,16 @@
+method,average_precision,mixed_BH_recall,mixed_mean_realized_FDP,mean_label_null_p_le_005,all_null_panels_with_any_BH_call_of_32
+Moran 1 strata fixed,0.692,0.407,0.064,0.043,0
+Moran 1 strata refit,0.692,0.422,0.08,0.054,0
+Moran 2 strata fixed,0.692,0.403,0.053,0.042,0
+Moran 2 strata refit,0.692,0.407,0.087,0.052,0
+Official Hotspot,0.672,0.447,0.166,0.046,14
+SPARK-X,0.174,0.969,0.833,0.959,32
+SPARK-X covariate,0.53,0.219,0.055,0.038,8
+nnSVG,0.564,0.427,0.431,0.135,27
+Log Moran,0.426,0.788,0.793,0.636,32
+Castl pval raw,0.241,0.867,0.801,0.705,32
+Castl pval adjusted,0.651,0.591,0.469,0.183,30
+Cauchy mean raw,0.335,0.857,0.801,0.696,32
+Cauchy mean adjusted,0.651,0.518,0.353,0.109,26
+Castl rank raw,0.495,,,,
+Castl rank adjusted,0.65,,,,
