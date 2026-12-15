@@ -2,6 +2,16 @@
 
 **Does modeling RNA count variation improve which spatial genes we follow up, and are the resulting lists reliable?** We compare classical log-normalized Moran’s I with depth-adjusted residual Moran. The primary target is section-wide spatial variation in expression.
 
+## Official R benchmark extension (December 2026)
+
+The [R benchmark report](docs/r-official-benchmark.md) compares official SPARK-X,
+nnSVG, Hotspot, residual Moran, and pinned Castl aggregation, with explicit
+raw-count versus exposure-conditional targets. It adds held-out factorial
+simulations, periodic-pattern and flat-depth controls, an exposure-error stress
+test, six-section DLPFC validation, and a recovered full-data dispersion audit.
+See [R environment and reproduction commands](spatial_benchmark/environments/README_r_official.md)
+and [results](spatial_benchmark/results/r_official_benchmark/).
+
 ## Main findings
 
 | Question | Current evidence |

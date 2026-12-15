@@ -6,3 +6,7 @@ __pycache__/
 .DS_Store
 results/**/*.pt
 spatial_benchmark/data/
+data_cache/
+spatial_benchmark/results/r_official_benchmark/work/
+spatial_benchmark/results/r_official_benchmark/**/work/
+spatial_benchmark/results/r_official_benchmark/**/cases/
