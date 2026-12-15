@@ -1,0 +1,54 @@
+name: Official R benchmark
+on:
+  push:
+    branches: [r-methods-systematic-benchmark]
+    paths:
+      - ".github/workflows/r-benchmark.yml"
+      - "spatial_benchmark/scripts/**"
+      - "spatial_benchmark/environments/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: official-r-study-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - name: Cache pinned R environment
+        uses: actions/cache@v6
+        with:
+          path: |
+            ${{ runner.temp }}/r-env
+            ${{ runner.temp }}/nnsvg-library
+          key: r-official-linux64-v1-${{ hashFiles('spatial_benchmark/environments/r_official_linux64.explicit.txt') }}-a8b4-b32f
+      - name: Install and validate official R implementations
+        shell: bash
+        run: |
+          set -euo pipefail
+          BIOINF_R_PREFIX="$RUNNER_TEMP/r-env"
+          BIOINF_R_LIBRARY="$RUNNER_TEMP/nnsvg-library"
+          if [[ ! -x "$BIOINF_R_PREFIX/bin/Rscript" ]]; then
+            mkdir -p "$RUNNER_TEMP/micromamba"
+            curl --fail --location --retry 3 https://micro.mamba.pm/api/micromamba/linux-64/latest -o "$RUNNER_TEMP/micromamba.tar.bz2"
+            tar -xjf "$RUNNER_TEMP/micromamba.tar.bz2" -C "$RUNNER_TEMP/micromamba" bin/micromamba
+            "$RUNNER_TEMP/micromamba/bin/micromamba" create -y -p "$BIOINF_R_PREFIX" -f spatial_benchmark/environments/r_official_linux64.explicit.txt
+          fi
+          export PATH="$BIOINF_R_PREFIX/bin:$PATH"
+          export R_LIBS_USER="$BIOINF_R_LIBRARY"
+          mkdir -p "$BIOINF_R_LIBRARY"
+          if ! Rscript -e 'stopifnot(requireNamespace("SPARK",quietly=TRUE))'; then
+            git clone https://github.com/xzhoulab/SPARK.git "$RUNNER_TEMP/SPARK-official"
+            git -C "$RUNNER_TEMP/SPARK-official" checkout a8b4bf27b804604dfda53da42992f100b8e4e727
+            R CMD INSTALL "$RUNNER_TEMP/SPARK-official"
+          fi
+          if [[ ! -f "$BIOINF_R_LIBRARY/nnSVG/DESCRIPTION" ]]; then
+            git clone https://github.com/lmweber/nnSVG.git "$RUNNER_TEMP/nnSVG-official"
+            git -C "$RUNNER_TEMP/nnSVG-official" checkout b32f6cffa1eb177a43c7f41c8cf812031317435d
+            R CMD INSTALL -l "$BIOINF_R_LIBRARY" "$RUNNER_TEMP/nnSVG-official"
+          fi
+          Rscript -e 'stopifnot(as.character(packageVersion("nnSVG"))=="1.17.1"); print(R.version.string); print(packageVersion("SPARK")); print(packageVersion("nnSVG")); print(packageVersion("BRISC"))'
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 Rscript spatial_benchmark/tests/R/validate_official_batching.R
