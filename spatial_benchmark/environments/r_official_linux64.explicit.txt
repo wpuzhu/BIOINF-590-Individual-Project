@@ -1,5 +1,5 @@
-List of packages in environment: "/workspace/scratch/cce0b754182a/r-env"
-
+# Linux x86-64; exact packages observed in the completed local R benchmark.
+@EXPLICIT
 https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
 https://conda.anaconda.org/conda-forge/noarch/_r-mutex-1.0.1-anacondar_1.tar.bz2
 https://conda.anaconda.org/conda-forge/noarch/adwaita-icon-theme-51.0-unix_0.conda
