@@ -1,0 +1,199 @@
+sample,method,gene,rank,top20,top50,top100
+151507,SPARK-X,AQP4,11.0,True,True,True
+151507,SPARK-X,HPCAL1,5.0,True,True,True
+151507,SPARK-X,PVALB,47.0,False,True,True
+151507,SPARK-X,PCP4,13.0,True,True,True
+151507,SPARK-X,KRT17,31.0,False,True,True
+151507,SPARK-X,MBP,1.0,True,True,True
+151507,SPARK-X,TMEM59L,152.0,False,False,False
+151507,SPARK-X,NEFM,23.0,False,True,True
+151507,SPARK-X,TUBB2A,3.0,True,True,True
+151507,SPARK-X,DIRAS2,9.0,True,True,True
+151507,SPARK-X,PLP1,2.0,True,True,True
+151507,SPARK-X covariate,AQP4,9.0,True,True,True
+151507,SPARK-X covariate,HPCAL1,3.0,True,True,True
+151507,SPARK-X covariate,PVALB,50.0,False,True,True
+151507,SPARK-X covariate,PCP4,16.0,True,True,True
+151507,SPARK-X covariate,KRT17,28.0,False,True,True
+151507,SPARK-X covariate,MBP,1.0,True,True,True
+151507,SPARK-X covariate,TMEM59L,92.0,False,False,True
+151507,SPARK-X covariate,NEFM,11.0,True,True,True
+151507,SPARK-X covariate,TUBB2A,5.0,True,True,True
+151507,SPARK-X covariate,DIRAS2,13.0,True,True,True
+151507,SPARK-X covariate,PLP1,2.0,True,True,True
+151507,Log Moran exposure,AQP4,16.0,True,True,True
+151507,Log Moran exposure,HPCAL1,9.0,True,True,True
+151507,Log Moran exposure,PVALB,56.0,False,False,True
+151507,Log Moran exposure,PCP4,11.0,True,True,True
+151507,Log Moran exposure,KRT17,19.0,True,True,True
+151507,Log Moran exposure,MBP,1.0,True,True,True
+151507,Log Moran exposure,TMEM59L,36.0,False,True,True
+151507,Log Moran exposure,NEFM,5.0,True,True,True
+151507,Log Moran exposure,TUBB2A,4.0,True,True,True
+151507,Log Moran exposure,DIRAS2,24.0,False,True,True
+151507,Log Moran exposure,PLP1,2.0,True,True,True
+151508,SPARK-X,AQP4,9.0,True,True,True
+151508,SPARK-X,HPCAL1,23.0,False,True,True
+151508,SPARK-X,PVALB,18.0,True,True,True
+151508,SPARK-X,PCP4,13.0,True,True,True
+151508,SPARK-X,KRT17,61.0,False,False,True
+151508,SPARK-X,MBP,1.0,True,True,True
+151508,SPARK-X,TMEM59L,12.0,True,True,True
+151508,SPARK-X,NEFM,6.0,True,True,True
+151508,SPARK-X,TUBB2A,5.0,True,True,True
+151508,SPARK-X,DIRAS2,39.0,False,True,True
+151508,SPARK-X,PLP1,2.0,True,True,True
+151508,SPARK-X covariate,AQP4,6.0,True,True,True
+151508,SPARK-X covariate,HPCAL1,12.0,True,True,True
+151508,SPARK-X covariate,PVALB,47.0,False,True,True
+151508,SPARK-X covariate,PCP4,10.0,True,True,True
+151508,SPARK-X covariate,KRT17,30.0,False,True,True
+151508,SPARK-X covariate,MBP,1.0,True,True,True
+151508,SPARK-X covariate,TMEM59L,213.0,False,False,False
+151508,SPARK-X covariate,NEFM,9.0,True,True,True
+151508,SPARK-X covariate,TUBB2A,3.0,True,True,True
+151508,SPARK-X covariate,DIRAS2,20.0,True,True,True
+151508,SPARK-X covariate,PLP1,2.0,True,True,True
+151508,Log Moran exposure,AQP4,8.0,True,True,True
+151508,Log Moran exposure,HPCAL1,11.0,True,True,True
+151508,Log Moran exposure,PVALB,111.0,False,False,False
+151508,Log Moran exposure,PCP4,6.0,True,True,True
+151508,Log Moran exposure,KRT17,80.0,False,False,True
+151508,Log Moran exposure,MBP,1.0,True,True,True
+151508,Log Moran exposure,TMEM59L,26.0,False,True,True
+151508,Log Moran exposure,NEFM,5.0,True,True,True
+151508,Log Moran exposure,TUBB2A,3.0,True,True,True
+151508,Log Moran exposure,DIRAS2,15.0,True,True,True
+151508,Log Moran exposure,PLP1,2.0,True,True,True
+151669,SPARK-X,AQP4,12.0,True,True,True
+151669,SPARK-X,HPCAL1,40.0,False,True,True
+151669,SPARK-X,PVALB,112.0,False,False,False
+151669,SPARK-X,PCP4,32.0,False,True,True
+151669,SPARK-X,KRT17,18.0,True,True,True
+151669,SPARK-X,MBP,1.0,True,True,True
+151669,SPARK-X,TMEM59L,17.0,True,True,True
+151669,SPARK-X,NEFM,42.0,False,True,True
+151669,SPARK-X,TUBB2A,5.0,True,True,True
+151669,SPARK-X,DIRAS2,6.0,True,True,True
+151669,SPARK-X,PLP1,2.0,True,True,True
+151669,SPARK-X covariate,AQP4,6.0,True,True,True
+151669,SPARK-X covariate,HPCAL1,7.0,True,True,True
+151669,SPARK-X covariate,PVALB,98.0,False,False,True
+151669,SPARK-X covariate,PCP4,11.0,True,True,True
+151669,SPARK-X covariate,KRT17,9.0,True,True,True
+151669,SPARK-X covariate,MBP,1.0,True,True,True
+151669,SPARK-X covariate,TMEM59L,68.0,False,False,True
+151669,SPARK-X covariate,NEFM,36.0,False,True,True
+151669,SPARK-X covariate,TUBB2A,5.0,True,True,True
+151669,SPARK-X covariate,DIRAS2,8.0,True,True,True
+151669,SPARK-X covariate,PLP1,2.0,True,True,True
+151669,Log Moran exposure,AQP4,20.0,True,True,True
+151669,Log Moran exposure,HPCAL1,7.0,True,True,True
+151669,Log Moran exposure,PVALB,62.0,False,False,True
+151669,Log Moran exposure,PCP4,4.0,True,True,True
+151669,Log Moran exposure,KRT17,8.0,True,True,True
+151669,Log Moran exposure,MBP,1.0,True,True,True
+151669,Log Moran exposure,TMEM59L,32.0,False,True,True
+151669,Log Moran exposure,NEFM,10.0,True,True,True
+151669,Log Moran exposure,TUBB2A,5.0,True,True,True
+151669,Log Moran exposure,DIRAS2,9.0,True,True,True
+151669,Log Moran exposure,PLP1,2.0,True,True,True
+151670,SPARK-X,AQP4,63.0,False,False,True
+151670,SPARK-X,HPCAL1,61.0,False,False,True
+151670,SPARK-X,PVALB,166.0,False,False,False
+151670,SPARK-X,PCP4,27.0,False,True,True
+151670,SPARK-X,KRT17,22.0,False,True,True
+151670,SPARK-X,MBP,1.0,True,True,True
+151670,SPARK-X,TMEM59L,8.0,True,True,True
+151670,SPARK-X,NEFM,65.0,False,False,True
+151670,SPARK-X,TUBB2A,4.0,True,True,True
+151670,SPARK-X,DIRAS2,5.0,True,True,True
+151670,SPARK-X,PLP1,3.0,True,True,True
+151670,SPARK-X covariate,AQP4,183.0,False,False,False
+151670,SPARK-X covariate,HPCAL1,4.0,True,True,True
+151670,SPARK-X covariate,PVALB,125.0,False,False,False
+151670,SPARK-X covariate,PCP4,18.0,True,True,True
+151670,SPARK-X covariate,KRT17,5.0,True,True,True
+151670,SPARK-X covariate,MBP,1.0,True,True,True
+151670,SPARK-X covariate,TMEM59L,13.0,True,True,True
+151670,SPARK-X covariate,NEFM,6.0,True,True,True
+151670,SPARK-X covariate,TUBB2A,8.0,True,True,True
+151670,SPARK-X covariate,DIRAS2,3.0,True,True,True
+151670,SPARK-X covariate,PLP1,2.0,True,True,True
+151670,Log Moran exposure,AQP4,146.0,False,False,False
+151670,Log Moran exposure,HPCAL1,9.0,True,True,True
+151670,Log Moran exposure,PVALB,144.0,False,False,False
+151670,Log Moran exposure,PCP4,6.0,True,True,True
+151670,Log Moran exposure,KRT17,8.0,True,True,True
+151670,Log Moran exposure,MBP,1.0,True,True,True
+151670,Log Moran exposure,TMEM59L,58.0,False,False,True
+151670,Log Moran exposure,NEFM,12.0,True,True,True
+151670,Log Moran exposure,TUBB2A,3.0,True,True,True
+151670,Log Moran exposure,DIRAS2,4.0,True,True,True
+151670,Log Moran exposure,PLP1,2.0,True,True,True
+151673,SPARK-X,AQP4,59.0,False,False,True
+151673,SPARK-X,HPCAL1,10.0,True,True,True
+151673,SPARK-X,PVALB,65.0,False,False,True
+151673,SPARK-X,PCP4,80.0,False,False,True
+151673,SPARK-X,KRT17,63.0,False,False,True
+151673,SPARK-X,MBP,1.0,True,True,True
+151673,SPARK-X,TMEM59L,4.0,True,True,True
+151673,SPARK-X,NEFM,19.0,True,True,True
+151673,SPARK-X,TUBB2A,7.0,True,True,True
+151673,SPARK-X,DIRAS2,74.0,False,False,True
+151673,SPARK-X,PLP1,2.0,True,True,True
+151673,SPARK-X covariate,AQP4,13.0,True,True,True
+151673,SPARK-X covariate,HPCAL1,19.0,True,True,True
+151673,SPARK-X covariate,PVALB,41.0,False,True,True
+151673,SPARK-X covariate,PCP4,15.0,True,True,True
+151673,SPARK-X covariate,KRT17,12.0,True,True,True
+151673,SPARK-X covariate,MBP,1.0,True,True,True
+151673,SPARK-X covariate,TMEM59L,30.0,False,True,True
+151673,SPARK-X covariate,NEFM,51.0,False,False,True
+151673,SPARK-X covariate,TUBB2A,9.0,True,True,True
+151673,SPARK-X covariate,DIRAS2,10.0,True,True,True
+151673,SPARK-X covariate,PLP1,2.0,True,True,True
+151673,Log Moran exposure,AQP4,15.0,True,True,True
+151673,Log Moran exposure,HPCAL1,11.0,True,True,True
+151673,Log Moran exposure,PVALB,31.0,False,True,True
+151673,Log Moran exposure,PCP4,7.0,True,True,True
+151673,Log Moran exposure,KRT17,20.0,True,True,True
+151673,Log Moran exposure,MBP,1.0,True,True,True
+151673,Log Moran exposure,TMEM59L,34.0,False,True,True
+151673,Log Moran exposure,NEFM,5.0,True,True,True
+151673,Log Moran exposure,TUBB2A,9.0,True,True,True
+151673,Log Moran exposure,DIRAS2,22.0,False,True,True
+151673,Log Moran exposure,PLP1,2.0,True,True,True
+151674,SPARK-X,AQP4,76.0,False,False,True
+151674,SPARK-X,HPCAL1,17.0,True,True,True
+151674,SPARK-X,PVALB,106.0,False,False,False
+151674,SPARK-X,PCP4,36.0,False,True,True
+151674,SPARK-X,KRT17,177.0,False,False,False
+151674,SPARK-X,MBP,1.0,True,True,True
+151674,SPARK-X,TMEM59L,4.0,True,True,True
+151674,SPARK-X,NEFM,44.0,False,True,True
+151674,SPARK-X,TUBB2A,8.0,True,True,True
+151674,SPARK-X,DIRAS2,52.0,False,False,True
+151674,SPARK-X,PLP1,2.0,True,True,True
+151674,SPARK-X covariate,AQP4,27.0,False,True,True
+151674,SPARK-X covariate,HPCAL1,17.0,True,True,True
+151674,SPARK-X covariate,PVALB,87.0,False,False,True
+151674,SPARK-X covariate,PCP4,26.0,False,True,True
+151674,SPARK-X covariate,KRT17,47.0,False,True,True
+151674,SPARK-X covariate,MBP,1.0,True,True,True
+151674,SPARK-X covariate,TMEM59L,32.0,False,True,True
+151674,SPARK-X covariate,NEFM,30.0,False,True,True
+151674,SPARK-X covariate,TUBB2A,6.0,True,True,True
+151674,SPARK-X covariate,DIRAS2,9.0,True,True,True
+151674,SPARK-X covariate,PLP1,2.0,True,True,True
+151674,Log Moran exposure,AQP4,31.0,False,True,True
+151674,Log Moran exposure,HPCAL1,11.0,True,True,True
+151674,Log Moran exposure,PVALB,27.0,False,True,True
+151674,Log Moran exposure,PCP4,18.0,True,True,True
+151674,Log Moran exposure,KRT17,55.0,False,False,True
+151674,Log Moran exposure,MBP,1.0,True,True,True
+151674,Log Moran exposure,TMEM59L,20.0,True,True,True
+151674,Log Moran exposure,NEFM,10.0,True,True,True
+151674,Log Moran exposure,TUBB2A,5.0,True,True,True
+151674,Log Moran exposure,DIRAS2,41.0,False,True,True
+151674,Log Moran exposure,PLP1,2.0,True,True,True
