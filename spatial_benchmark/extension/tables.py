@@ -18,8 +18,6 @@ orig=p[p.design=='original'].set_index('method')[cols].sort_values('mean',ascend
 tex('shapes',orig,[num]+[perc]*8)
 r=pd.read_csv('rotations.csv').groupby('method').agg(rho=('spearman','mean'),top=('retained','mean'),change=('AP_change','mean'))
 tex('turns',r,[num,lambda v:f'{v:.2f}',num])
-d=pd.read_csv('utility.csv').query('mean_weight==.75')
-tex('candidates',d.pivot(index='model',columns='split',values='utility').sort_values('development',ascending=False),[num,num])
 a=pd.read_csv('reserves.csv',keep_default_na=False)
 a['key']=a.group+a.budget.astype(str)
 single=a[a.specialist=='None'].pivot(index='base',columns='key',values='baseline')

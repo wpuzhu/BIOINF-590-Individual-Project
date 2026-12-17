@@ -14,7 +14,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A laboratory that can follow up only a fixed number of genes must drop one candidate for each new gene it accepts. We evaluated spatially variable gene detectors by counting both sides of that exchange. In six matched simulations, Hotspot recovered the largest fraction of signals on average, while residual Moran had the highest recall for its weakest pattern. Combining entire rankings rarely met our threshold for improvement. We therefore tested a narrower intervention: reserving a small share of the list for a detector that favors a particular pattern. In four breast cancer sections, directional Fourier nominations raised Hotspot's recovery from 5 to 7 of 37 reference marker occurrences at a 1\% cutoff. The gain disappeared at 5\%. In cortex, a multiscale scan added one occurrence to Hotspot's top 50; in olfactory bulb, no combination improved net recovery. These results favor reporting the genes gained and lost at the intended cutoff before adopting a specialist.
+A laboratory that can follow up only a fixed number of genes must drop one candidate for each new gene it accepts. We evaluated spatially variable gene detectors by counting both sides of that exchange. In six matched simulations, Hotspot recovered the largest fraction of signals on average, while residual Moran had the highest recall for its weakest pattern. In a separate experiment, combining Moran and Trend across the entire ranking improved gradient recovery but displaced enough other signals to lose 36 true positives across 30 panels at the original weight. Limiting Trend to five nominations per panel instead added five true positives in total. In four breast cancer sections, directional Fourier nominations raised Hotspot's recovery from 5 to 7 of 37 reference marker occurrences at a 1\% cutoff. The gain disappeared at 5\%. In cortex, a multiscale scan added one occurrence to Hotspot's top 50; in olfactory bulb, no combination improved net recovery. These results favor reporting the genes gained and lost at the intended cutoff before adopting a specialist.
 \end{abstract}
 
 \section{The cost of replacing a candidate}
@@ -27,7 +27,10 @@ Let $B$ denote the baseline list, $E$ the revised list, and $G$ the reference se
 \]
 We also count replacements, $|E\setminus B|$. A net change of zero can conceal substantial turnover. In simulations we know which genes carry a signal. In tissue, $G$ contains selected markers, so losing an unlisted gene may still carry a biological cost.
 
+Three experiments serve different purposes. The depth controls establish what counts as a spatial signal. Simulations with known patterns then reveal which signals a detector misses and which genes a second method displaces. Finally, measured tissue sections let us check whether those exchanges recover familiar markers in practice.
+
 \clearpage
+\enlargethispage{2\baselineskip}
 \section{Depth adjustment defines the signal being ranked}
 \subsection{The count model separates exposure from expression rate}
 At spot $i$, let $Y_{ig}$ be the observed count for gene $g$, $z_i$ the coordinates, and $s_i>0$ the exposure. We use a negative binomial (NB) working model with
@@ -45,11 +48,15 @@ The matched Moran experiment fixes the graph and the centered autocorrelation st
  \hat\mu_{ig}=s_i\frac{\sum_jY_{jg}}{\sum_js_j},\qquad
  r_{ig}=\frac{Y_{ig}-\hat\mu_{ig}}{\sqrt{\hat\mu_{ig}+\hat\phi_g\hat\mu_{ig}^2}}.
 \]
-Across 36 NB panels (40 positives among 240 genes), mean average precision (AP) was .800 for residuals and .532 for logs using observed totals. With constant exposure the corresponding averages were .277 and .344. This reversal did not hold universally. The stress scenarios changed geometry, dispersion, and depth together.
+Here $\hat\mu_{ig}$ is the expected count if the gene has the same rate at every spot. A residual of zero means the observed count matches that expectation. Nearby positive residuals indicate a region where the gene is more abundant than depth alone would predict.
 
-To vary the map while preserving its histogram, we permuted the same exposure values across 360 random positions. Each of 32 seeds used 40 sinusoidal signals and 200 nulls. An independent control count had conditional mean $100s_i$. In the Poisson-lognormal arm independent, mean-one rate multipliers had log standard deviation .7. Both methods used the same control counts as a proxy for exposure. AP sums precision weighted by successive increases in recall.
+Averaging precision at the positions of true positives gives average precision (AP) for a ranking without ties; tied scores enter together.
 
-With Poisson-lognormal noise, the average precision advantage of residual over log Moran increased from .097 with permuted exposure to .352 with spatial exposure. Most of the increase came from lower precision for log Moran (Appendix~\ref{depth}). In the separate simulated comparison above, constant exposure reversed the ordering. These results make the exposure assumption part of the comparison itself.
+Across 36 NB panels (40 positives among 240 genes), mean AP was .800 for residuals and .532 for logs using observed totals. With constant exposure the corresponding averages were .277 and .344. Because the stress scenarios changed geometry, dispersion, and depth together, we next isolated the spatial arrangement of depth.
+
+To vary the map while preserving its histogram, we permuted the same exposure values across 360 random positions. Each of 32 seeds used 40 sinusoidal signals and 200 nulls. An independent control count had conditional mean $100s_i$. In the Poisson-lognormal arm independent, mean-one rate multipliers had log standard deviation .7. Both methods used the same control counts as a proxy for exposure. Permutation leaves the depth distribution intact but breaks its alignment with location.
+
+With Poisson-lognormal noise, the average precision advantage of residual over log Moran increased from .097 with permuted exposure to .352 with spatial exposure. Most of the increase came from lower precision for log Moran (Appendix~\ref{depth}). 
 
 We therefore distinguish raw SPARK-X from its exposure-adjusted version throughout. SpatialDE and nnSVG also use different transformations of the same counts. We compare their rankings while keeping the interpretation of each input explicit (Appendix~\ref{methods}). The analysis concerns list composition; it does not establish false discovery rate control.
 
@@ -59,6 +66,8 @@ We therefore distinguish raw SPARK-X from its exposure-adjusted version througho
 We call a detector a generalist when it recovers signals across several patterns. To separate broad coverage from exceptional performance on one pattern, we report average precision (AP) for the full ranking and both the mean and minimum pattern recall among the first 48 genes. We average each pattern's recall across panels before taking the minimum.
 
 The matched comparison uses the first six panels of the earlier 36-panel experiment. Each has 500 locations, 208 null genes, and eight positives in each of six classes: gradients, layers, patches, rings, randomly oriented waves, and axis-aligned waves. We held expected totals and relative signal variance comparable across classes (Appendix~\ref{depth}). The same counts and locations went to all 13 scoring configurations.
+
+The pattern classes differ in how they occupy space. A gradient changes gradually across the section; a layer has a sharp boundary. A patch concentrates expression around a center, while a ring leaves that center relatively quiet. The two wave classes differ in orientation. Including both lets us distinguish a preference for periodic signals from a preference for the coordinate axes.
 
 Hotspot led mean recall at 69.1\%, while Moran recovered 62.5\% even in its weakest class. Their AP values were nearly identical (.771 and .770). Geary followed with 67.7\% mean recall. Among the other methods, nnSVG recovered 60.4\% of randomly oriented waves, close to Moran's 62.5\%. SpatialDE and adjusted SPARK-X both averaged 56.2\%, yet their weakest classes differed considerably (Appendix~\ref{patterns}).
 
@@ -70,29 +79,52 @@ Axis Fourier recovered 95.8\% of axis-aligned waves and only 20.8\% of randomly 
 We then rotated the same two panels without changing counts or exposure. Axis Fourier retained an average of 14 of its top 48 genes, compared with 39.75 for directional Fourier, 40.5 for nnSVG, and 32.25 for adjusted SPARK-X. All three neighborhood baselines retained all 48. A stable ranking can still miss the target: raw SPARK-X retained all 48 despite low recovery for spatial changes in expression rate (Appendix~\ref{rotation}).
 
 \clearpage
-\section{Targeted nominations preserve most of the baseline list}
-\subsection{Combining full rankings rarely met the adoption threshold}
-A specialist can rank a few missed signals highly while performing poorly on most other genes. Combining entire rankings gives it influence over every position. We examined this trade-off in the earlier five-pattern experiment, which included 18 development panels and 30 test panels. Each contained 40 positives among 256 genes. We evaluated the six original detectors individually and in all 15 pairs. This search predates the expanded comparison.
+\section{Combining rankings changes which patterns survive the cutoff}
+\subsection{Recovered genes give the comparison a common scale}
+We returned to the five-pattern study to compare six individual detectors and all 15 pairs. Among the 256 genes in each panel, 40 are true SVGs: eight gradients, eight layers, eight patches, eight waves, and eight rings. We count how many appear in the first 40 positions. For example, 28 hits means that 12 true SVGs were missed and 12 null genes took their places. Each extra hit raises overall recall by 2.5 percentage points on that panel.
 
-For a gene with percentile scores $p_j$ (larger is stronger), let
+On the 18 development panels, Moran recovered 492 of 720 positives, narrowly ahead of Hotspot at 490. We therefore used Moran as the reference on the remaining 30 panels. Every pair was evaluated on these panels regardless of its development performance. We have examined the test panels in earlier analyses, so these comparisons remain exploratory.
+
+\subsection{The influence of a high rank from one detector}
+A small $p$-value and a large autocorrelation score can both indicate spatial structure. To put the scores on a common scale, we orient them so that larger values indicate stronger evidence and convert them to within-panel percentile ranks. For a gene with percentiles $p_1$ and $p_2$, we use
 \[
- F_\alpha=\alpha\max_j p_j+(1-\alpha)\operatorname{mean}_j p_j,\qquad
- U_w=w\operatorname{mean}_c R_c+(1-w)\min_c R_c,
+ F_\alpha=(1-\alpha)\frac{p_1+p_2}{2}+\alpha\max(p_1,p_2).
 \]
-where $R_c$ is top-40 recall for pattern $c$ averaged over panels. Thus $\alpha$ changes which genes enter; $w$ changes how we value broad coverage. We adopt the best pair only if it beats the best single by at least .010 on development utility. This margin is a practical choice, not a significance test.
+A gene ranked at .98 by one method and .42 by the other receives .70 under averaging and .98 under the maximum. A gene ranked at .85 by both stays at .85. As $\alpha$ increases, the first gene overtakes the second. This can rescue a pattern that one method misses, but it can also promote a chance extreme. Appendix~\ref{grid} shows how the number of recovered genes changes with this weight.
 
-At $\alpha=.7$ and $w=.75$, Moran plus Geary scored .6479 on development panels, compared with .6406 for Hotspot. The difference fell short of the .010 threshold. Across 132 weight settings, only five selected a pair. All settings reused the same panels, so this count describes sensitivity to our choices rather than the probability that a pair will succeed (Appendix~\ref{grid}).
+At the earlier setting of $\alpha=.7$, Moran plus Geary recovered 27.80 true SVGs per test panel versus 27.63 for Moran. Across 30 panels the pair gained 26 positives and lost 21. It improved on 13 panels, tied on 10, and fell behind on seven. The estimated gain of 0.17 genes per panel had a 95\% paired bootstrap interval from $-0.17$ to $+0.47$ (Appendix~\ref{matched}). The data leave considerable uncertainty about the direction of this small difference.
 
-\subsection{A limited reserve makes the trade-off observable}
-Instead of reranking every gene, we let a specialist nominate the highest-scoring $r=\operatorname{round}(K/8)$ genes within the baseline's top half. We then fill the list in baseline order, skipping duplicates. We round halfway values to the nearest even integer. For $K=48$, if four of the six nominees already appear on the list, only two genes change. All genes remain available when fitting each detector.
+\clearpage
+\section{A small reserve limits the cost of specialist nominations}
+\subsection{A gain in one pattern can mask losses elsewhere}
+At $\alpha=.7$, combining the full rankings of Moran and Trend recovered 40 additional gradients and 38 additional layers across the 30 test panels. Yet it lost 58 waves, 27 patches, and 29 rings. The net result was 36 fewer true SVGs. At $\alpha=1$, the same pair gained 27 positives overall, but its wave recall was still only 37.5\%, compared with 52.5\% for Moran. Reporting the five recalls separately makes that cost visible.
 
-In an earlier experiment, reserving places for directional Fourier increased Hotspot's recovery from 822 to 833 across 30 panels with waves. Fifteen positives entered and four left. Across 30 panels without waves, recovery fell from 735 to 732. This dependence on the simulated pattern motivated the broader test of seven baselines and six specialists.
+\subsection{Specialist nominations preserve the baseline order}
+Instead of letting Trend influence every position, we give it a limited number of nominations. We rank all genes with both methods, restrict nominations to the baseline's upper half, and take the specialist's first $r=\operatorname{round}(K/8)$ eligible genes. We fill the remaining slots in baseline order, skipping duplicates. Halfway values round to the nearest even integer.
+
+For $K=40$, the specialist nominates five of 128 eligible genes. If four already appear in the original top 40, just one new gene enters. This overlap matters: a reserve of five does not force five replacements. The restriction also means that a gene in the lower half of the baseline ranking cannot be rescued.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Partner for Moran & Strategy & Replaced & Gained & Lost & Net\\\midrule
+Trend & Full ranking & 289 & 89 & 125 & $-36$\\
+& Reserve & 5 & 5 & 0 & $+5$\\
+Fourier & Full ranking & 343 & 34 & 162 & $-128$\\
+& Reserve & 14 & 6 & 3 & $+3$\\
+Scan & Full ranking & 216 & 45 & 65 & $-20$\\
+& Reserve & 0 & 0 & 0 & 0\\
+\bottomrule
+\end{tabular}\end{center}
+Totals cover the same 30 panels and 1,200 list positions. Replacements count new entries of any kind. Gains and losses count only true SVGs. Full rankings use $\alpha=.7$. Trend's five new entries were all true gradients. Scan made no substitutions because all its eligible nominees already appeared in Moran's lists.
+
+Much of the apparent protection comes from changing very little. This comparison cannot establish that a reserve beats every choice of $\alpha$. Appendix~\ref{matched} gives the other baselines, and Appendix~\ref{patterns} extends the comparison to the six-pattern study.
 
 In the matched six-panel experiment, linear and quadratic trend each added four net positives to Hotspot's 199. For Moran, Scan gained two positives without losing any; directional Fourier gained six and lost four. Both improved recovery by two, but their costs differed. Axis Fourier added 12 to nnSVG, yet the resulting 178 remained below Hotspot alone (Appendix~\ref{patterns}).
 
 \clearpage
 \section{Specialist gains in tissue depend on the cutoff}
-We applied the same nomination rule separately to each measured section. A marker present in two sections contributes two marker--section occurrences. The totals describe recovery across sections, not the number of unique genes or independent donors.
+We applied the same nomination rule separately to each measured section. A marker present in two sections contributes two marker--section occurrences. The totals describe recovery across sections, not the number of unique genes or independent donors. The follow-up budgets reflect the size of the candidate pool. In cortex, each list comes from the same 256-gene panel. In breast and olfactory bulb, the number of genes passing the detection filter varies by section, so we take a fixed percentage of each section's genes.
 
 \begin{center}
 \small
@@ -121,7 +153,7 @@ In two mouse olfactory bulb sections \cite{prost}, no pairing improved net recov
 
 \clearpage
 \section{Interpretation and limitations}
-The strongest evidence for complementarity comes from the difference between recovery and displacement. On the simulated panels, two specialists produced the same net gain for Moran while losing different numbers of positives. In the breast sections, the clearest gain involved only two markers. We would therefore report the proposed replacements alongside a baseline ranking and evaluate them at the actual follow-up budget.
+The contrast between Trend and Scan illustrates why it matters to record which genes enter a list. Trend recovered a handful of gradients missed by Moran. Scan's highest eligible nominations were already present, even though Scan alone recovered 95\% of patches. A strong specialist can contribute very little when the baseline already finds the same examples. In tissue the evidence is narrower still: two marker occurrences account for the entire breast gain at 1\%.
 
 \subsection{Simulation design constrains the comparison}
 Two of the six patterns are periodic, and the specialist designs reflect the same pattern families used to generate the counts. Matching signal variance does not equate difficulty. Six panels and two rotated layouts provide limited evidence about other tissues, frequencies, and sampling geometries. The scDesign3 and SRTsim checks address different aspects of simulation realism, but neither independently validates the rate null (Appendix~\ref{depth}).
@@ -130,7 +162,7 @@ Two of the six patterns are periodic, and the specialist designs reflect the sam
 The cortical panel was enriched for known markers. The other tissues used larger filtered gene sets but fewer baseline methods. Their absolute recovery rates are not directly comparable. Marker lists are incomplete, sections can share donors, and tissue composition can drive spatial variation. In particular, recovery by a Fourier score does not establish that a marker follows a periodic biological process. Repeated inspection of cutoffs and weights also makes the observed gains exploratory.
 
 \section{Future directions}
-The next study should fix the candidate methods, reserve fraction, primary cutoff, and minimum useful gain before examining new donors. Each donor should contribute a paired comparison with a locked baseline and an equal-size random reserve. Reporting donor-level gains, losses, and uncertainty would show whether an improvement repeats outside the sections used to develop the rule.
+The next study should fix the candidate methods, reserve fraction, primary cutoff, and reference markers before examining new donors. Each donor should contribute a paired comparison with a locked baseline and an equal-size random reserve. Reporting donor-level gains, losses, and uncertainty would show whether an improvement repeats outside the sections used to develop the rule.
 
 A separate experiment should vary direction, frequency coverage, and residual scaling one at a time. Independent depth measurements would help distinguish technical exposure from tissue composition. Only after those checks should a learned rule activate a specialist for a particular section. Domain discovery and regional biomarker localization remain separate future objectives: this study evaluates variation across an entire section.
 
@@ -263,46 +295,76 @@ The first numeric column in the second table counts recovered positives. The rem
 In the broader 36-panel audit at strength .24, axis Fourier recovered 96.9\% of axis waves but only 32.3\% of random-direction waves. Trend recovered 100\% of gradients and Scan 89.2\% of patches. At strength .12, Scan recovered 52.4\% of patches. This audit included only the six original scores. The first table above uses the first six panels at .24 with all comparators; different denominators explain differences between tables.
 
 \clearpage
-\section{Sensitivity of pair selection to the weights}\label{grid}
-\includegraphics[width=\linewidth]{weights.pdf}
+\enlargethispage{2\baselineskip}
+\section{True SVGs recovered in the top 40}\label{grid}
+\includegraphics[width=.87\linewidth]{recovery.pdf}
 
-We crossed 11 values of $\alpha$ from 0 to 1 by .1 with the same values of $w$ plus .75. Hotspot was selected 108 times, Moran 19, Moran+Geary three, and Moran+Trend twice. The settings reuse the same data; these are not 132 independent trials. A zero test difference often reflects choosing the single itself.
+Each point is the mean number of true SVGs in a 40-gene list across the same 30 test panels. The dashed line is Moran alone (27.63). A line one unit above it means one additional true gene per panel on average. The horizontal axis moves from the mean of two percentile ranks to their maximum. Four pairs illustrate the range of responses; the repository includes all 15 at each of 11 settings.
 
-At $\alpha=.4,w=.75$, Moran+Geary cleared the margin by just .000069 and gained .01042 on test. At $.4,.9$ it lost .00008. At $1,1$, Moran+Trend gained .02250, but this objective ignores the worst pattern. Choosing that setting after inspecting test results would overstate performance.
-\subsection{All candidates at the original weights}
-For $\alpha=.7$ and $w=.75$, the rows below are ordered by development utility. The margin applies before rounding.
-\renewcommand{\arraystretch}{1.0}
+\subsection{Counts and pattern recall at the original ranking weight}
+Dev. and Test are mean counts out of 40 on 18 and 30 panels, respectively. The next five columns are test recall percentages, each based on $8\times30=240$ positives. Min. is the smallest of these percentages. Pairs use $\alpha=.7$; individual rankings have no weight.
+\renewcommand{\arraystretch}{0.95}
 \begin{center}
-\small
-\begin{tabular}{lrr}
+\resizebox{.88\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrr@{}}
 \toprule
-Candidate & Development $U_{.75}$ & Test $U_{.75}$\\\midrule
-Moran+Geary & 0.648 & 0.649 \\
-Hotspot & 0.641 & 0.637 \\
-Geary+Hotspot & 0.639 & 0.645 \\
-Moran & 0.637 & 0.649 \\
-Moran+Hotspot & 0.633 & 0.647 \\
-Geary & 0.631 & 0.628 \\
-Moran+Scan & 0.592 & 0.609 \\
-Geary+Scan & 0.592 & 0.602 \\
-Scan+Hotspot & 0.591 & 0.610 \\
-Geary+Trend & 0.575 & 0.568 \\
-Moran+Trend & 0.567 & 0.566 \\
-Trend+Hotspot & 0.557 & 0.564 \\
-Moran+Fourier & 0.532 & 0.539 \\
-Geary+Fourier & 0.531 & 0.542 \\
-Fourier+Hotspot & 0.520 & 0.536 \\
-Trend+Scan & 0.515 & 0.512 \\
-Scan & 0.492 & 0.496 \\
-Fourier+Scan & 0.465 & 0.477 \\
-Trend+Fourier & 0.458 & 0.468 \\
-Trend & 0.416 & 0.419 \\
-Fourier & 0.308 & 0.323 \\
+Detector & Dev. & Test & Gradient & Layer & Patch & Wave & Ring & Min.\\\midrule
+Moran+Geary & 27.61 & 27.80 & 64.2 & 61.7 & 90.8 & 51.2 & 79.6 & 51.2 \\
+Moran+Hotspot & 27.28 & 27.63 & 63.3 & 62.5 & 90.4 & 51.7 & 77.5 & 51.7 \\
+Geary+Hotspot & 27.39 & 27.63 & 63.3 & 62.5 & 90.4 & 50.8 & 78.3 & 50.8 \\
+Moran & 27.33 & 27.63 & 63.3 & 61.7 & 90.4 & 52.5 & 77.5 & 52.5 \\
+Hotspot & 27.22 & 27.33 & 62.9 & 62.9 & 90.0 & 50.0 & 75.8 & 50.0 \\
+Scan+Hotspot & 26.61 & 26.97 & 65.0 & 59.6 & 94.6 & 41.7 & 76.2 & 41.7 \\
+Moran+Scan & 26.78 & 26.97 & 64.6 & 59.6 & 94.6 & 41.2 & 77.1 & 41.2 \\
+Geary & 27.06 & 26.83 & 62.1 & 59.2 & 89.2 & 50.0 & 75.0 & 50.0 \\
+Geary+Scan & 26.83 & 26.73 & 64.2 & 57.9 & 93.8 & 40.4 & 77.9 & 40.4 \\
+Geary+Trend & 26.61 & 26.53 & 79.6 & 79.6 & 77.9 & 28.3 & 66.2 & 28.3 \\
+Moran+Trend & 26.61 & 26.43 & 80.0 & 77.5 & 79.2 & 28.3 & 65.4 & 28.3 \\
+Trend+Hotspot & 26.28 & 26.30 & 79.6 & 77.5 & 78.8 & 28.3 & 64.6 & 28.3 \\
+Trend+Scan & 25.89 & 25.30 & 79.6 & 76.2 & 84.2 & 15.0 & 61.3 & 15.0 \\
+Scan & 23.83 & 23.47 & 59.6 & 47.5 & 95.0 & 22.5 & 68.8 & 22.5 \\
+Moran+Fourier & 23.00 & 23.37 & 53.3 & 43.3 & 88.3 & 40.4 & 66.7 & 40.4 \\
+Geary+Fourier & 23.11 & 23.33 & 54.6 & 43.3 & 87.1 & 41.7 & 65.0 & 41.7 \\
+Fourier+Hotspot & 22.67 & 23.20 & 52.1 & 43.3 & 87.5 & 40.4 & 66.7 & 40.4 \\
+Trend+Fourier & 22.00 & 22.47 & 73.8 & 65.8 & 74.2 & 18.8 & 48.3 & 18.8 \\
+Fourier+Scan & 21.67 & 21.83 & 53.3 & 34.6 & 93.8 & 27.1 & 64.2 & 27.1 \\
+Trend & 21.17 & 21.23 & 84.2 & 79.6 & 44.2 & 8.3 & 49.2 & 8.3 \\
+Fourier & 14.11 & 14.93 & 29.2 & 17.1 & 75.8 & 25.4 & 39.2 & 17.1 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{center}
 
 \clearpage
+\section{Matched comparisons across three baselines}\label{matched}
+We used the same gene scores, tie order, and 40-gene budget for each strategy. The full ranking combines both percentiles at $\alpha=.7$. The reserve allows five nominations from the top half of the baseline ranking. The table gives totals across 30 panels. Each baseline has its own reference list: Moran recovered 829 positives, Geary 805, and Hotspot 820 out of 1,200.
+
+\begin{center}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+& &\multicolumn{3}{c}{Full ranking}&\multicolumn{3}{c}{Reserve}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Baseline & Partner & Gain & Loss & Net & Gain & Loss & Net\\\midrule
+Moran & Trend &89&125&$-36$&5&0&$+5$\\
+& Fourier&34&162&$-128$&6&3&$+3$\\
+& Scan&45&65&$-20$&0&0&0\\\midrule
+Geary & Trend&103&112&$-9$&6&0&$+6$\\
+& Fourier&40&145&$-105$&6&4&$+2$\\
+& Scan&53&56&$-3$&0&0&0\\\midrule
+Hotspot & Trend&86&117&$-31$&3&0&$+3$\\
+& Fourier&38&162&$-124$&8&2&$+6$\\
+& Scan&45&56&$-11$&0&0&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The Fourier rows use the original axis-based detector. A separate directional Fourier experiment with Hotspot recovered 833 positives instead of 822 across 30 wave-containing panels. Fifteen positives entered and four left. Across 30 panels without waves, recovery fell from 735 to 732. Those panels belong to a separate experiment and cannot be paired with the rows above.
+
+\subsection{Panel-level uncertainty}
+For the comparison with Moran in Section 4, we calculated the difference in true positives within each test panel. We sampled 30 of these paired differences with replacement 10,000 times, took the mean in each draw, and used the 2.5th and 97.5th percentiles as interval endpoints. Resampling entire panels preserves the fact that both detectors evaluated the same genes and locations.
+
+These intervals describe variation across simulated panels for a fixed comparison. They do not adjust for examining multiple pairs or choosing the reference on the development data. The accompanying files \texttt{recovery.csv} and \texttt{strategies.csv} include the full sweep and the pattern-specific changes for the matched comparison.
+
+\clearpage
+\renewcommand{\arraystretch}{1.0}
 \section{Individual rankings and specialist effects in tissue}\label{tissue}
 \textbf{Cortex.} Six DLPFC sections \cite{may}, 500 positions per section and 11 reference genes plus 245 background genes. The panel is enriched by construction. We evaluated the top 20 and 50 genes. Seven baseline configurations crossed with six specialists give 42 comparisons at each budget.
 
@@ -355,3 +417,4 @@ For $d$ substitutions, the expected net gain from uniform draws among eligible g
 \bibitem{her} Andersson et al. Spatial deconvolution of HER2-positive breast cancer delineates tumor-associated cell type interactions. \textit{Nature Communications (2021)}. \doi{10.1038/s41467-021-26271-2}. \sch{Spatial+deconvolution+of+HER2-positive+breast+cancer+delineates+tumor-associated+cell+type+interactions}
 \end{thebibliography}
 \end{document}
+

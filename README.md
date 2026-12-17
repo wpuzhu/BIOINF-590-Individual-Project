@@ -8,7 +8,7 @@ We measure which spatially variable genes a specialist adds and which ones it di
 |---|---|---|
 | Who covers multiple shapes? | Hotspot led mean recall and Moran led minimum recall on six matched panels with 13 scores. | [Shapes](spatial_benchmark/extension/patterns.csv) |
 | Do rotations matter? | Axis Fourier retained 14/48 vs 39.75 for directional Fourier on average. | [All methods](spatial_benchmark/extension/rotations.csv) |
-| Should we fuse rankings? | Only 5 of 132 weight settings selected a pair under a .010 development margin. | [Weight sweep](spatial_benchmark/extension/weights.svg) |
+| Combining full rankings | At α = 0.7, Moran + Geary recovered 27.80 true genes per 40 vs. 27.63 for Moran. A Trend reserve added five positives across 30 panels. | [Recovery](spatial_benchmark/extension/recovery.svg) · [Matched comparisons](spatial_benchmark/extension/strategies.csv) |
 | Do reserves help in tissue? | Two shared breast marker additions at 1%, no net gains at 5%. No net gains in bulb. Small cortical changes. | [Tissue](spatial_benchmark/extension/tissue.svg) · [All sections](spatial_benchmark/extension/sections.csv) |
 
 ## Earlier controls and provenance
