@@ -1,49 +1,29 @@
-# From depth confounding to selective SVG discovery
+# Five checks on spatial gene rankings
 
-[Home](../README.md) · [Reproduction index](../spatial_benchmark/README.md)
+[Project home](../README.md) · [Replication](../spatial_benchmark/README.md)
 
-Use these six steps as the presentation order. Experiment letters in older documents are local to those studies. AP is average precision; FDP is the fraction of selected genes that are false, set to zero for no calls. FDR is expected FDP. Top-k lists spend a fixed budget and carry no FDR guarantee.
+Each round revisits the interpretation of the preceding results. AP is average precision. Differences compare methods on the same matrix. Intervals below use the 2.5th and 97.5th percentiles of 5,000 bootstrap means of paired seed differences. They describe simulator variability, not independent tissue replication or simultaneous inference.
 
-### 1. Begin with an ambiguity in measured tissue
+## 1. Is the pooled advantage an artefact of averaging?
 
-On the same 256 genes and 500 sampled spots per section, raw SPARK-X made 766 calls across six DLPFC sections versus 140 with a depth covariate. [Case metrics](../spatial_benchmark/results/r_official_benchmark/recovery/case_metrics.csv)
+[Paired results](../spatial_benchmark/audit/paired.csv). Split the original 36 runs into four cells with nine seeds each. With observed totals, residual minus log AP is +.321 (quarter regular), +.194 (quarter stressed), +.284 (full regular), +.271 (full stressed). Constant exposure produces +.011 [−.010,.033] in quarter regular but −.143 [−.168,−.114] in quarter stressed. The pooled reversal is not universal. Stress changes mask, exposure and dispersion together. The earlier null shuffle is a diagnostic only.
 
-If expected counts equal exposure times expression rate, constant rate can coexist with spatial counts. Neither count tells us which list is correct. Full-library totals can reflect cell density and composition. Show the depth map alongside a raw and adjusted expression map; repeat with independent exposure controls where available.
+## 2. Does the advantage require an NB generator?
 
-### 2. Isolate the mechanism
+[Means](../spatial_benchmark/audit/independent.csv) · [Trials](../spatial_benchmark/audit/independent_trials.csv). Use 32 new seeds, 360 spots, 40/240 positive sinusoidal genes with log amplitude .60. Compare Poisson counts and Poisson with independent lognormal multipliers of mean one (log SD .7). Compare uniform, randomly permuted and spatial exposures (same multiset for the latter two). Supply true, panel, constant or conditionally independent Poisson control counts with mean 100 times exposure. The control is simulated, not a measured spike-in.
 
-In the [A–D study](../spatial_benchmark/abcd/README.md), rearranging the same depth values from a shuffled map to a gradient at strength 1 changed panels with any raw local call from 1/12 to 12/12. Known exposure reduced that to 0/12. Under smooth exposure error, local mean FDP reached .817 vs .057 for known exposure.
+With controls the paired gaps for flat/random/spatial maps are .014/.083/.410 and .039/.097/.352. Under spatial lognormal noise, constant adjustment gives .394 vs .325, contrary to the earlier ordering. The benchmark still assumes multiplicative exposure and one signal family. The [17-section controls](real-benchmark.md) shuffle observed profiles within depth bins and inject signals; these are not biological labels. See also [R checkpoint](r-benchmark-local-checkpoint.md) and [external offset caveat](external-moran-ablation.md).
 
-This is a conditional Poisson experiment. The oracle matches the generator. Compare identical error magnitudes permuted across space, then repeat with correlated negative-binomial noise. A and B do not establish that spatial depth in real tissue is technical.
+## 3. Is Fourier sensitivity caused by rotating the signal or by regenerating observations?
 
-### 3. Separate score, calibration and decision
+[Means](../spatial_benchmark/audit/rotation.csv) · [Trials](../spatial_benchmark/audit/rotation_trials.csv). Rotate coordinates alone on 36 fresh panels of 500 spots, 16 axis and 16 random waves among 256 genes. Keep counts and depth fixed. Maximise the original four-column projection over frequencies 2–8 and, for the expanded score, four orthogonal frames 22.5 degrees apart. AP at 0/11.25/22.5/45 degrees: .674/.390/.282/.254 vs .823/.575/.823/.823. Grid-aligned invariance follows algebraically; halfway rotations still hurt. The expanded search loses some aligned hits. Budgets 16/32/64 are nested, not replicates.
 
-In a [matched log-statistic ablation](r-benchmark-local-checkpoint.md), changing only calibration left AP at .729 but reduced mean FDP from .667 to .075. In [small-sample null tests](sensitivity-analyses.md) at 100 spots, fixed-fit tails rejected 2.7–3.1% at 5%, refit 4.6–5.5%. Refitting changes simulated tails, not the observed ordering. The earlier R grid survives as summary evidence; see [recovered controls](../spatial_benchmark/results/r_official_benchmark/recovery/README.md) for available reruns.
+## 4. Does marker recovery saturate?
 
-Under A–D's mixed alternative, adding a raw test to the adjusted combination barely changed AP (.958 to .942) but raised mean FDP (.096 to .798). This illustrates a target mismatch, not a universal failure of Cauchy aggregation. Evaluate tail resolution and dependence before claiming control.
+[Section counts](../spatial_benchmark/audit/budgets.csv). Hold eligibility and rankings fixed; vary the budget (1%, 5%, 10%). At 1%, Fourier recovers 8/18 bulb occurrences vs Moran 7/18; at 10% it trails 15 to 18. Hotspot’s two extra breast hits over Moran at 10% come from C1 and D1. Repeated markers and sections are dependent. No cutoff was chosen as a confirmatory endpoint.
 
-### 4. Try to break the conclusion
+## 5. Does the region contrast depend on the denominator?
 
-[Public synthetic inputs](external-moran-ablation.md) reversed the internal ranking: log Moran AP .729 vs one-dispersion residual .710. Mean FDP was .201 vs .332 fixed, both above .10. Library totals may track the simulated biology. Compare known and estimated offsets on the same generated counts.
+[Regional differences](../spatial_benchmark/audit/regional_contrasts.csv). Subtract connective tissue from invasive cancer. Compare pooled counts per 10,000, the equal-spot mean per 10,000 and the fraction of nonzero spots. EPCAM is positive in 4/4 for all three; KRT18 in 1/4, 2/4 and 4/4. VWF has lower normalised abundance in all four but greater detection in three. Detection depends on depth. Region size and composition vary; these are descriptive contrasts, not patient-level tests. Three sections have CD3E available. Match counts include other annotated tissue classes.
 
-The [17-section benchmark](real-benchmark.md) combines measured profiles with permutations and injected labels. Depth-decile shuffling yielded reported call fractions of 67% for raw SPARK-X and 12% with a covariate. Deciles preserve some composition as well as depth. This is a stress test, not FDR on unmodified tissue. SpatialDE and Hotspot normal were competitive on injections; coverage and seeds differ. Screen members on separate sections before evaluating them. Do not equate Hotspot normal with the DANB model below.
-
-### 5. Identify the cost of a missed pattern
-
-[Matched negative-binomial panels](../spatial_benchmark/specialists/README.md) use tissue geometry. At top 40, trend recovered 84.2% of gradients but 8.3% of waves; scan recovered 95% of patches. The best pair gained .0073 utility on development, below the .01 threshold, so the baseline stayed Hotspot. Six-way mean ranks gave AP .734 vs .769 for Hotspot on held-out seeds.
-
-[Directional follow-up](../spatial_benchmark/specialists/reserve.csv): across 30 new panels the specialist gained 15 waves and displaced three layers and one patch. With no waves it displaced three gradients. The latter panels had fewer positives. Replace waves with equally strong nonperiodic signals in a paired design; test activation on unseen geometries. A small net gain does not justify an automatic quota.
-
-### 6. Return to tissue
-
-[Full DLPFC](real-data-results.md) compares 5,913 genes; the reduced enriched panel uses 256 genes. On the latter, [adjusted SPARK-X plus log Moran](../spatial_benchmark/abcd/tissue.csv) recovered 61/66 top-50 marker appearances vs 58 each. At top 20 the three-method ranking led. The directional reserve gave no marker gain over Hotspot.
-
-The 66 appearances share 11 markers and three donors. Neither incomplete markers nor [deletion stability](spatial-resampling.md) supply true negatives. Lock the budget and detector before testing a new cohort. Use separate annotations for localization.
-
-## Repository history
-
-The R benchmark and real-data benchmark are joined here. Sensitivity, resampling and the original SVG benchmark are already ancestors. No old branch is needed for the main narrative.
-
-- [Historical two-stage null study](https://github.com/wpuzhu/BIOINF-590-Individual-Project/blob/d1f516e322445a6b0f28fb2cd44020656b3a42dd/docs/null-refinement.md): use that revision for its prediction fields; the current runner differs.
-- [Earlier PDF and source](https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/6f7f2038733ed32e930e4a47e362259fbe985951/report): historical figures, not the current synthesis.
-- [Domain pilot history](https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/domain-svg-extension): region-specific claims require separate validation.
+[Earlier work](history.md)

@@ -1,27 +1,17 @@
-# BIOINF 590 | Which spatial genes should we follow up?
+# BIOINF 590 | When do spatial gene rankings change?
 
-> [Steps 5–6 audit and six new tissue sections](spatial_benchmark/audit/README.md). Archived constant-exposure results kept log Moran library-adjusted. The updated runner applies the selected exposure to both methods; corrected external results are pending.
+We study how sequencing depth and pattern geometry affect which genes enter a follow-up list, then check those rankings against tissue markers and regional annotations.
 
-**Can we recover spatial expression patterns missed by a strong detector without promoting sequencing-depth effects or displacing better candidates?** This repository studies section-wide spatially variable genes (SVGs). A high score prioritizes a gene for inspection; it does not locate a biomarker or establish clinical relevance.
+**Start here:** [Five rounds of evidence](docs/study.md) · [Code and replication](spatial_benchmark/README.md) · [Original controlled experiments](spatial_benchmark/audit/README.md)
 
-[Read the research walkthrough](docs/study.md) · [Reproduce results](spatial_benchmark/README.md) · [Score a new section](docs/pipeline.md) · [Literature](docs/literature.md)
-
-## Follow the evidence
-
-| Stage | Question | Evidence |
+| Question | Main observation | Evidence |
 |---|---|---|
-| 1. Target | Does expression vary beyond depth? | [Controlled exposure experiments](spatial_benchmark/abcd/README.md) |
-| 2. Inference | Did we improve ranking or just change the threshold? | [R checkpoint](docs/r-benchmark-local-checkpoint.md) · [Sensitivity](docs/sensitivity-analyses.md) |
-| 3. Generalization | Does the result survive a different generator or platform? | [Public simulations](docs/external-moran-ablation.md) · [17-section controls](docs/real-benchmark.md) |
-| 4. Missed signals | Where do individual detectors fail? | [Matched detectors and specialist trial](spatial_benchmark/specialists/README.md) |
-| 5. Tissue evidence | Do the rankings replicate or recover reference markers? | [Full panel](docs/real-data-results.md) · [Matched panel](spatial_benchmark/results/r_official_benchmark/recovery/README.md) · [Stability](docs/spatial-resampling.md) |
+| Is the depth result consistent? | Residual minus log Moran AP with observed totals: +.194 to +.321 across four settings. | [Paired comparisons](spatial_benchmark/audit/paired.csv) |
+| Does the generator predetermine the result? | Under Poisson-lognormal noise the gap with independent depth measurements grew from .097 to .352 when the same depth distribution became spatial. | [Alternative models](spatial_benchmark/audit/independent.csv) |
+| Does the coordinate frame matter? | Rotating identical data 45 degrees cut axis Fourier AP from .674 to .254. | [Rotation check](spatial_benchmark/audit/rotation.csv) |
+| Does a shorter list change the story? | At 1% three neighbourhood scores recovered 6–7 of 18 bulb markers; at 10% all recovered 18. | [Section results](spatial_benchmark/audit/budgets.csv) |
+| Does a marker localise? | EPCAM had higher normalised expression in invasive regions in four sections under two weighting schemes. | [Regional comparisons](spatial_benchmark/audit/regional_contrasts.csv) |
 
-**Current decision.** Keep a strong depth-aware baseline. Report raw-count associations separately. The wave specialist gained 11 net hits across 30 wave-present simulations, lost three across 30 wave-absent simulations and did not increase reference-marker recovery in six sections. Treat it as an exploratory review list.
+These are exploratory checks. Simulation labels, semi-synthetic controls and tissue annotations answer different questions. The [external pilot](docs/external-moran-ablation.md) lacks a corrected matched constant-exposure comparison.
 
-## Where things live
-
-- `docs/`: [study and branch map](docs/study.md), [protocol](docs/benchmark.md), [data catalog](docs/resources.md), [earlier studies](docs/earlier-work.md).
-- `spatial_benchmark/`: shared implementations in `stbench/` and `realbench/`, runners in `scripts/`, archived outputs in `results/`. The self-contained `abcd/` and `specialists/` studies keep their own tables beside their scripts.
-- [Decision guide](docs/real-data-decisions.md) · [R environment](spatial_benchmark/environments/README_r_official.md) · [Official implementation audit](docs/r-official-benchmark.md).
-
-Start on **main**. Historical experiment branches are retained for provenance. The current reports supersede the older PDF for the scope and conclusions of the project.
+[Historical experiments and branch provenance](docs/history.md) · [Data catalog](docs/resources.md) · [Literature](docs/literature.md)
