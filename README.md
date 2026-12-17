@@ -1,30 +1,25 @@
-# BIOINF 590 · Overall spatially variable genes
+# BIOINF 590 | Which spatial genes should we follow up?
 
-**Does modeling RNA count variation improve which spatial genes we follow up, and are the resulting lists reliable?** We compare classical log-normalized Moran’s I with depth-adjusted residual Moran. The primary target is section-wide spatial variation in expression.
+**Can we recover spatial expression patterns missed by a strong detector without promoting sequencing-depth effects or displacing better candidates?** This repository studies section-wide spatially variable genes (SVGs). A high score prioritizes a gene for inspection; it does not locate a biomarker or establish clinical relevance.
 
-## Official R benchmark extension (December 2026)
+[Read the research walkthrough](docs/study.md) · [Reproduce results](spatial_benchmark/README.md) · [Score a new section](docs/pipeline.md) · [Literature](docs/literature.md)
 
-The [R benchmark report](docs/r-official-benchmark.md) compares official SPARK-X,
-nnSVG, Hotspot, residual Moran, and pinned Castl aggregation, with explicit
-raw-count versus exposure-conditional targets. It adds held-out factorial
-simulations, periodic-pattern and flat-depth controls, an exposure-error stress
-test, six-section DLPFC validation, and a recovered full-data dispersion audit.
-See [R environment and reproduction commands](spatial_benchmark/environments/README_r_official.md)
-and [results](spatial_benchmark/results/r_official_benchmark/).
+## Follow the evidence
 
-## Main findings
+| Stage | Question | Evidence |
+|---|---|---|
+| 1. Target | Does expression vary beyond depth? | [Controlled exposure experiments](spatial_benchmark/abcd/README.md) |
+| 2. Inference | Did we improve ranking or just change the threshold? | [R checkpoint](docs/r-benchmark-local-checkpoint.md) · [Sensitivity](docs/sensitivity-analyses.md) |
+| 3. Generalization | Does the result survive a different generator or platform? | [Public simulations](docs/external-moran-ablation.md) · [17-section controls](docs/real-benchmark.md) |
+| 4. Missed signals | Where do individual detectors fail? | [Matched detectors and specialist trial](spatial_benchmark/specialists/README.md) |
+| 5. Tissue evidence | Do the rankings replicate or recover reference markers? | [Full panel](docs/real-data-results.md) · [Matched panel](spatial_benchmark/results/r_official_benchmark/recovery/README.md) · [Stability](docs/spatial-resampling.md) |
 
-| Question | Current evidence |
-|---|---|
-| Does count adjustment help? | Residual Moran improved ranking in our simulations. On the public simulation pilot with synthetic library exposure, log-Moran ranked better, and the expanded real DLPFC marker audit showed similar recovery. [Original benchmark](docs/confirmatory-benchmark.md) · [External benchmark](docs/external-moran-ablation.md) · [Real tissue](docs/real-data-results.md) |
-| Do depth strata or refitting help? | In matched tests they shifted some calls without clear improvements in real marker recovery or rank stability. One-dispersion fixed fit is the simpler residual comparator. Targeted tests: depth-stratified dispersion did not change calibration even at an eightfold dispersion ratio; fixed-fit p-values are slightly conservative with few spots and refit matches an oracle null. [Ablation on Visium and seqFISH](docs/real-moran-ablation.md) · [Targeted sensitivity tests](docs/sensitivity-analyses.md) |
-| Can we trust a call? | Nominal FDR and realized false discoveries diverged on external simulations. On real data, prioritize a fixed budget and quantify rank stability. Report Monte Carlo precision separately. [Spatial resampling](docs/spatial-resampling.md) · [Decision guide](docs/real-data-decisions.md) |
+**Current decision.** Keep a strong depth-aware baseline. Report raw-count associations separately. The wave specialist gained 11 net hits across 30 wave-present simulations, lost three across 30 wave-absent simulations and did not increase reference-marker recovery in six sections. Treat it as an exploratory review list.
 
-## Pipeline and evidence
+## Where things live
 
-- [CPU prediction pipeline](docs/pipeline.md) exports spatial scores, ranks, top-50/top-100 frequencies and Monte Carlo tail intervals.
-- [Benchmark protocol](docs/benchmark.md) explains the matched comparisons and remaining validation.
-- [Reproduction index](spatial_benchmark/README.md) maps the runnable scripts to their outputs.
-- [Literature review](docs/literature.md) · [Dataset and software catalog](docs/resources.md) · [Earlier overall-SVG experiments](docs/earlier-work.md)
+- `docs/`: [study and branch map](docs/study.md), [protocol](docs/benchmark.md), [data catalog](docs/resources.md), [earlier studies](docs/earlier-work.md).
+- `spatial_benchmark/`: shared implementations in `stbench/` and `realbench/`, runners in `scripts/`, archived outputs in `results/`. The self-contained `abcd/` and `specialists/` studies keep their own tables beside their scripts.
+- [Decision guide](docs/real-data-decisions.md) · [R environment](spatial_benchmark/environments/README_r_official.md) · [Official implementation audit](docs/r-official-benchmark.md).
 
-Domain-specific SVGs are a future extension. The [domain-SVG extension branch](https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/domain-svg-extension) preserves that pilot, code, and outputs.
+Start on **main**. Historical experiment branches are retained for provenance. The current reports supersede the older PDF for the scope and conclusions of the project.

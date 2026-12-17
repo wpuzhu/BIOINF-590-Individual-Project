@@ -1,0 +1,1111 @@
+section,scenario,method,spearman,topk_overlap,k,dataset,kind
+ST_BCL_layer2,thin50,HVG (non-spatial),0.7972064932064933,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Moran log,0.8064355104355104,0.63,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Geary log,0.8051910371910372,0.61,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Moran raw counts,0.8848173568173567,0.81,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Residual Moran,0.7723825843825843,0.76,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Refit Moran,0.7834795114795116,0.74,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SPARK-X,0.8403858123858123,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SPARK-X + depth covariate,0.7153183273183273,0.73,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SPARK-X lognorm,0.8021406341406343,0.67,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Hotspot,0.8401095361095362,0.81,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SpatialDE,0.7280424440424441,0.73,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Spanve,0.8456254976254977,0.82,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SpaGFT,0.797893193893194,0.59,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,BinSpect,0.7755969506489578,0.47,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Cauchy/ACAT,0.673729027815006,0.44,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Fisher,0.7871989039753876,0.66,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Stouffer,0.8230431951909801,0.66,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Harmonic mean p,0.6751088274435569,0.44,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Bonferroni min-p,0.6721683143973273,0.37,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,RRA (Kolde),0.7791624507961475,0.72,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Mean rank,0.8425899670334349,0.71,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Castl rank (official),0.8243549881413577,0.68,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Castl p-value (official),0.5625802702074184,0.01,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Cauchy/ACAT [screened],0.8006794528017639,0.73,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Fisher [screened],0.8175516741890267,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Stouffer [screened],0.816965670724881,0.81,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Harmonic mean p [screened],0.8002930043457548,0.73,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Bonferroni min-p [screened],0.7983626528144361,0.73,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,RRA (Kolde) [screened],0.7159723996429473,0.7,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Mean rank [screened],0.7989868801814578,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Castl rank (official) [screened],0.7986705881265552,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,Castl p-value (official) [screened],0.7983164120014833,0.66,100,ST_BCL,sequencing
+ST_BCL_layer2,thin50,SPARK-X (native BY 5%),0.8403858123858123,0.75,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,HVG (non-spatial),0.48055222855222857,0.49,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Moran log,0.537107505107505,0.49,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Geary log,0.5323792003792004,0.47,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Moran raw counts,0.7131469851469852,0.59,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Residual Moran,0.48558719358719366,0.53,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Refit Moran,0.500943560943561,0.55,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SPARK-X,0.652994872994873,0.53,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SPARK-X + depth covariate,0.4739008139008139,0.45,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SPARK-X lognorm,0.5350602910602911,0.42,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Hotspot,0.6042848202848203,0.67,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SpatialDE,0.5094836814836815,0.53,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Spanve,0.7156667596667597,0.74,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SpaGFT,0.5201013041013042,0.34,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,BinSpect,0.47389987733495026,0.29,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Cauchy/ACAT,0.433459194140193,0.23,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Fisher,0.5530764032107487,0.43,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Stouffer,0.6055936495011978,0.43,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Harmonic mean p,0.4373909889690559,0.26,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Bonferroni min-p,0.43273398345768144,0.21,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,RRA (Kolde),0.582546633516978,0.49,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Mean rank,0.6425346248470899,0.46,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Castl rank (official),0.6132882879051805,0.42,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Castl p-value (official),0.37449827509457584,0.08,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Cauchy/ACAT [screened],0.5494929794562864,0.52,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Fisher [screened],0.5862682923815684,0.51,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Stouffer [screened],0.5957344816050859,0.55,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Harmonic mean p [screened],0.5514812497845509,0.52,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Bonferroni min-p [screened],0.5452411022216708,0.52,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,RRA (Kolde) [screened],0.5414873833446764,0.46,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Mean rank [screened],0.5868492440135639,0.5,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Castl rank (official) [screened],0.5871960620963471,0.5,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,Castl p-value (official) [screened],0.5463808669593416,0.46,100,ST_BCL,sequencing
+ST_BCL_layer2,thin20,SPARK-X (native BY 5%),0.652994872994873,0.53,100,ST_BCL,sequencing
+ST_HER2_A1,thin50,HVG (non-spatial),0.6531163971163972,0.64,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Moran log,0.7190494310494311,0.66,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Geary log,0.720925272925273,0.67,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Moran raw counts,0.8394732474732475,0.81,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Residual Moran,0.7803223923223924,0.84,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Refit Moran,0.7806313926313927,0.84,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SPARK-X,0.8361245361245363,0.85,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SPARK-X + depth covariate,0.8205094485094485,0.87,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SPARK-X lognorm,0.7553178833178834,0.77,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Hotspot,0.8423417423417423,0.89,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SpatialDE,0.817048357048357,0.83,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Spanve,0.7427322347322347,0.88,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SpaGFT,0.7072997152997154,0.58,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,BinSpect,0.5658393493698548,0.51,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Cauchy/ACAT,0.6272145690459587,0.49,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Fisher,0.719004158350241,0.71,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Stouffer,0.7664902557844345,0.76,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Harmonic mean p,0.6285843595312306,0.49,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Bonferroni min-p,0.6208066204780954,0.49,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,RRA (Kolde),0.7472763737713345,0.73,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Mean rank,0.8124015539218206,0.78,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Castl rank (official),0.7829502661152452,0.71,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Castl p-value (official),0.5583366617295226,0.19,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Cauchy/ACAT [screened],0.8069437673645987,0.86,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Fisher [screened],0.8202692765353339,0.84,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Stouffer [screened],0.8206156344630221,0.87,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Harmonic mean p [screened],0.810208814639441,0.86,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Bonferroni min-p [screened],0.8008301406272669,0.86,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,RRA (Kolde) [screened],0.7855143961899657,0.77,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Mean rank [screened],0.8151555888218778,0.85,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Castl rank (official) [screened],0.8149639357258945,0.84,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,Castl p-value (official) [screened],0.8055730431624062,0.74,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin50,SPARK-X (native BY 5%),0.8361245361245363,0.85,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,HVG (non-spatial),0.28903023703023706,0.36,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Moran log,0.46098976098976097,0.49,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Geary log,0.4582555582555583,0.49,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Moran raw counts,0.58582392982393,0.69,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Residual Moran,0.5073067233067233,0.65,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Refit Moran,0.5075459435459436,0.65,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SPARK-X,0.5853393573393574,0.7,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SPARK-X + depth covariate,0.5653638853638854,0.72,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SPARK-X lognorm,0.524893124893125,0.6,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Hotspot,0.5926987246987248,0.68,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SpatialDE,0.5460583893347398,0.71,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Spanve,0.6009836649836651,0.76,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SpaGFT,0.46227891027891027,0.44,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,BinSpect,0.2956035257550855,0.28,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Cauchy/ACAT,0.4027537448665807,0.37,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Fisher,0.4876813680401319,0.55,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Stouffer,0.542090010352711,0.65,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Harmonic mean p,0.4027350871075242,0.37,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Bonferroni min-p,0.3931496711466439,0.37,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,RRA (Kolde),0.5589864619298884,0.64,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Mean rank,0.5904581167646488,0.66,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Castl rank (official),0.5448326707178548,0.59,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Castl p-value (official),0.33970383153048156,0.11,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Cauchy/ACAT [screened],0.5852874812874813,0.71,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Fisher [screened],0.5886409972986159,0.7,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Stouffer [screened],0.5871443101900419,0.7,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Harmonic mean p [screened],0.586836118836119,0.71,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Bonferroni min-p [screened],0.5701168883357676,0.7,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,RRA (Kolde) [screened],0.5530126457016635,0.66,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Mean rank [screened],0.5709135502693812,0.67,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Castl rank (official) [screened],0.5708209640357985,0.66,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,Castl p-value (official) [screened],0.5811226355854184,0.62,100,ST_HER2_patientA,sequencing
+ST_HER2_A1,thin20,SPARK-X (native BY 5%),0.5853393573393574,0.7,100,ST_HER2_patientA,sequencing
+ST_HER2_B1,thin50,HVG (non-spatial),0.6669030309030309,0.57,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Moran log,0.8508073068073068,0.67,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Geary log,0.8488775008775008,0.65,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Moran raw counts,0.9135171375171376,0.81,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Residual Moran,0.7558941838941838,0.74,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Refit Moran,0.7811074691074692,0.78,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SPARK-X,0.9050099330099332,0.77,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SPARK-X + depth covariate,0.8776171936171937,0.67,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SPARK-X lognorm,0.8687114447114448,0.67,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Hotspot,0.8356511356511357,0.82,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SpatialDE,0.849812757812758,0.7,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Spanve,0.9057300657300658,0.82,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SpaGFT,0.7475913275913276,0.61,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,BinSpect,0.7867450986328635,0.56,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Cauchy/ACAT,0.6640497886607883,0.63,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Fisher,0.806410385834293,0.74,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Stouffer,0.8318348084122448,0.74,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Harmonic mean p,0.6640586520623839,0.63,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Bonferroni min-p,0.6464529581089614,0.48,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,RRA (Kolde),0.7947850340606958,0.69,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Mean rank,0.8757439096099133,0.73,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Castl rank (official),0.8559556186785819,0.73,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Castl p-value (official),0.2885803657718694,0.36,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Cauchy/ACAT [screened],0.8238329641229074,0.68,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Fisher [screened],0.8540446551221169,0.76,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Stouffer [screened],0.8558668255428308,0.79,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Harmonic mean p [screened],0.8235595318002574,0.68,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Bonferroni min-p [screened],0.8214925413612086,0.68,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,RRA (Kolde) [screened],0.7902558125227285,0.79,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Mean rank [screened],0.8602335221507654,0.75,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Castl rank (official) [screened],0.8603058082489259,0.75,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,Castl p-value (official) [screened],0.8171375047885214,0.38,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin50,SPARK-X (native BY 5%),0.9050099330099332,0.77,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,HVG (non-spatial),0.21876623076623078,0.4,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Moran log,0.6858819378819379,0.54,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Geary log,0.6840570120570121,0.55,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Moran raw counts,0.7965943365943365,0.66,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Residual Moran,0.49073791073791073,0.59,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Refit Moran,0.5314964794964795,0.6,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SPARK-X,0.7637198597198598,0.67,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SPARK-X + depth covariate,0.7043381963381964,0.55,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SPARK-X lognorm,0.704032856032856,0.47,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Hotspot,0.6015024855024856,0.69,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SpatialDE,0.5768529488529488,0.44,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Spanve,0.8187963387963388,0.78,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SpaGFT,0.564910344910345,0.36,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,BinSpect,0.616493916968005,0.41,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Cauchy/ACAT,0.4602818150186912,0.44,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Fisher,0.6402535958833834,0.54,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Stouffer,0.6777165445011353,0.59,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Harmonic mean p,0.4600491800867558,0.44,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Bonferroni min-p,0.4406494427223271,0.27,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,RRA (Kolde),0.6486007009167444,0.58,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Mean rank,0.746315722485169,0.63,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Castl rank (official),0.7280737851543247,0.59,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Castl p-value (official),0.129065153411932,0.48,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Cauchy/ACAT [screened],0.6494343524876356,0.53,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Fisher [screened],0.6906215813172594,0.59,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Stouffer [screened],0.693864264680193,0.63,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Harmonic mean p [screened],0.6495938086743588,0.53,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Bonferroni min-p [screened],0.6473667037224267,0.54,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,RRA (Kolde) [screened],0.6640191543487168,0.61,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Mean rank [screened],0.7048173754847218,0.58,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Castl rank (official) [screened],0.7052620153980266,0.58,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,Castl p-value (official) [screened],0.6462040404071727,0.42,100,ST_HER2_patientB,sequencing
+ST_HER2_B1,thin20,SPARK-X (native BY 5%),0.7637198597198598,0.67,100,ST_HER2_patientB,sequencing
+ST_HER2_C1,thin50,HVG (non-spatial),0.6934901614901615,0.7,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Moran log,0.75393120993121,0.67,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Geary log,0.7511590991590992,0.69,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Moran raw counts,0.8921662121662121,0.79,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Residual Moran,0.8037204117204118,0.81,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Refit Moran,0.8139612579612581,0.75,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SPARK-X,0.8835764715764716,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SPARK-X + depth covariate,0.6010125490125491,0.59,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SPARK-X lognorm,0.6734715494715495,0.51,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Hotspot,0.8301048261048262,0.78,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SpatialDE,0.8373165573165573,0.78,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Spanve,0.8547859467859468,0.85,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SpaGFT,0.7032858312858313,0.5,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,BinSpect,0.603157375865617,0.48,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Cauchy/ACAT,0.6251144302998233,0.42,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Fisher,0.7402267882267882,0.67,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Stouffer,0.7806347886347887,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Harmonic mean p,0.6261264785406646,0.44,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Bonferroni min-p,0.6112530287392519,0.37,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,RRA (Kolde),0.7631578912952475,0.7,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Mean rank,0.8271536615211214,0.74,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Castl rank (official),0.7973322814837894,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Castl p-value (official),0.502131440637373,0.27,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Cauchy/ACAT [screened],0.7928428328428329,0.72,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Fisher [screened],0.8173822693822693,0.74,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Stouffer [screened],0.8070468390468392,0.75,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Harmonic mean p [screened],0.8040503040503041,0.72,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Bonferroni min-p [screened],0.7975263683185613,0.72,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,RRA (Kolde) [screened],0.7301667651168792,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Mean rank [screened],0.7915715463743501,0.71,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Castl rank (official) [screened],0.7912848681132109,0.71,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,Castl p-value (official) [screened],0.7923850574794317,0.72,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin50,SPARK-X (native BY 5%),0.8835764715764716,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,HVG (non-spatial),0.2266778626778627,0.49,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Moran log,0.48607314607314606,0.45,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Geary log,0.48481441681441684,0.46,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Moran raw counts,0.7276454116454116,0.65,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Residual Moran,0.5321844881844882,0.65,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Refit Moran,0.5531820971820972,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SPARK-X,0.7248737928737929,0.51,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SPARK-X + depth covariate,0.30147750147750146,0.29,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SPARK-X lognorm,0.41045991845991847,0.38,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Hotspot,0.5923948843948844,0.68,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SpatialDE,0.6305060105060105,0.62,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Spanve,0.7249584049584049,0.79,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SpaGFT,0.47172158772158773,0.35,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,BinSpect,0.35043501738640487,0.23,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Cauchy/ACAT,0.3625393898449729,0.25,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Fisher,0.4968067608067608,0.52,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Stouffer,0.5390693030693031,0.52,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Harmonic mean p,0.372801575890827,0.24,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Bonferroni min-p,0.35426268774124253,0.23,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,RRA (Kolde),0.5540412992881854,0.62,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Mean rank,0.6206641757232048,0.57,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Castl rank (official),0.5669050368080139,0.49,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Castl p-value (official),0.27697175066578605,0.28,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Cauchy/ACAT [screened],0.5082174162174163,0.61,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Fisher [screened],0.5427760227760228,0.64,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Stouffer [screened],0.5472197352197352,0.64,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Harmonic mean p [screened],0.5162644202644203,0.61,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Bonferroni min-p [screened],0.5061368860284585,0.61,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,RRA (Kolde) [screened],0.4960668980456075,0.53,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Mean rank [screened],0.5309464295634125,0.52,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Castl rank (official) [screened],0.5308326476246524,0.51,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,Castl p-value (official) [screened],0.5069878273237235,0.61,100,ST_HER2_patientC,sequencing
+ST_HER2_C1,thin20,SPARK-X (native BY 5%),0.7248737928737929,0.51,100,ST_HER2_patientC,sequencing
+ST_HER2_D1,thin50,HVG (non-spatial),0.6855532455532456,0.66,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Moran log,0.7893689493689493,0.73,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Geary log,0.7928547848547849,0.7,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Moran raw counts,0.923917655917656,0.78,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Residual Moran,0.8200802560802561,0.84,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Refit Moran,0.8274457074457076,0.83,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SPARK-X,0.8928730008730009,0.78,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SPARK-X + depth covariate,0.7449187449187449,0.76,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SPARK-X lognorm,0.7343516063516063,0.7,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Hotspot,0.8624952104952105,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SpatialDE,0.7613662493662494,0.79,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Spanve,0.8950201870201873,0.83,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SpaGFT,0.7426782106782107,0.64,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,BinSpect,0.6181111991388767,0.49,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Cauchy/ACAT,0.6669781244327091,0.52,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Fisher,0.7739655101229784,0.78,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Stouffer,0.82329261014788,0.84,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Harmonic mean p,0.6697301930210193,0.51,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Bonferroni min-p,0.6612845082785656,0.44,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,RRA (Kolde),0.7827965422065045,0.77,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Mean rank,0.8569372942801461,0.81,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Castl rank (official),0.8395697804136004,0.74,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Castl p-value (official),0.547564392559871,0.24,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Cauchy/ACAT [screened],0.8366635777634855,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Fisher [screened],0.8520312209674878,0.86,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Stouffer [screened],0.8494409866954068,0.86,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Harmonic mean p [screened],0.8375379106640485,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Bonferroni min-p [screened],0.8334896403048391,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,RRA (Kolde) [screened],0.7889425412079103,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Mean rank [screened],0.8444952986635696,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Castl rank (official) [screened],0.844427709682679,0.79,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,Castl p-value (official) [screened],0.832582339059486,0.59,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin50,SPARK-X (native BY 5%),0.8928730008730009,0.78,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,HVG (non-spatial),0.1484732084732085,0.32,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Moran log,0.5405063645063646,0.59,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Geary log,0.5502609342609344,0.6,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Moran raw counts,0.7995452835452835,0.72,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Residual Moran,0.5643270363270364,0.66,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Refit Moran,0.5729792369792369,0.71,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SPARK-X,0.7372707892707893,0.61,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SPARK-X + depth covariate,0.5088820488820489,0.6,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SPARK-X lognorm,0.49473963873963883,0.56,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Hotspot,0.688025884025884,0.69,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SpatialDE,0.5505239985239986,0.64,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Spanve,0.7803642843642845,0.8,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SpaGFT,0.5751016071016072,0.57,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,BinSpect,0.43048446430841364,0.32,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Cauchy/ACAT,0.4942595538199505,0.45,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Fisher,0.5979799378602555,0.64,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Stouffer,0.64925244698337,0.73,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Harmonic mean p,0.4947553473740169,0.45,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Bonferroni min-p,0.4829494033084006,0.41,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,RRA (Kolde),0.6191398479558179,0.65,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Mean rank,0.6988266320795795,0.68,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Castl rank (official),0.666812932878314,0.62,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Castl p-value (official),0.351956469958677,0.13,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Cauchy/ACAT [screened],0.6261530969376901,0.68,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Fisher [screened],0.64594304272071,0.7,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Stouffer [screened],0.6501416673654765,0.7,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Harmonic mean p [screened],0.6208855955121637,0.68,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Bonferroni min-p [screened],0.613919188542974,0.68,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,RRA (Kolde) [screened],0.6065440191116656,0.64,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Mean rank [screened],0.6402739824090572,0.69,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Castl rank (official) [screened],0.640146844734335,0.69,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,Castl p-value (official) [screened],0.6217304387390816,0.54,100,ST_HER2_patientD,sequencing
+ST_HER2_D1,thin20,SPARK-X (native BY 5%),0.7372707892707893,0.61,100,ST_HER2_patientD,sequencing
+ST_HER2_E1,thin50,HVG (non-spatial),0.5423178023178024,0.51,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Moran log,0.7461374421374423,0.81,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Geary log,0.7431864231864233,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Moran raw counts,0.8748893028893029,0.91,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Residual Moran,0.7397869997869998,0.87,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Refit Moran,0.7407369327369329,0.87,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SPARK-X,0.9102833142833144,0.89,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SPARK-X + depth covariate,0.78203303003303,0.84,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SPARK-X lognorm,0.8186629346629347,0.71,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Hotspot,0.8101114981114982,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SpatialDE,0.8108840468840469,0.87,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Spanve,0.8341936621936623,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SpaGFT,0.7383238263238264,0.6,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,BinSpect,0.7144109108458675,0.63,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Cauchy/ACAT,0.6591694048108485,0.59,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Fisher,0.7555606213911961,0.84,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Stouffer,0.8068032065633624,0.84,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Harmonic mean p,0.6595476240131815,0.61,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Bonferroni min-p,0.6556626834322414,0.62,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,RRA (Kolde),0.7909920393731681,0.79,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Mean rank,0.8318471452496979,0.8,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Castl rank (official),0.815849629772159,0.74,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Castl p-value (official),0.5057434180506545,0.35,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Cauchy/ACAT [screened],0.7783795770823532,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Fisher [screened],0.799219564273259,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Stouffer [screened],0.7979692711870109,0.85,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Harmonic mean p [screened],0.785382448505397,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Bonferroni min-p [screened],0.7758030681740535,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,RRA (Kolde) [screened],0.756172928418936,0.8,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Mean rank [screened],0.7894272750809976,0.85,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Castl rank (official) [screened],0.7893900898554668,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,Castl p-value (official) [screened],0.7766452122231531,0.73,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin50,SPARK-X (native BY 5%),0.9102833142833144,0.89,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,HVG (non-spatial),0.18996209796209798,0.31,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Moran log,0.4945618105618106,0.62,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Geary log,0.48330054330054334,0.6,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Moran raw counts,0.661923625923626,0.85,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Residual Moran,0.47499814299814297,0.75,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Refit Moran,0.47570824370824377,0.76,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SPARK-X,0.7780744180744182,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SPARK-X + depth covariate,0.5230581550581551,0.71,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SPARK-X lognorm,0.642973926973927,0.6,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Hotspot,0.5826302226302227,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SpatialDE,0.5758670758670759,0.79,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Spanve,0.666783038783388,0.86,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SpaGFT,0.5090392970392971,0.5,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,BinSpect,0.4326202821940765,0.42,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Cauchy/ACAT,0.3840536661484594,0.41,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Fisher,0.5088240211126199,0.65,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Stouffer,0.5829689117040152,0.75,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Harmonic mean p,0.38592389328854654,0.41,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Bonferroni min-p,0.3791049202945781,0.42,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,RRA (Kolde),0.5965977145811068,0.7,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Mean rank,0.6276782604085037,0.71,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Castl rank (official),0.6008540586332607,0.67,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Castl p-value (official),0.27198452792924044,0.13,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Cauchy/ACAT [screened],0.5679697340479191,0.76,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Fisher [screened],0.5760499274254871,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Stouffer [screened],0.5705998451417712,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Harmonic mean p [screened],0.5762301948040075,0.76,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Bonferroni min-p [screened],0.5676150055664133,0.75,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,RRA (Kolde) [screened],0.5355960154150741,0.73,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Mean rank [screened],0.5637860403292789,0.75,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Castl rank (official) [screened],0.5639614898569545,0.75,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,Castl p-value (official) [screened],0.5641042323568141,0.62,100,ST_HER2_patientE,sequencing
+ST_HER2_E1,thin20,SPARK-X (native BY 5%),0.7780744180744182,0.78,100,ST_HER2_patientE,sequencing
+ST_HER2_F1,thin50,HVG (non-spatial),0.6108560508560509,0.58,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Moran log,0.5761044961044961,0.6,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Geary log,0.5750888630888632,0.6,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Moran raw counts,0.7745875025875026,0.84,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Residual Moran,0.615988671988672,0.74,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Refit Moran,0.6162569922569923,0.74,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SPARK-X,0.8540492180492181,0.76,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SPARK-X + depth covariate,0.6882965682965684,0.81,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SPARK-X lognorm,0.6203635763635764,0.7,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Hotspot,0.7266242106242107,0.76,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SpatialDE,0.7059499779499779,0.84,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Spanve,0.6863550383550384,0.82,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SpaGFT,0.6779555939555941,0.57,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,BinSpect,0.48494923931710743,0.44,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Cauchy/ACAT,0.5747835784301404,0.45,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Fisher,0.6468614379071257,0.59,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Stouffer,0.6661390698716559,0.7,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Harmonic mean p,0.5937783787100807,0.45,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Bonferroni min-p,0.5884215600529109,0.45,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,RRA (Kolde),0.6425948467357749,0.73,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Mean rank,0.7007104436216189,0.72,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Castl rank (official),0.6635102160424666,0.72,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Castl p-value (official),0.5431946662927737,0.28,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Cauchy/ACAT [screened],0.6813299322537191,0.81,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Fisher [screened],0.6923416740575665,0.78,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Stouffer [screened],0.6754640907367733,0.78,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Harmonic mean p [screened],0.6992306392821707,0.81,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Bonferroni min-p [screened],0.6792515409013274,0.8,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,RRA (Kolde) [screened],0.6022581963045694,0.71,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Mean rank [screened],0.6643198466512577,0.77,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Castl rank (official) [screened],0.6641904544595825,0.77,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,Castl p-value (official) [screened],0.6812152383243835,0.81,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin50,SPARK-X (native BY 5%),0.8540492180492181,0.76,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,HVG (non-spatial),0.2194799194799195,0.23,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Moran log,0.3486772326772327,0.46,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Geary log,0.3519930999931,0.47,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Moran raw counts,0.5285649845649846,0.66,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Residual Moran,0.36294317094317097,0.49,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Refit Moran,0.3630536670536671,0.49,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SPARK-X,0.6140835500835502,0.71,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SPARK-X + depth covariate,0.4252876252876253,0.64,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SPARK-X lognorm,0.3867912147912148,0.54,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Hotspot,0.4621341181341181,0.61,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SpatialDE,0.43768538968538967,0.6,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Spanve,0.5625458625458626,0.69,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SpaGFT,0.42784211584211584,0.31,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,BinSpect,0.2927701667014453,0.29,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Cauchy/ACAT,0.305024601645015,0.34,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Fisher,0.3502800409894105,0.45,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Stouffer,0.3926382229941915,0.52,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Harmonic mean p,0.31163075684037317,0.34,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Bonferroni min-p,0.3140247290282268,0.32,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,RRA (Kolde),0.4539086216819175,0.58,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Mean rank,0.49064960217125414,0.59,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Castl rank (official),0.42403040819055543,0.54,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Castl p-value (official),0.27011370390942285,0.12,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Cauchy/ACAT [screened],0.41708515011025993,0.61,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Fisher [screened],0.4339333096311876,0.59,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Stouffer [screened],0.4304662774341652,0.57,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Harmonic mean p [screened],0.4282435299381425,0.61,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Bonferroni min-p [screened],0.41972063087108,0.62,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,RRA (Kolde) [screened],0.39689144619254946,0.54,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Mean rank [screened],0.42203041582795026,0.55,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Castl rank (official) [screened],0.4218882945225476,0.55,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,Castl p-value (official) [screened],0.4165553852729445,0.61,100,ST_HER2_patientF,sequencing
+ST_HER2_F1,thin20,SPARK-X (native BY 5%),0.6140835500835502,0.71,100,ST_HER2_patientF,sequencing
+ST_HER2_G1,thin50,HVG (non-spatial),0.7391180351180351,0.64,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Moran log,0.8174108174108176,0.73,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Geary log,0.8168022008022009,0.74,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Moran raw counts,0.9054593094593094,0.87,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Residual Moran,0.7974553374553375,0.82,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Refit Moran,0.8054244374244375,0.85,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SPARK-X,0.8618604338604338,0.78,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SPARK-X + depth covariate,0.7476910356910358,0.76,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SPARK-X lognorm,0.7855718095718095,0.79,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Hotspot,0.833870273870274,0.86,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SpatialDE,0.8201715641715642,0.9,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Spanve,0.8613010053010054,0.84,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SpaGFT,0.7661799941799942,0.61,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,BinSpect,0.7913607713387474,0.6,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Cauchy/ACAT,0.6301804419405986,0.56,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Fisher,0.7560208976754671,0.78,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Stouffer,0.8157989499052408,0.8,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Harmonic mean p,0.6287937362960888,0.56,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Bonferroni min-p,0.6212853575128688,0.55,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,RRA (Kolde),0.801390752483028,0.77,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Mean rank,0.865471792337684,0.79,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Castl rank (official),0.8451161467012003,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Castl p-value (official),0.5382821686115707,0.45,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Cauchy/ACAT [screened],0.8341788531839264,0.86,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Fisher [screened],0.847801760518787,0.84,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Stouffer [screened],0.8434274895486196,0.82,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Harmonic mean p [screened],0.8379004289278315,0.86,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Bonferroni min-p [screened],0.8289639455200036,0.86,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,RRA (Kolde) [screened],0.769861141696864,0.79,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Mean rank [screened],0.8366920442110775,0.82,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Castl rank (official) [screened],0.836792901200761,0.82,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,Castl p-value (official) [screened],0.8328053255383433,0.76,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin50,SPARK-X (native BY 5%),0.8618604338604338,0.78,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,HVG (non-spatial),0.3685805125805126,0.4,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Moran log,0.5916058836058837,0.64,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Geary log,0.5863562623562624,0.61,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Moran raw counts,0.7227334107334108,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Residual Moran,0.47546148746148753,0.65,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Refit Moran,0.4861336261336261,0.66,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SPARK-X,0.6392466512466514,0.6,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SPARK-X + depth covariate,0.5215154815154815,0.64,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SPARK-X lognorm,0.5560374880374882,0.59,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Hotspot,0.625901461901462,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SpatialDE,0.5755960795960797,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Spanve,0.7083083964333216,0.77,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SpaGFT,0.5806425166425166,0.55,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,BinSpect,0.5341254723037132,0.39,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Cauchy/ACAT,0.4559287814316784,0.46,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Fisher,0.573065595289013,0.62,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Stouffer,0.6215344527955738,0.64,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Harmonic mean p,0.47132194427579616,0.46,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Bonferroni min-p,0.46582456079687085,0.49,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,RRA (Kolde),0.6223813271581177,0.69,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Mean rank,0.6671543903592355,0.7,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Castl rank (official),0.643126718957462,0.62,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Castl p-value (official),0.3933136161468507,0.26,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Cauchy/ACAT [screened],0.6078631596867492,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Fisher [screened],0.6203639678083355,0.7,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Stouffer [screened],0.6132775526368832,0.68,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Harmonic mean p [screened],0.6165550684047337,0.72,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Bonferroni min-p [screened],0.6173125246219162,0.71,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,RRA (Kolde) [screened],0.5583457763640333,0.66,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Mean rank [screened],0.6047625212343739,0.7,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Castl rank (official) [screened],0.6051782435376496,0.7,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,Castl p-value (official) [screened],0.6050819246221264,0.63,100,ST_HER2_patientG,sequencing
+ST_HER2_G1,thin20,SPARK-X (native BY 5%),0.6392466512466514,0.6,100,ST_HER2_patientG,sequencing
+ST_HER2_H1,thin50,HVG (non-spatial),0.6510976230976232,0.63,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Moran log,0.7862145662145662,0.75,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Geary log,0.7845995565995567,0.74,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Moran raw counts,0.9002892362892364,0.83,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Residual Moran,0.7484266964266965,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Refit Moran,0.7522812082812084,0.83,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SPARK-X,0.8505600825600826,0.82,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SPARK-X + depth covariate,0.6767699927699928,0.72,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SPARK-X lognorm,0.7558008598008599,0.66,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Hotspot,0.7871822471822472,0.84,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SpatialDE,0.7786848946848948,0.81,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Spanve,0.8652116772116772,0.81,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SpaGFT,0.8045571125571125,0.63,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,BinSpect,0.772800910805771,0.59,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Cauchy/ACAT,0.6779011479806033,0.52,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Fisher,0.7744844074613402,0.77,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Stouffer,0.8215820992106898,0.78,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Harmonic mean p,0.6735040762756292,0.52,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Bonferroni min-p,0.6702334792519173,0.53,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,RRA (Kolde),0.784808411114928,0.73,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Mean rank,0.8512883985684275,0.76,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Castl rank (official),0.8347356878961975,0.72,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Castl p-value (official),0.5597459635290182,0.49,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Cauchy/ACAT [screened],0.7899482943181392,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Fisher [screened],0.803214275792855,0.79,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Stouffer [screened],0.7979009121686709,0.81,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Harmonic mean p [screened],0.7958084881959138,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Bonferroni min-p [screened],0.7858985031048429,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,RRA (Kolde) [screened],0.733873737910956,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Mean rank [screened],0.7931549710836735,0.82,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Castl rank (official) [screened],0.7932163738605842,0.82,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,Castl p-value (official) [screened],0.7894541431918276,0.8,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin50,SPARK-X (native BY 5%),0.8505600825600826,0.82,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,HVG (non-spatial),0.36145383745383747,0.35,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Moran log,0.551024735024735,0.55,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Geary log,0.5274374154374154,0.57,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Moran raw counts,0.6981558861558862,0.74,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Residual Moran,0.46916786516786524,0.6,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Refit Moran,0.47539111939111944,0.6,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SPARK-X,0.6818772338772339,0.66,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SPARK-X + depth covariate,0.3903094863094863,0.57,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SPARK-X lognorm,0.5322136482136482,0.49,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Hotspot,0.4998220038220038,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SpatialDE,0.4866905061505777,0.61,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Spanve,0.6932517092517093,0.69,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SpaGFT,0.550037974037974,0.42,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,BinSpect,0.516407324008313,0.45,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Cauchy/ACAT,0.4634977735194408,0.34,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Fisher,0.5717413751565761,0.5,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Stouffer,0.6380508757492322,0.61,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Harmonic mean p,0.47045342683609975,0.34,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Bonferroni min-p,0.46529044226538996,0.34,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,RRA (Kolde),0.6001992590763615,0.53,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Mean rank,0.6479192045706055,0.59,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Castl rank (official),0.6305849294305997,0.56,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Castl p-value (official),0.38639812032293375,0.25,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Cauchy/ACAT [screened],0.5395907832095557,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Fisher [screened],0.554065607148637,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Stouffer [screened],0.549079866024659,0.64,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Harmonic mean p [screened],0.5466493822893305,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Bonferroni min-p [screened],0.5439215965725033,0.6,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,RRA (Kolde) [screened],0.4912758527675263,0.59,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Mean rank [screened],0.5371778602767217,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Castl rank (official) [screened],0.5375188548463445,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,Castl p-value (official) [screened],0.5383875086855312,0.62,100,ST_HER2_patientH,sequencing
+ST_HER2_H1,thin20,SPARK-X (native BY 5%),0.6818772338772339,0.66,100,ST_HER2_patientH,sequencing
+ST_MOB_rep11,thin50,HVG (non-spatial),0.7142755382755384,0.75,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Moran log,0.7507148707148708,0.69,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Geary log,0.7522168522168523,0.69,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Moran raw counts,0.9285961125961126,0.8,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Residual Moran,0.8268774228774229,0.83,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Refit Moran,0.8326131286131288,0.82,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SPARK-X,0.9301740061740063,0.78,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SPARK-X + depth covariate,0.25842935442935444,0.43,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SPARK-X lognorm,0.7184717024717026,0.79,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Hotspot,0.798010554010554,0.88,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SpatialDE,0.9020115860115862,0.84,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Spanve,0.8763612243612244,0.88,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SpaGFT,0.5606319926319927,0.48,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,BinSpect,0.4110163671253536,0.46,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Cauchy/ACAT,0.5322018290239159,0.44,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Fisher,0.665251367960671,0.69,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Stouffer,0.7218451979157458,0.72,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Harmonic mean p,0.5410744781339838,0.43,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Bonferroni min-p,0.5313944905377352,0.44,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,RRA (Kolde),0.7590471043823139,0.76,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Mean rank,0.8087620508524022,0.78,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Castl rank (official),0.7965922343974002,0.72,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Castl p-value (official),0.5005020204564846,0.21,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Cauchy/ACAT [screened],0.7204750661605868,0.85,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Fisher [screened],0.7988390844694401,0.81,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Stouffer [screened],0.8083793986122866,0.79,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Harmonic mean p [screened],0.7160680129602639,0.85,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Bonferroni min-p [screened],0.6992288560367047,0.85,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,RRA (Kolde) [screened],0.7587399462600842,0.76,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Mean rank [screened],0.7965328659717477,0.74,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Castl rank (official) [screened],0.7960449825719341,0.73,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,Castl p-value (official) [screened],0.7201119320903328,0.85,100,ST_MOB,sequencing
+ST_MOB_rep11,thin50,SPARK-X (native BY 5%),0.9301740061740063,0.78,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,HVG (non-spatial),0.44070948870948873,0.51,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Moran log,0.4921339681339682,0.55,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Geary log,0.49514658314658316,0.56,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Moran raw counts,0.7716961356961358,0.64,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Residual Moran,0.5885486885486886,0.68,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Refit Moran,0.5970900210900212,0.67,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SPARK-X,0.801951585951586,0.57,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SPARK-X + depth covariate,0.544956268956269,0.51,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SPARK-X lognorm,0.44758070758070756,0.58,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Hotspot,0.5831407871407872,0.62,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SpatialDE,0.6680966840966842,0.67,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Spanve,0.7355623955623957,0.78,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SpaGFT,0.28757405957405957,0.3,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,BinSpect,0.2816785298973059,0.36,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Cauchy/ACAT,0.318668705615217,0.27,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Fisher,0.45332073387247823,0.44,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Stouffer,0.4810652422936987,0.57,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Harmonic mean p,0.3573489679187016,0.27,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Bonferroni min-p,0.35173674810128436,0.28,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,RRA (Kolde),0.5484913412028803,0.61,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Mean rank,0.6109637033933917,0.66,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Castl rank (official),0.5770309615856595,0.61,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Castl p-value (official),0.2975190027830496,0.12,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Cauchy/ACAT [screened],0.5647762076586184,0.71,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Fisher [screened],0.6084212754151443,0.7,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Stouffer [screened],0.5980896145686783,0.68,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Harmonic mean p [screened],0.5818180275634643,0.71,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Bonferroni min-p [screened],0.5826452813318427,0.71,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,RRA (Kolde) [screened],0.5613270673067584,0.62,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Mean rank [screened],0.6059440169523811,0.7,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Castl rank (official) [screened],0.6058355507596938,0.69,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,Castl p-value (official) [screened],0.5639056510789393,0.71,100,ST_MOB,sequencing
+ST_MOB_rep11,thin20,SPARK-X (native BY 5%),0.801951585951586,0.57,100,ST_MOB,sequencing
+ST_SCC_P2_1,thin50,HVG (non-spatial),0.8073245553245553,0.92,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Moran log,0.8544011064011064,0.75,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Geary log,0.8567682647682648,0.76,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Moran raw counts,0.9325002925002924,0.83,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Residual Moran,0.9327143607143608,0.92,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Refit Moran,0.936996252996253,0.91,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SPARK-X,0.8923482043482044,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SPARK-X + depth covariate,0.8778197418197419,0.91,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SPARK-X lognorm,0.848950460950461,0.72,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Hotspot,0.9398426798426798,0.9,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SpatialDE,0.8700753749571842,0.89,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Spanve,0.9492086652086653,0.91,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SpaGFT,0.7647480927480927,0.62,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,BinSpect,0.7006555378791373,0.42,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Cauchy/ACAT,0.7263536797548592,0.88,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Fisher,0.8671588827724298,0.53,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Stouffer,0.8923638533469996,0.74,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Harmonic mean p,0.7263536797548592,0.88,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Bonferroni min-p,0.7213689361111019,0.87,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,RRA (Kolde),0.8273107187234852,0.74,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Mean rank,0.9003256753790689,0.73,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Castl rank (official),0.866229959356145,0.64,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Castl p-value (official),0.28469846597782705,0.96,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Cauchy/ACAT [screened],0.8952846090482052,0.88,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Fisher [screened],0.9223443069773094,0.71,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Stouffer [screened],0.9307820753661332,0.92,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Harmonic mean p [screened],0.8952940117392074,0.88,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Bonferroni min-p [screened],0.8955771939387949,0.87,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,RRA (Kolde) [screened],0.8755834016099393,0.85,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Mean rank [screened],0.9181956168423293,0.86,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Castl rank (official) [screened],0.918161636357954,0.86,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,Castl p-value (official) [screened],0.842363480846305,0.49,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin50,SPARK-X (native BY 5%),0.8923482043482044,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,HVG (non-spatial),0.5081315321315322,0.83,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Moran log,0.6606187926187926,0.49,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Geary log,0.664983916983917,0.5,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Moran raw counts,0.8312489192489193,0.73,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Residual Moran,0.8266875586875586,0.86,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Refit Moran,0.8357335637335638,0.85,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SPARK-X,0.7038678078678079,0.68,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SPARK-X + depth covariate,0.7411411291411292,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SPARK-X lognorm,0.5801621201621202,0.54,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Hotspot,0.8490598290598291,0.81,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SpatialDE,0.6919118855023355,0.8,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Spanve,0.8918848598848599,0.86,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SpaGFT,0.49721130521130524,0.32,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,BinSpect,0.4297823523864759,0.16,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Cauchy/ACAT,0.5119903473259475,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Fisher,0.7003434828969459,0.52,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Stouffer,0.7606044592838946,0.67,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Harmonic mean p,0.5119903473259475,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Bonferroni min-p,0.5063520045736498,0.77,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,RRA (Kolde),0.6754935126033886,0.53,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Mean rank,0.7936383595855585,0.53,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Castl rank (official),0.7217357786470635,0.4,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Castl p-value (official),0.08104099327506604,0.95,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Cauchy/ACAT [screened],0.784367747790586,0.79,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Fisher [screened],0.827594157017225,0.68,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Stouffer [screened],0.849353949478982,0.83,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Harmonic mean p [screened],0.7841365927058261,0.79,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Bonferroni min-p [screened],0.7847076242911527,0.78,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,RRA (Kolde) [screened],0.7613395306173978,0.64,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Mean rank [screened],0.8280349326723989,0.71,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Castl rank (official) [screened],0.8279059518727292,0.7,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,Castl p-value (official) [screened],0.7065754101215955,0.31,100,ST_SCC,sequencing
+ST_SCC_P2_1,thin20,SPARK-X (native BY 5%),0.7038678078678079,0.68,100,ST_SCC,sequencing
+SlideSeq_cerebellum_purkinje,thin50,HVG (non-spatial),0.5353127583356296,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Moran log,0.5346186966106365,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Geary log,0.5675564893910168,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Moran raw counts,0.5921310967208597,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Residual Moran,0.5600578671810416,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Refit Moran,0.5610085422981537,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SPARK-X,0.6194475062000551,0.631578947368421,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SPARK-X + depth covariate,0.5465848029760264,0.6052631578947368,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SPARK-X lognorm,0.5075606227610912,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Hotspot,0.5471238633232295,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SpatialDE,0.6390542837054752,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Spanve,0.43559520529071366,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SpaGFT,0.5849545329291815,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,BinSpect,0.513407421217647,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Cauchy/ACAT,0.5434895373881348,0.5263157894736842,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Fisher,0.5357381510057867,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Stouffer,0.5648835767429043,0.631578947368421,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Harmonic mean p,0.5209713035412707,0.5263157894736842,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Bonferroni min-p,0.5353522991749086,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,RRA (Kolde),0.5612258548245538,0.6578947368421053,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Mean rank,0.5823962055044051,0.5789473684210527,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Castl rank (official),0.5692241451690169,0.6578947368421053,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Castl p-value (official),0.5325329221947432,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Cauchy/ACAT [screened],0.5457632956737393,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Fisher [screened],0.5659513640121245,0.5263157894736842,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Stouffer [screened],0.5769426839349683,0.5263157894736842,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Harmonic mean p [screened],0.53753444475062,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Bonferroni min-p [screened],0.4954243627765049,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,RRA (Kolde) [screened],0.5981308843533102,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Mean rank [screened],0.5872509647968216,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Castl rank (official) [screened],0.5864916661220945,0.5526315789473685,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,Castl p-value (official) [screened],0.5457607911292041,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin50,SPARK-X (native BY 5%),0.6194475062000551,0.631578947368421,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,HVG (non-spatial),0.2916075365114356,0.2631578947368421,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Moran log,0.3270718517497933,0.23684210526315788,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Geary log,0.33396941306144945,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Moran raw counts,0.3043107605400937,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Residual Moran,0.2869127170019289,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Refit Moran,0.28732260953430694,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SPARK-X,0.31314239459906307,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SPARK-X + depth covariate,0.30813757233397626,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SPARK-X lognorm,0.31089315238357673,0.5,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Hotspot,0.20575571782860289,0.2894736842105263,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SpatialDE,0.40024404606532715,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Spanve,0.24460410591387163,0.3684210526315789,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SpaGFT,0.3700709561862772,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,BinSpect,0.33877576854325586,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Cauchy/ACAT,0.3028647955579463,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Fisher,0.31859327638467894,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Stouffer,0.3238237117663268,0.42105263157894735,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Harmonic mean p,0.3287267397943212,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Bonferroni min-p,0.34183071575134766,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,RRA (Kolde),0.35929187772499105,0.4473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Mean rank,0.36561327790455533,0.47368421052631576,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Castl rank (official),0.3203897122712847,0.42105263157894735,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Castl p-value (official),0.2969277165576451,0.42105263157894735,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Cauchy/ACAT [screened],0.2575571782860292,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Fisher [screened],0.3151798015982364,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Stouffer [screened],0.31509024524662443,0.42105263157894735,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Harmonic mean p [screened],0.2896217966381924,0.3684210526315789,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Bonferroni min-p [screened],0.17809727937637693,0.34210526315789475,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,RRA (Kolde) [screened],0.29576864062136565,0.4473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Mean rank [screened],0.3362396642263345,0.4473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Castl rank (official) [screened],0.3371531784446039,0.4473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,Castl p-value (official) [screened],0.2575558996213168,0.39473684210526316,38,SlideSeq_cerebellum,sequencing
+SlideSeq_cerebellum_purkinje,thin20,SPARK-X (native BY 5%),0.31314239459906307,0.5,38,SlideSeq_cerebellum,sequencing
+Visium_mouse_coronal,thin50,HVG (non-spatial),0.8543082623082624,0.75,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Moran log,0.9517405597405598,0.8,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Geary log,0.9515161715161715,0.78,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Moran raw counts,0.9676252996252996,0.74,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Residual Moran,0.96606693006693,0.73,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Refit Moran,0.9661258981258981,0.73,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SPARK-X,0.9812652332652334,0.86,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SPARK-X + depth covariate,0.975915063915064,0.86,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SPARK-X lognorm,0.9762383202383201,0.92,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Hotspot,0.9762718482718482,0.81,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SpatialDE,0.9614790854790854,0.83,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Spanve,0.9663127263127265,0.77,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SpaGFT,0.9432881352881354,0.79,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,BinSpect,0.8735676474297563,0.67,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Cauchy/ACAT,0.8966265926168011,0.48,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Fisher,0.7491541158609091,0.21,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Stouffer,0.7720623002326774,0.54,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Harmonic mean p,0.8966253064556965,0.48,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Bonferroni min-p,0.8217474212940414,0.1,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,RRA (Kolde),0.9245507976780432,0.78,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Mean rank,0.9593382345524993,0.74,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Castl rank (official),0.964714744435476,0.7,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Castl p-value (official),0.3455005150992899,0.89,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Cauchy/ACAT [screened],0.9233968556635611,0.47,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Fisher [screened],0.784083403028989,0.16,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Stouffer [screened],0.7876504154301779,0.25,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Harmonic mean p [screened],0.9233966468684589,0.47,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Bonferroni min-p [screened],0.8628297374729087,0.14,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,RRA (Kolde) [screened],0.9451551915491629,0.78,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Mean rank [screened],0.9676279022046447,0.77,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Castl rank (official) [screened],0.9676565460564128,0.77,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,Castl p-value (official) [screened],0.7342221378933877,0.85,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin50,SPARK-X (native BY 5%),0.9812652332652334,0.86,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,HVG (non-spatial),0.6063736863736864,0.56,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Moran log,0.8660659820659821,0.67,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Geary log,0.862850122850123,0.65,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Moran raw counts,0.8845880245880245,0.64,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Residual Moran,0.8831904431904433,0.64,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Refit Moran,0.8833167073167073,0.64,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SPARK-X,0.9338207858207859,0.75,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SPARK-X + depth covariate,0.9127100527100527,0.72,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SPARK-X lognorm,0.9262330102330103,0.75,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Hotspot,0.9215573855573856,0.63,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SpatialDE,0.892962064962065,0.71,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Spanve,0.873938841938842,0.57,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SpaGFT,0.8458845058845059,0.6,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,BinSpect,0.6952789636223112,0.52,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Cauchy/ACAT,0.6713509944250304,0.46,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Fisher,0.5721475450487091,0.14,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Stouffer,0.6491440310565556,0.1,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Harmonic mean p,0.6713510748141492,0.46,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Bonferroni min-p,0.5786583478440608,0.17,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,RRA (Kolde),0.8189278918707822,0.59,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Mean rank,0.8861286992033863,0.58,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Castl rank (official),0.8898629995353237,0.54,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Castl p-value (official),0.17633384359416993,0.9,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Cauchy/ACAT [screened],0.8761603518229082,0.44,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Fisher [screened],0.7095004902008225,0.1,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Stouffer [screened],0.7207216883188499,0.12,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Harmonic mean p [screened],0.8761541479199022,0.44,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Bonferroni min-p [screened],0.8060463170157712,0.19,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,RRA (Kolde) [screened],0.8594689497424516,0.62,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Mean rank [screened],0.9019520284759527,0.65,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Castl rank (official) [screened],0.9021001882485095,0.65,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,Castl p-value (official) [screened],0.4427678522726168,0.04,100,Visium_mouse_coronal,sequencing
+Visium_mouse_coronal,thin20,SPARK-X (native BY 5%),0.9338207858207859,0.75,100,Visium_mouse_coronal,sequencing
+osmFISH_SScortex,thin50,HVG (non-spatial),0.9274732620320856,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Moran log,0.9669117647058825,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Geary log,0.9618983957219253,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Moran raw counts,0.9959893048128343,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Residual Moran,0.9933155080213905,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Refit Moran,0.9913101604278075,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,SPARK-X,0.9976604278074868,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,SPARK-X + depth covariate,0.9956550802139038,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,SPARK-X lognorm,0.9852941176470589,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Hotspot,0.9956550802139038,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Spanve,0.9722593582887702,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,BinSpect,0.8469251336898396,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Cauchy/ACAT [screened],0.9843402361800443,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Fisher [screened],0.7144535287992256,0.6666666666666666,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Stouffer [screened],0.8207146014001953,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Harmonic mean p [screened],0.9843402361800443,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Bonferroni min-p [screened],0.9795861745335444,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,RRA (Kolde) [screened],0.967821120221174,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Mean rank [screened],0.9887932066681382,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Castl rank (official) [screened],0.9897098660255317,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,Castl p-value (official) [screened],,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin50,SPARK-X (native BY 5%),0.9976604278074868,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,HVG (non-spatial),0.7322860962566845,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Moran log,0.8586229946524064,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Geary log,0.8669786096256685,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Moran raw counts,0.9685828877005348,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Residual Moran,0.9425133689839572,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Refit Moran,0.9368315508021391,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,SPARK-X,0.9852941176470589,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,SPARK-X + depth covariate,0.9762700534759359,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,SPARK-X lognorm,0.9294786096256685,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Hotspot,0.9682486631016043,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Spanve,0.9522058823529411,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,SpaGFT,0.8913770053475937,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,BinSpect,0.4274732620320856,0.6666666666666666,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Cauchy/ACAT,0.9161471252649386,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Fisher,0.5170318140401349,0.6666666666666666,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Stouffer,0.6733712691742542,0.6666666666666666,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Harmonic mean p,0.9161471252649386,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Bonferroni min-p,0.865437277283261,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,RRA (Kolde),0.9342271465997103,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Mean rank,0.9154058378550429,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Castl rank (official),0.9135121616251333,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Castl p-value (official),,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Cauchy/ACAT [screened],0.9409921330214698,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Fisher [screened],0.615854589835384,0.6666666666666666,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Stouffer [screened],0.6973745810810618,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Harmonic mean p [screened],0.9409921330214698,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Bonferroni min-p [screened],0.8862687784772703,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,RRA (Kolde) [screened],0.9219362439121788,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Mean rank [screened],0.9430602006688964,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Castl rank (official) [screened],0.9449878805704272,0.8333333333333334,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,Castl p-value (official) [screened],,1.0,6,osmFISH_SScortex,imaging
+osmFISH_SScortex,thin20,SPARK-X (native BY 5%),0.9852941176470589,1.0,6,osmFISH_SScortex,imaging
+seqFISH_hippocampus_field43,thin50,HVG (non-spatial),0.7680365332296929,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Moran log,0.8077061795569375,0.6326530612244898,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Geary log,0.7719595802565099,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Moran raw counts,0.8798165565487758,0.7346938775510204,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Residual Moran,0.8258600855033036,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Refit Moran,0.8268550330353673,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SPARK-X,0.8258150019432569,0.7346938775510204,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SPARK-X + depth covariate,0.7414978624174116,0.7346938775510204,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SPARK-X lognorm,0.7030400310921103,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Hotspot,0.8677248348231635,0.7755102040816326,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SpatialDE,0.7583684415079673,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Spanve,0.5549273221919938,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SpaGFT,0.8011177613680528,0.7755102040816326,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,BinSpect,0.5606038670695431,0.5102040816326531,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Cauchy/ACAT,0.7155578435874433,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Fisher,0.8075522736105714,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Stouffer,0.7954924212980957,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Harmonic mean p,0.7718033157559762,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Bonferroni min-p,0.7480240590683378,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,RRA (Kolde),0.7526123358173785,0.5918367346938775,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Mean rank,0.8510717889087169,0.6122448979591837,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Castl rank (official),0.8287157303987787,0.6122448979591837,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Castl p-value (official),0.7061924288813055,0.6530612244897959,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Cauchy/ACAT [screened],0.843886513797124,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Fisher [screened],0.8568938981733385,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Stouffer [screened],0.8564998056743102,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Harmonic mean p [screened],0.8522767197823553,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Bonferroni min-p [screened],0.8400020138767402,0.7142857142857143,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,RRA (Kolde) [screened],0.7828150798687847,0.6326530612244898,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Mean rank [screened],0.8496705747452469,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Castl rank (official) [screened],0.8505995799426774,0.673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,Castl p-value (official) [screened],0.8438667063096468,0.6938775510204082,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin50,SPARK-X (native BY 5%),0.8258150019432569,0.7346938775510204,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,HVG (non-spatial),0.5139448115040809,0.3673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Moran log,0.4705044694908667,0.42857142857142855,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Geary log,0.4590034978624174,0.42857142857142855,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Moran raw counts,0.6447741935483872,0.5102040816326531,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Residual Moran,0.5447773027594248,0.6122448979591837,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Refit Moran,0.5438896230081617,0.6122448979591837,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SPARK-X,0.5874745433346288,0.6326530612244898,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SPARK-X + depth covariate,0.37975359502526235,0.5306122448979592,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SPARK-X lognorm,0.4428628060629615,0.40816326530612246,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Hotspot,0.5720303148076176,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SpatialDE,0.37898561989895063,0.4489795918367347,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Spanve,0.41228371550719006,0.5306122448979592,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SpaGFT,0.4378515351729499,0.3673469387755102,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,BinSpect,0.26247964430489473,0.3877551020408163,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Cauchy/ACAT,0.3154983564633877,0.3469387755102041,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Fisher,0.3773882627283327,0.46938775510204084,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Stouffer,0.4265456665371162,0.40816326530612246,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Harmonic mean p,0.32948525714751764,0.3469387755102041,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Bonferroni min-p,0.30934102251785744,0.30612244897959184,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,RRA (Kolde),0.42313988420844206,0.40816326530612246,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Mean rank,0.5116497890680829,0.42857142857142855,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Castl rank (official),0.4703217554439292,0.42857142857142855,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Castl p-value (official),0.30756522225672106,0.30612244897959184,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Cauchy/ACAT [screened],0.47675553828216094,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Fisher [screened],0.4847368830159347,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Stouffer [screened],0.4962347454333463,0.5102040816326531,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Harmonic mean p [screened],0.4613968130586864,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Bonferroni min-p [screened],0.40299895269457486,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,RRA (Kolde) [screened],0.4567057149163309,0.4489795918367347,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Mean rank [screened],0.48657358744645773,0.5306122448979592,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Castl rank (official) [screened],0.48606740092674394,0.5306122448979592,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,Castl p-value (official) [screened],0.4766744429969377,0.5510204081632653,49,seqFISH_hippocampus,imaging
+seqFISH_hippocampus_field43,thin20,SPARK-X (native BY 5%),0.5874745433346288,0.6326530612244898,49,seqFISH_hippocampus,imaging
+seqFISHplus_cortex_fov5,thin50,HVG (non-spatial),0.6893177933177934,0.62,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Moran log,0.7286922086922087,0.74,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Geary log,0.7380597420597421,0.72,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Moran raw counts,0.8214225534225534,0.82,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Residual Moran,0.6767979287979288,0.7,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Refit Moran,0.6835216315216316,0.71,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SPARK-X,0.8248584568584569,0.68,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SPARK-X + depth covariate,0.648809580809581,0.78,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SPARK-X lognorm,0.7375830295830297,0.68,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Hotspot,0.6903718143718144,0.66,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SpatialDE,0.6780901201929312,0.78,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Spanve,0.8048874297167543,0.72,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SpaGFT,0.741894033894034,0.61,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,BinSpect,0.7469150579157954,0.64,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Cauchy/ACAT,0.6738622605616578,0.51,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Fisher,0.718958422958423,0.71,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Stouffer,0.7534270414270415,0.72,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Harmonic mean p,0.6703273228690462,0.52,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Bonferroni min-p,0.6662240427152173,0.52,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,RRA (Kolde),0.7106592368789996,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Mean rank,0.7701030949608282,0.77,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Castl rank (official),0.7543789816393325,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Castl p-value (official),0.6118833677174795,0.09,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Cauchy/ACAT [screened],0.6925120045120046,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Fisher [screened],0.7247072087072087,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Stouffer [screened],0.719968031968032,0.76,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Harmonic mean p [screened],0.7034996954996956,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Bonferroni min-p [screened],0.6835661158405285,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,RRA (Kolde) [screened],0.676044583032187,0.77,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Mean rank [screened],0.7191756992424194,0.77,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Castl rank (official) [screened],0.7194457387549383,0.77,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,Castl p-value (official) [screened],0.6924752366604856,0.75,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin50,SPARK-X (native BY 5%),0.8248584568584569,0.68,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,HVG (non-spatial),0.43519941919941924,0.4,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Moran log,0.5255816015816016,0.59,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Geary log,0.530967950967951,0.62,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Moran raw counts,0.5795444195444196,0.67,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Residual Moran,0.4203161403161404,0.51,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Refit Moran,0.428941784941785,0.53,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SPARK-X,0.5805020685020685,0.55,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SPARK-X + depth covariate,0.4033400593400594,0.6,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SPARK-X lognorm,0.4665502905502906,0.55,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Hotspot,0.47808296208296214,0.47,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SpatialDE,0.4471982791982793,0.63,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Spanve,0.589815187445835,0.64,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SpaGFT,0.47560344760344764,0.41,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,BinSpect,0.5241338117733768,0.56,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Cauchy/ACAT,0.4509843834149427,0.37,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Fisher,0.4992206592206593,0.54,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Stouffer,0.559855843855844,0.62,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Harmonic mean p,0.44601656487401875,0.37,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Bonferroni min-p,0.44102086402563284,0.37,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,RRA (Kolde),0.5219394702146315,0.61,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Mean rank,0.578164730693586,0.63,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Castl rank (official),0.5645278052423169,0.61,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Castl p-value (official),0.37997294132305703,0.09,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Cauchy/ACAT [screened],0.4848687408687409,0.63,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Fisher [screened],0.5128399288399289,0.62,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Stouffer [screened],0.5136654576654577,0.62,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Harmonic mean p [screened],0.49878265878265887,0.63,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Bonferroni min-p [screened],0.48042078908748337,0.61,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,RRA (Kolde) [screened],0.46831308566327534,0.66,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Mean rank [screened],0.5129227579209851,0.66,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Castl rank (official) [screened],0.5133736583823311,0.66,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,Castl p-value (official) [screened],0.4844681337838665,0.63,100,seqFISHplus_cortex,imaging
+seqFISHplus_cortex_fov5,thin20,SPARK-X (native BY 5%),0.5805020685020685,0.55,100,seqFISHplus_cortex,imaging
+seqFISHplus_ob_fov4,thin50,HVG (non-spatial),0.7116823836823838,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Moran log,0.5691407451407452,0.47,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Geary log,0.5781590541590542,0.46,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Moran raw counts,0.5485969885969886,0.45,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Residual Moran,0.5192907872907874,0.43,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Refit Moran,0.518997806997807,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SPARK-X,0.4606588606588607,0.42,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SPARK-X + depth covariate,0.4519745239745239,0.4,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SPARK-X lognorm,0.4626343386343387,0.44,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Hotspot,0.5733179613179613,0.43,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SpatialDE,0.542255299642661,0.36,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Spanve,0.46383383583383586,0.48,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SpaGFT,0.6114341394341395,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,BinSpect,0.5721448087592826,0.44,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Cauchy/ACAT,0.5422719715775454,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Fisher,0.5567365127365127,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Stouffer,0.5825746505746506,0.48,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Harmonic mean p,0.5315643404608807,0.42,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Bonferroni min-p,0.49724679841052527,0.42,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,RRA (Kolde),0.45433800412005954,0.45,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Mean rank,0.5758386059633049,0.5,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Castl rank (official),0.560024516276873,0.47,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Castl p-value (official),0.5391235739454411,0.38,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Cauchy/ACAT [screened],0.5141565461565462,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Fisher [screened],0.5548241668241669,0.46,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Stouffer [screened],0.5514604794604795,0.47,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Harmonic mean p [screened],0.5493062013062014,0.4,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Bonferroni min-p [screened],0.48197733398076803,0.43,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,RRA (Kolde) [screened],0.4534643869683603,0.42,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Mean rank [screened],0.5507113076130757,0.43,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Castl rank (official) [screened],0.5507215401105306,0.43,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,Castl p-value (official) [screened],0.5141565461565462,0.41,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin50,SPARK-X (native BY 5%),0.4606588606588607,0.42,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,HVG (non-spatial),0.36463670863670866,0.33,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Moran log,0.22129594129594132,0.22,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Geary log,0.23914751914751917,0.24,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Moran raw counts,0.23706735306735308,0.22,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Residual Moran,0.19265350865350866,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Refit Moran,0.19267648867648868,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SPARK-X,0.2065874545874546,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SPARK-X + depth covariate,0.19308356508356508,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SPARK-X lognorm,0.2004809724809725,0.24,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Hotspot,0.27694030894030897,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SpatialDE,0.173217919414457,0.14,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Spanve,0.25026880554380554,0.27,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SpaGFT,0.23821780621780622,0.17,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,BinSpect,0.22738168794356908,0.18,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Cauchy/ACAT,0.19899891424833135,0.17,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Fisher,0.17723583323583322,0.15,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Stouffer,0.22330435997427306,0.28,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Harmonic mean p,0.16068790266319113,0.16,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Bonferroni min-p,0.15727090397618784,0.16,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,RRA (Kolde),0.22404583732420086,0.3,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Mean rank,0.24020726991691418,0.32,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Castl rank (official),0.22626043640472815,0.29,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Castl p-value (official),0.20095770333173135,0.16,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Cauchy/ACAT [screened],0.2156055956055956,0.19,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Fisher [screened],0.2304186624186624,0.23,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Stouffer [screened],0.23003241803241806,0.24,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Harmonic mean p [screened],0.22359502359502362,0.18,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Bonferroni min-p [screened],0.18425557894134958,0.2,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,RRA (Kolde) [screened],0.19227091979015382,0.26,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Mean rank [screened],0.2296058390306567,0.26,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Castl rank (official) [screened],0.22948776535744253,0.26,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,Castl p-value (official) [screened],0.2156055956055956,0.19,100,seqFISHplus_ob,imaging
+seqFISHplus_ob_fov4,thin20,SPARK-X (native BY 5%),0.2065874545874546,0.23,100,seqFISHplus_ob,imaging

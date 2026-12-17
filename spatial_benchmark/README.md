@@ -1,4 +1,17 @@
 # Reproduce the overall-SVG experiments
+ 
+[Project home](../README.md) · [Study walkthrough](../docs/study.md)
+
+## Choose a study
+
+| Study | Run from | Inputs and outputs |
+|---|---|---|
+| Exposure, calibration, combinations | [abcd](abcd/README.md) | Synthetic panels first; tissue and plots need matched R outputs. |
+| Official package comparison | [Environment guide](environments/README_r_official.md) | [Protocol](../docs/r-official-benchmark.md) · [Recovered subset](results/r_official_benchmark/recovery/README.md) |
+| Specialist selection | [specialists](specialists/README.md) | Needs the brain and waves work directories, not just summary CSVs. |
+| Multi-platform controls | [17-section instructions](../docs/real-benchmark.md) | [Implementation](realbench/) · [Results](results/realbench/) |
+
+## Shared scripts
 
 Run the commands from this directory with NumPy, SciPy, pandas, scikit-learn and AnnData. Install `hotspotsc` for official Hotspot runs. Use local H5AD inputs and new output directories. The [pipeline guide](../docs/pipeline.md) explains the exported fields.
 
@@ -12,6 +25,8 @@ Run the commands from this directory with NumPy, SciPy, pandas, scikit-learn and
 | Compare nominal calls on measured counts | `scripts/audit_real_moran_ablation.py`, `scripts/audit_seqfish_moran_ablation.py` | [Real-tissue ablation](../docs/real-moran-ablation.md) |
 | Compare per-gene stability and calibration uncertainty | `scripts/run_spatial_resampling.py`, `scripts/summarize_spatial_resampling.py` | [Resampling report](../docs/spatial-resampling.md) |
 | Reproduce earlier fixed rank ensemble and focal comparison | `scripts/predict_svg.py`, `scripts/audit_svg_rankings.py`, `scripts/run_focal_audit.py` | [Earlier overall-SVG work](../docs/earlier-work.md) |
+
+For the combined test suite run from spatial_benchmark with statsmodels and AnnData installed. Set REALBENCH_DATA to the parent of TheY11_Castl/Castl/castl.py (Castl commit 32310ae; see scripts/fetch_public_data.sh).
 
 ```bash
 python -m unittest discover -s tests

@@ -1,0 +1,86 @@
+{
+ "original_s0|HVG (non-spatial)": {
+  "seconds": 0.03,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Moran log": {
+  "seconds": 0.02,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Geary log": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Moran raw counts": {
+  "seconds": 0.02,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Residual Moran": {
+  "seconds": 0.02,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Refit Moran": {
+  "seconds": 7.29,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|SPARK-X": {
+  "seconds": 0.01,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|SPARK-X + depth covariate": {
+  "seconds": 0.02,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|SPARK-X lognorm": {
+  "seconds": 0.02,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Hotspot": {
+  "seconds": 0.23,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|SpatialDE": {
+  "seconds": 10.19,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|Spanve": {
+  "seconds": 0.24,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|SpaGFT": {
+  "seconds": 0.57,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ },
+ "original_s0|BinSpect": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 467,
+  "G": 1000
+ }
+}

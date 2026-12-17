@@ -1,0 +1,1016 @@
+{
+ "perm_global_s1|HVG (non-spatial)": {
+  "seconds": 0.04,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Moran log": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Geary log": {
+  "seconds": 0.36,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Moran raw counts": {
+  "seconds": 0.08,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Residual Moran": {
+  "seconds": 0.12,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Refit Moran": {
+  "seconds": 50.53,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Hotspot": {
+  "seconds": 0.59,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|SpatialDE": {
+  "seconds": 69.58,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|Spanve": {
+  "seconds": 0.8,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|SpaGFT": {
+  "seconds": 1.34,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s1|BinSpect": {
+  "seconds": 0.23,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|HVG (non-spatial)": {
+  "seconds": 0.04,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Moran log": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Geary log": {
+  "seconds": 0.38,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Refit Moran": {
+  "seconds": 50.21,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|SPARK-X + depth covariate": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|SPARK-X lognorm": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Hotspot": {
+  "seconds": 0.68,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|SpatialDE": {
+  "seconds": 71.82,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|Spanve": {
+  "seconds": 0.77,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|SpaGFT": {
+  "seconds": 1.38,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_global_s2|BinSpect": {
+  "seconds": 0.24,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Moran log": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Geary log": {
+  "seconds": 0.43,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Residual Moran": {
+  "seconds": 0.14,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Refit Moran": {
+  "seconds": 49.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|SPARK-X + depth covariate": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|SPARK-X lognorm": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Hotspot": {
+  "seconds": 0.6,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|SpatialDE": {
+  "seconds": 67.68,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|Spanve": {
+  "seconds": 0.79,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|SpaGFT": {
+  "seconds": 1.18,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s1|BinSpect": {
+  "seconds": 0.21,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Moran log": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Geary log": {
+  "seconds": 0.34,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Moran raw counts": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Residual Moran": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Refit Moran": {
+  "seconds": 46.93,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|SPARK-X + depth covariate": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|SPARK-X lognorm": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Hotspot": {
+  "seconds": 0.58,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|SpatialDE": {
+  "seconds": 66.43,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|Spanve": {
+  "seconds": 0.75,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|SpaGFT": {
+  "seconds": 1.3,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "perm_depth_s2|BinSpect": {
+  "seconds": 0.22,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Moran log": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Geary log": {
+  "seconds": 0.36,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Moran raw counts": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Residual Moran": {
+  "seconds": 0.12,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Refit Moran": {
+  "seconds": 48.9,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Hotspot": {
+  "seconds": 0.65,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|SpatialDE": {
+  "seconds": 67.91,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|Spanve": {
+  "seconds": 0.89,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|SpaGFT": {
+  "seconds": 1.15,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s1|BinSpect": {
+  "seconds": 0.22,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Moran log": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Geary log": {
+  "seconds": 0.45,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Refit Moran": {
+  "seconds": 49.14,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Hotspot": {
+  "seconds": 0.65,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|SpatialDE": {
+  "seconds": 65.96,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|Spanve": {
+  "seconds": 0.79,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|SpaGFT": {
+  "seconds": 1.18,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s2|BinSpect": {
+  "seconds": 0.23,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Moran log": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Geary log": {
+  "seconds": 0.37,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Refit Moran": {
+  "seconds": 47.69,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Hotspot": {
+  "seconds": 0.44,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|SpatialDE": {
+  "seconds": 65.65,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|Spanve": {
+  "seconds": 0.77,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|SpaGFT": {
+  "seconds": 1.08,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_global_s3|BinSpect": {
+  "seconds": 0.21,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Moran log": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Geary log": {
+  "seconds": 0.39,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Moran raw counts": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Residual Moran": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Refit Moran": {
+  "seconds": 48.15,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|SPARK-X": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|SPARK-X + depth covariate": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Hotspot": {
+  "seconds": 0.68,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|SpatialDE": {
+  "seconds": 70.14,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|Spanve": {
+  "seconds": 0.76,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|SpaGFT": {
+  "seconds": 1.28,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s1|BinSpect": {
+  "seconds": 0.23,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|HVG (non-spatial)": {
+  "seconds": 0.04,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Moran log": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Geary log": {
+  "seconds": 0.38,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Refit Moran": {
+  "seconds": 49.12,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|SPARK-X": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Hotspot": {
+  "seconds": 0.65,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|SpatialDE": {
+  "seconds": 69.4,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|Spanve": {
+  "seconds": 0.81,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|SpaGFT": {
+  "seconds": 1.16,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "inject_depth_s2|BinSpect": {
+  "seconds": 0.21,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Moran log": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Geary log": {
+  "seconds": 0.45,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Moran raw counts": {
+  "seconds": 0.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Refit Moran": {
+  "seconds": 49.9,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|SPARK-X": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|SPARK-X + depth covariate": {
+  "seconds": 0.07,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "original_s0|Hotspot": {
+  "seconds": 0.66,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "aug_inject_global_s1|Moran log": {
+  "seconds": 0.24,
+  "status": "ok",
+  "n": 2702,
+  "G": 2000
+ },
+ "aug_inject_global_s1|Geary log": {
+  "seconds": 0.89,
+  "status": "ok",
+  "n": 2702,
+  "G": 2000
+ },
+ "aug_inject_global_s1|SPARK-X": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 2000
+ },
+ "aug_inject_global_s1|Hotspot": {
+  "seconds": 1.08,
+  "status": "ok",
+  "n": 2702,
+  "G": 2000
+ },
+ "aug_inject_global_s1|Spanve": {
+  "seconds": 1.56,
+  "status": "ok",
+  "n": 2702,
+  "G": 2000
+ },
+ "thin50_s1|HVG (non-spatial)": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Moran log": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Geary log": {
+  "seconds": 0.43,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Moran raw counts": {
+  "seconds": 0.1,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Residual Moran": {
+  "seconds": 0.13,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Refit Moran": {
+  "seconds": 44.4,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|SPARK-X": {
+  "seconds": 0.04,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|SPARK-X + depth covariate": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|SPARK-X lognorm": {
+  "seconds": 0.05,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Hotspot": {
+  "seconds": 0.59,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|SpatialDE": {
+  "seconds": 67.38,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|Spanve": {
+  "seconds": 0.72,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|SpaGFT": {
+  "seconds": 1.11,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin50_s1|BinSpect": {
+  "seconds": 0.22,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|HVG (non-spatial)": {
+  "seconds": 0.04,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Moran log": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Geary log": {
+  "seconds": 0.34,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Moran raw counts": {
+  "seconds": 0.09,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Residual Moran": {
+  "seconds": 0.12,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Refit Moran": {
+  "seconds": 41.68,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|SPARK-X": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|SPARK-X + depth covariate": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|SPARK-X lognorm": {
+  "seconds": 0.06,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Hotspot": {
+  "seconds": 0.51,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|SpatialDE": {
+  "seconds": 66.33,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|Spanve": {
+  "seconds": 0.7,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|SpaGFT": {
+  "seconds": 1.24,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ },
+ "thin20_s1|BinSpect": {
+  "seconds": 0.25,
+  "status": "ok",
+  "n": 2702,
+  "G": 1000
+ }
+}

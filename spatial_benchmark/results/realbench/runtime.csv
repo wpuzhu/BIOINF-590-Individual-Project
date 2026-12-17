@@ -1,0 +1,574 @@
+section,method,seconds,cells
+ST_HER2_D1,HVG (non-spatial),0.03,306000
+ST_HER2_D1,Moran log,0.01,306000
+ST_HER2_D1,Geary log,0.03,306000
+ST_HER2_D1,Moran raw counts,0.01,306000
+ST_HER2_D1,Residual Moran,0.01,306000
+ST_HER2_D1,Refit Moran,4.89,306000
+ST_HER2_D1,SPARK-X,0.01,306000
+ST_HER2_D1,SPARK-X + depth covariate,0.01,306000
+ST_HER2_D1,SPARK-X lognorm,0.01,306000
+ST_HER2_D1,Hotspot,0.13,306000
+ST_HER2_D1,SpatialDE,9.55,306000
+ST_HER2_D1,Spanve,0.34,306000
+ST_HER2_D1,SpaGFT,0.52,306000
+ST_HER2_D1,BinSpect,0.1,306000
+ST_HER2_D1,Moran log k=4,0.01,306000
+ST_HER2_D1,Moran log k=10,0.01,306000
+ST_HER2_D1,Moran log k=20,0.02,306000
+ST_HER2_D1,Residual Moran k=4,0.01,306000
+ST_HER2_D1,Residual Moran k=10,0.01,306000
+ST_HER2_D1,Residual Moran k=20,0.02,306000
+ST_HER2_D1,Hotspot k=6,0.23,306000
+ST_HER2_D1,Hotspot k=10,0.33,306000
+ST_HER2_D1,Hotspot normal model,0.28,306000
+seqFISH_hippocampus_field43,HVG (non-spatial),0.01,32619
+seqFISH_hippocampus_field43,Moran log,0.0,32619
+seqFISH_hippocampus_field43,Geary log,0.01,32619
+seqFISH_hippocampus_field43,Moran raw counts,0.0,32619
+seqFISH_hippocampus_field43,Residual Moran,0.0,32619
+seqFISH_hippocampus_field43,Refit Moran,0.56,32619
+seqFISH_hippocampus_field43,SPARK-X,0.0,32619
+seqFISH_hippocampus_field43,SPARK-X + depth covariate,0.0,32619
+seqFISH_hippocampus_field43,SPARK-X lognorm,0.0,32619
+seqFISH_hippocampus_field43,Hotspot,0.17,32619
+seqFISH_hippocampus_field43,SpatialDE,1.79,32619
+seqFISH_hippocampus_field43,Spanve,0.14,32619
+seqFISH_hippocampus_field43,SpaGFT,0.27,32619
+seqFISH_hippocampus_field43,BinSpect,0.02,32619
+seqFISH_hippocampus_field43,Moran log k=4,0.0,32619
+seqFISH_hippocampus_field43,Moran log k=10,0.0,32619
+seqFISH_hippocampus_field43,Moran log k=20,0.0,32619
+seqFISH_hippocampus_field43,Residual Moran k=4,0.0,32619
+seqFISH_hippocampus_field43,Residual Moran k=10,0.0,32619
+seqFISH_hippocampus_field43,Residual Moran k=20,0.0,32619
+seqFISH_hippocampus_field43,Hotspot k=6,0.02,32619
+seqFISH_hippocampus_field43,Hotspot k=10,0.02,32619
+seqFISH_hippocampus_field43,Hotspot normal model,0.03,32619
+seqFISHplus_ob_fov4,Moran log k=4,0.01,346000
+seqFISHplus_ob_fov4,Moran log k=10,0.01,346000
+seqFISHplus_ob_fov4,Moran log k=20,0.01,346000
+seqFISHplus_ob_fov4,Residual Moran k=4,0.01,346000
+seqFISHplus_ob_fov4,Residual Moran k=10,0.02,346000
+seqFISHplus_ob_fov4,Residual Moran k=20,0.02,346000
+seqFISHplus_ob_fov4,Hotspot k=6,0.22,346000
+seqFISHplus_ob_fov4,Hotspot k=10,0.33,346000
+seqFISHplus_ob_fov4,Hotspot normal model,0.31,346000
+seqFISHplus_ob_fov4,HVG (non-spatial),0.03,346000
+seqFISHplus_ob_fov4,Moran log,0.01,346000
+seqFISHplus_ob_fov4,Geary log,0.04,346000
+seqFISHplus_ob_fov4,Moran raw counts,0.01,346000
+seqFISHplus_ob_fov4,Residual Moran,0.02,346000
+seqFISHplus_ob_fov4,Refit Moran,5.39,346000
+seqFISHplus_ob_fov4,SPARK-X,0.01,346000
+seqFISHplus_ob_fov4,SPARK-X + depth covariate,0.01,346000
+seqFISHplus_ob_fov4,SPARK-X lognorm,0.01,346000
+seqFISHplus_ob_fov4,Hotspot,0.09,346000
+seqFISHplus_ob_fov4,SpatialDE,9.0,346000
+seqFISHplus_ob_fov4,Spanve,0.18,346000
+seqFISHplus_ob_fov4,SpaGFT,0.55,346000
+seqFISHplus_ob_fov4,BinSpect,0.1,346000
+ST_HER2_H2,HVG (non-spatial),0.03,603000
+ST_HER2_H2,Moran log,0.03,603000
+ST_HER2_H2,Geary log,0.06,603000
+ST_HER2_H2,Moran raw counts,0.02,603000
+ST_HER2_H2,Residual Moran,0.03,603000
+ST_HER2_H2,Refit Moran,9.29,603000
+ST_HER2_H2,SPARK-X,0.02,603000
+ST_HER2_H2,SPARK-X + depth covariate,0.02,603000
+ST_HER2_H2,SPARK-X lognorm,0.02,603000
+ST_HER2_H2,Hotspot,0.35,603000
+ST_HER2_H2,SpatialDE,10.93,603000
+ST_HER2_H2,Spanve,0.25,603000
+ST_HER2_H2,SpaGFT,0.59,603000
+ST_HER2_H2,BinSpect,0.12,603000
+ST_SCC_P2_3,HVG (non-spatial),0.03,638000
+ST_SCC_P2_3,Moran log,0.02,638000
+ST_SCC_P2_3,Geary log,0.06,638000
+ST_SCC_P2_3,Moran raw counts,0.02,638000
+ST_SCC_P2_3,Residual Moran,0.02,638000
+ST_SCC_P2_3,Refit Moran,10.92,638000
+ST_SCC_P2_3,SPARK-X,0.01,638000
+ST_SCC_P2_3,SPARK-X + depth covariate,0.02,638000
+ST_SCC_P2_3,SPARK-X lognorm,0.02,638000
+ST_SCC_P2_3,Hotspot,0.42,638000
+ST_SCC_P2_3,SpatialDE,9.07,638000
+ST_SCC_P2_3,Spanve,0.91,638000
+ST_SCC_P2_3,SpaGFT,0.6,638000
+ST_SCC_P2_3,BinSpect,0.12,638000
+ST_HER2_F2,HVG (non-spatial),0.03,695000
+ST_HER2_F2,Moran log,0.02,695000
+ST_HER2_F2,Geary log,0.09,695000
+ST_HER2_F2,Moran raw counts,0.02,695000
+ST_HER2_F2,Residual Moran,0.03,695000
+ST_HER2_F2,Refit Moran,11.92,695000
+ST_HER2_F2,SPARK-X,0.02,695000
+ST_HER2_F2,SPARK-X + depth covariate,0.02,695000
+ST_HER2_F2,SPARK-X lognorm,0.02,695000
+ST_HER2_F2,Hotspot,0.33,695000
+ST_HER2_F2,SpatialDE,11.94,695000
+ST_HER2_F2,Spanve,0.27,695000
+ST_HER2_F2,SpaGFT,0.82,695000
+ST_HER2_F2,BinSpect,0.12,695000
+ST_HER2_A1,HVG (non-spatial),0.03,346000
+ST_HER2_A1,Moran log,0.01,346000
+ST_HER2_A1,Geary log,0.03,346000
+ST_HER2_A1,Moran raw counts,0.01,346000
+ST_HER2_A1,Residual Moran,0.01,346000
+ST_HER2_A1,Refit Moran,5.41,346000
+ST_HER2_A1,SPARK-X,0.01,346000
+ST_HER2_A1,SPARK-X + depth covariate,0.01,346000
+ST_HER2_A1,SPARK-X lognorm,0.01,346000
+ST_HER2_A1,Hotspot,0.2,346000
+ST_HER2_A1,SpatialDE,9.76,346000
+ST_HER2_A1,Spanve,0.25,346000
+ST_HER2_A1,SpaGFT,0.63,346000
+ST_HER2_A1,BinSpect,0.12,346000
+ST_HER2_A1,Moran log k=4,0.01,346000
+ST_HER2_A1,Moran log k=10,0.01,346000
+ST_HER2_A1,Moran log k=20,0.02,346000
+ST_HER2_A1,Residual Moran k=4,0.02,346000
+ST_HER2_A1,Residual Moran k=10,0.02,346000
+ST_HER2_A1,Residual Moran k=20,0.02,346000
+ST_HER2_A1,Hotspot k=6,0.33,346000
+ST_HER2_A1,Hotspot k=10,0.33,346000
+ST_HER2_A1,Hotspot normal model,0.38,346000
+ST_HER2_F1,HVG (non-spatial),0.03,691000
+ST_HER2_F1,Moran log,0.03,691000
+ST_HER2_F1,Geary log,0.08,691000
+ST_HER2_F1,Moran raw counts,0.03,691000
+ST_HER2_F1,Residual Moran,0.04,691000
+ST_HER2_F1,Refit Moran,11.65,691000
+ST_HER2_F1,SPARK-X,0.02,691000
+ST_HER2_F1,SPARK-X + depth covariate,0.03,691000
+ST_HER2_F1,SPARK-X lognorm,0.02,691000
+ST_HER2_F1,Hotspot,0.28,691000
+ST_HER2_F1,SpatialDE,11.59,691000
+ST_HER2_F1,Spanve,0.26,691000
+ST_HER2_F1,SpaGFT,0.67,691000
+ST_HER2_F1,BinSpect,0.13,691000
+ST_HER2_F1,Moran log k=4,0.02,691000
+ST_HER2_F1,Moran log k=10,0.03,691000
+ST_HER2_F1,Moran log k=20,0.03,691000
+ST_HER2_F1,Residual Moran k=4,0.03,691000
+ST_HER2_F1,Residual Moran k=10,0.03,691000
+ST_HER2_F1,Residual Moran k=20,0.03,691000
+ST_HER2_F1,Hotspot k=6,0.25,691000
+ST_HER2_F1,Hotspot k=10,0.26,691000
+ST_HER2_F1,Hotspot normal model,0.35,691000
+ST_BCL_layer3,HVG (non-spatial),0.03,264000
+ST_BCL_layer3,Moran log,0.01,264000
+ST_BCL_layer3,Geary log,0.02,264000
+ST_BCL_layer3,Moran raw counts,0.01,264000
+ST_BCL_layer3,Residual Moran,0.01,264000
+ST_BCL_layer3,Refit Moran,4.03,264000
+ST_BCL_layer3,SPARK-X,0.01,264000
+ST_BCL_layer3,SPARK-X + depth covariate,0.01,264000
+ST_BCL_layer3,SPARK-X lognorm,0.01,264000
+ST_BCL_layer3,Hotspot,0.11,264000
+ST_BCL_layer3,SpatialDE,9.57,264000
+ST_BCL_layer3,Spanve,0.25,264000
+ST_BCL_layer3,SpaGFT,0.64,264000
+ST_BCL_layer3,BinSpect,0.1,264000
+ST_HER2_B2,HVG (non-spatial),0.03,270000
+ST_HER2_B2,Moran log,0.01,270000
+ST_HER2_B2,Geary log,0.03,270000
+ST_HER2_B2,Moran raw counts,0.01,270000
+ST_HER2_B2,Residual Moran,0.01,270000
+ST_HER2_B2,Refit Moran,3.61,270000
+ST_HER2_B2,SPARK-X,0.01,270000
+ST_HER2_B2,SPARK-X + depth covariate,0.01,270000
+ST_HER2_B2,SPARK-X lognorm,0.01,270000
+ST_HER2_B2,Hotspot,0.14,270000
+ST_HER2_B2,SpatialDE,8.65,270000
+ST_HER2_B2,Spanve,0.31,270000
+ST_HER2_B2,SpaGFT,0.57,270000
+ST_HER2_B2,BinSpect,0.1,270000
+ST_HER2_G1,HVG (non-spatial),0.03,441000
+ST_HER2_G1,Moran log,0.02,441000
+ST_HER2_G1,Geary log,0.05,441000
+ST_HER2_G1,Moran raw counts,0.02,441000
+ST_HER2_G1,Residual Moran,0.02,441000
+ST_HER2_G1,Refit Moran,6.64,441000
+ST_HER2_G1,SPARK-X,0.01,441000
+ST_HER2_G1,SPARK-X + depth covariate,0.01,441000
+ST_HER2_G1,SPARK-X lognorm,0.01,441000
+ST_HER2_G1,Hotspot,0.25,441000
+ST_HER2_G1,SpatialDE,9.24,441000
+ST_HER2_G1,Spanve,0.29,441000
+ST_HER2_G1,SpaGFT,0.58,441000
+ST_HER2_G1,BinSpect,0.11,441000
+ST_HER2_G1,Moran log k=4,0.02,441000
+ST_HER2_G1,Moran log k=10,0.02,441000
+ST_HER2_G1,Moran log k=20,0.02,441000
+ST_HER2_G1,Residual Moran k=4,0.02,441000
+ST_HER2_G1,Residual Moran k=10,0.02,441000
+ST_HER2_G1,Residual Moran k=20,0.02,441000
+ST_HER2_G1,Hotspot k=6,0.07,441000
+ST_HER2_G1,Hotspot k=10,0.07,441000
+ST_HER2_G1,Hotspot normal model,0.25,441000
+ST_HER2_C1,HVG (non-spatial),0.03,176000
+ST_HER2_C1,Moran log,0.01,176000
+ST_HER2_C1,Geary log,0.02,176000
+ST_HER2_C1,Moran raw counts,0.01,176000
+ST_HER2_C1,Residual Moran,0.01,176000
+ST_HER2_C1,Refit Moran,2.85,176000
+ST_HER2_C1,SPARK-X,0.01,176000
+ST_HER2_C1,SPARK-X + depth covariate,0.01,176000
+ST_HER2_C1,SPARK-X lognorm,0.01,176000
+ST_HER2_C1,Hotspot,0.24,176000
+ST_HER2_C1,SpatialDE,7.78,176000
+ST_HER2_C1,Spanve,0.36,176000
+ST_HER2_C1,SpaGFT,0.59,176000
+ST_HER2_C1,BinSpect,0.1,176000
+ST_HER2_C1,Moran log k=4,0.01,176000
+ST_HER2_C1,Moran log k=10,0.01,176000
+ST_HER2_C1,Moran log k=20,0.01,176000
+ST_HER2_C1,Residual Moran k=4,0.01,176000
+ST_HER2_C1,Residual Moran k=10,0.01,176000
+ST_HER2_C1,Residual Moran k=20,0.01,176000
+ST_HER2_C1,Hotspot k=6,0.22,176000
+ST_HER2_C1,Hotspot k=10,0.31,176000
+ST_HER2_C1,Hotspot normal model,0.26,176000
+ST_BCL_layer4,HVG (non-spatial),0.03,262000
+ST_BCL_layer4,Moran log,0.01,262000
+ST_BCL_layer4,Geary log,0.03,262000
+ST_BCL_layer4,Moran raw counts,0.01,262000
+ST_BCL_layer4,Residual Moran,0.01,262000
+ST_BCL_layer4,Refit Moran,3.88,262000
+ST_BCL_layer4,SPARK-X,0.01,262000
+ST_BCL_layer4,SPARK-X + depth covariate,0.01,262000
+ST_BCL_layer4,SPARK-X lognorm,0.01,262000
+ST_BCL_layer4,Hotspot,0.25,262000
+ST_BCL_layer4,SpatialDE,9.31,262000
+ST_BCL_layer4,Spanve,0.29,262000
+ST_BCL_layer4,SpaGFT,0.59,262000
+ST_BCL_layer4,BinSpect,0.1,262000
+ST_HER2_E2,HVG (non-spatial),0.03,572000
+ST_HER2_E2,Moran log,0.02,572000
+ST_HER2_E2,Geary log,0.06,572000
+ST_HER2_E2,Moran raw counts,0.02,572000
+ST_HER2_E2,Residual Moran,0.02,572000
+ST_HER2_E2,Refit Moran,8.85,572000
+ST_HER2_E2,SPARK-X,0.02,572000
+ST_HER2_E2,SPARK-X + depth covariate,0.02,572000
+ST_HER2_E2,SPARK-X lognorm,0.02,572000
+ST_HER2_E2,Hotspot,0.41,572000
+ST_HER2_E2,SpatialDE,11.88,572000
+ST_HER2_E2,Spanve,0.3,572000
+ST_HER2_E2,SpaGFT,0.69,572000
+ST_HER2_E2,BinSpect,0.12,572000
+ST_MOB_rep12,HVG (non-spatial),0.03,282000
+ST_MOB_rep12,Moran log,0.03,282000
+ST_MOB_rep12,Geary log,0.03,282000
+ST_MOB_rep12,Moran raw counts,0.01,282000
+ST_MOB_rep12,Residual Moran,0.01,282000
+ST_MOB_rep12,Refit Moran,4.62,282000
+ST_MOB_rep12,SPARK-X,0.01,282000
+ST_MOB_rep12,SPARK-X + depth covariate,0.01,282000
+ST_MOB_rep12,SPARK-X lognorm,0.01,282000
+ST_MOB_rep12,Hotspot,2.14,282000
+ST_MOB_rep12,SpatialDE,9.86,282000
+ST_MOB_rep12,Spanve,0.4,282000
+ST_MOB_rep12,SpaGFT,0.89,282000
+ST_MOB_rep12,BinSpect,0.1,282000
+ST_HER2_G2,HVG (non-spatial),0.03,467000
+ST_HER2_G2,Moran log,0.02,467000
+ST_HER2_G2,Geary log,0.05,467000
+ST_HER2_G2,Moran raw counts,0.02,467000
+ST_HER2_G2,Residual Moran,0.02,467000
+ST_HER2_G2,Refit Moran,7.29,467000
+ST_HER2_G2,SPARK-X,0.01,467000
+ST_HER2_G2,SPARK-X + depth covariate,0.02,467000
+ST_HER2_G2,SPARK-X lognorm,0.02,467000
+ST_HER2_G2,Hotspot,0.23,467000
+ST_HER2_G2,SpatialDE,10.19,467000
+ST_HER2_G2,Spanve,0.24,467000
+ST_HER2_G2,SpaGFT,0.57,467000
+ST_HER2_G2,BinSpect,0.11,467000
+Visium_mouse_coronal,HVG (non-spatial),0.05,2702000
+Visium_mouse_coronal,Moran log,0.09,2702000
+Visium_mouse_coronal,Geary log,0.45,2702000
+Visium_mouse_coronal,Moran raw counts,0.11,2702000
+Visium_mouse_coronal,Residual Moran,0.13,2702000
+Visium_mouse_coronal,Refit Moran,49.9,2702000
+Visium_mouse_coronal,SPARK-X,0.06,2702000
+Visium_mouse_coronal,SPARK-X + depth covariate,0.07,2702000
+Visium_mouse_coronal,SPARK-X lognorm,0.06,2702000
+Visium_mouse_coronal,Hotspot,0.66,2702000
+ST_HER2_C2,HVG (non-spatial),0.03,187000
+ST_HER2_C2,Moran log,0.01,187000
+ST_HER2_C2,Geary log,0.02,187000
+ST_HER2_C2,Moran raw counts,0.01,187000
+ST_HER2_C2,Residual Moran,0.01,187000
+ST_HER2_C2,Refit Moran,2.93,187000
+ST_HER2_C2,SPARK-X,0.01,187000
+ST_HER2_C2,SPARK-X + depth covariate,0.01,187000
+ST_HER2_C2,SPARK-X lognorm,0.01,187000
+ST_HER2_C2,Hotspot,0.22,187000
+ST_HER2_C2,SpatialDE,7.9,187000
+ST_HER2_C2,Spanve,0.36,187000
+ST_HER2_C2,SpaGFT,0.58,187000
+ST_HER2_C2,BinSpect,0.09,187000
+ST_BCL_layer1,HVG (non-spatial),0.03,254000
+ST_BCL_layer1,Moran log,0.01,254000
+ST_BCL_layer1,Geary log,0.03,254000
+ST_BCL_layer1,Moran raw counts,0.01,254000
+ST_BCL_layer1,Residual Moran,0.01,254000
+ST_BCL_layer1,Refit Moran,3.91,254000
+ST_BCL_layer1,SPARK-X,0.01,254000
+ST_BCL_layer1,SPARK-X + depth covariate,0.01,254000
+ST_BCL_layer1,SPARK-X lognorm,0.01,254000
+ST_BCL_layer1,Hotspot,0.3,254000
+ST_BCL_layer1,SpatialDE,8.99,254000
+ST_BCL_layer1,Spanve,0.27,254000
+ST_BCL_layer1,SpaGFT,0.6,254000
+ST_BCL_layer1,BinSpect,0.12,254000
+ST_HER2_E1,HVG (non-spatial),0.03,587000
+ST_HER2_E1,Moran log,0.02,587000
+ST_HER2_E1,Geary log,0.07,587000
+ST_HER2_E1,Moran raw counts,0.02,587000
+ST_HER2_E1,Residual Moran,0.03,587000
+ST_HER2_E1,Refit Moran,8.83,587000
+ST_HER2_E1,SPARK-X,0.01,587000
+ST_HER2_E1,SPARK-X + depth covariate,0.01,587000
+ST_HER2_E1,SPARK-X lognorm,0.01,587000
+ST_HER2_E1,Hotspot,0.21,587000
+ST_HER2_E1,SpatialDE,11.39,587000
+ST_HER2_E1,Spanve,0.26,587000
+ST_HER2_E1,SpaGFT,0.65,587000
+ST_HER2_E1,BinSpect,0.12,587000
+ST_HER2_E1,Moran log k=4,0.03,587000
+ST_HER2_E1,Moran log k=10,0.02,587000
+ST_HER2_E1,Moran log k=20,0.02,587000
+ST_HER2_E1,Residual Moran k=4,0.03,587000
+ST_HER2_E1,Residual Moran k=10,0.03,587000
+ST_HER2_E1,Residual Moran k=20,0.03,587000
+ST_HER2_E1,Hotspot k=6,0.25,587000
+ST_HER2_E1,Hotspot k=10,0.25,587000
+ST_HER2_E1,Hotspot normal model,0.44,587000
+ST_MOB_rep11,HVG (non-spatial),0.04,262000
+ST_MOB_rep11,Moran log,0.02,262000
+ST_MOB_rep11,Geary log,0.05,262000
+ST_MOB_rep11,Moran raw counts,0.01,262000
+ST_MOB_rep11,Residual Moran,0.02,262000
+ST_MOB_rep11,Refit Moran,4.72,262000
+ST_MOB_rep11,SPARK-X,0.01,262000
+ST_MOB_rep11,SPARK-X + depth covariate,0.01,262000
+ST_MOB_rep11,SPARK-X lognorm,0.01,262000
+ST_MOB_rep11,Hotspot,0.11,262000
+ST_MOB_rep11,SpatialDE,9.35,262000
+ST_MOB_rep11,Spanve,0.51,262000
+ST_MOB_rep11,SpaGFT,0.6,262000
+ST_MOB_rep11,BinSpect,0.1,262000
+ST_MOB_rep11,Moran log k=4,0.01,262000
+ST_MOB_rep11,Moran log k=10,0.01,262000
+ST_MOB_rep11,Moran log k=20,0.01,262000
+ST_MOB_rep11,Residual Moran k=4,0.01,262000
+ST_MOB_rep11,Residual Moran k=10,0.01,262000
+ST_MOB_rep11,Residual Moran k=20,0.01,262000
+ST_MOB_rep11,Hotspot k=6,0.33,262000
+ST_MOB_rep11,Hotspot k=10,0.43,262000
+ST_MOB_rep11,Hotspot normal model,0.27,262000
+ST_HER2_D2,HVG (non-spatial),0.03,303000
+ST_HER2_D2,Moran log,0.01,303000
+ST_HER2_D2,Geary log,0.03,303000
+ST_HER2_D2,Moran raw counts,0.01,303000
+ST_HER2_D2,Residual Moran,0.01,303000
+ST_HER2_D2,Refit Moran,4.87,303000
+ST_HER2_D2,SPARK-X,0.01,303000
+ST_HER2_D2,SPARK-X + depth covariate,0.01,303000
+ST_HER2_D2,SPARK-X lognorm,0.01,303000
+ST_HER2_D2,Hotspot,0.25,303000
+ST_HER2_D2,SpatialDE,9.24,303000
+ST_HER2_D2,Spanve,0.29,303000
+ST_HER2_D2,SpaGFT,0.73,303000
+ST_HER2_D2,BinSpect,0.1,303000
+ST_SCC_P2_2,HVG (non-spatial),0.03,646000
+ST_SCC_P2_2,Moran log,0.02,646000
+ST_SCC_P2_2,Geary log,0.08,646000
+ST_SCC_P2_2,Moran raw counts,0.03,646000
+ST_SCC_P2_2,Residual Moran,0.03,646000
+ST_SCC_P2_2,Refit Moran,11.06,646000
+ST_SCC_P2_2,SPARK-X,0.02,646000
+ST_SCC_P2_2,SPARK-X + depth covariate,0.02,646000
+ST_SCC_P2_2,SPARK-X lognorm,0.02,646000
+ST_SCC_P2_2,Hotspot,0.38,646000
+ST_SCC_P2_2,SpatialDE,9.33,646000
+ST_SCC_P2_2,Spanve,1.05,646000
+ST_SCC_P2_2,SpaGFT,0.56,646000
+ST_SCC_P2_2,BinSpect,0.11,646000
+ST_HER2_A2,HVG (non-spatial),0.03,325000
+ST_HER2_A2,Moran log,0.01,325000
+ST_HER2_A2,Geary log,0.04,325000
+ST_HER2_A2,Moran raw counts,0.01,325000
+ST_HER2_A2,Residual Moran,0.02,325000
+ST_HER2_A2,Refit Moran,5.43,325000
+ST_HER2_A2,SPARK-X,0.01,325000
+ST_HER2_A2,SPARK-X + depth covariate,0.01,325000
+ST_HER2_A2,SPARK-X lognorm,0.01,325000
+ST_HER2_A2,Hotspot,0.25,325000
+ST_HER2_A2,SpatialDE,9.93,325000
+ST_HER2_A2,Spanve,0.29,325000
+ST_HER2_A2,SpaGFT,0.61,325000
+ST_HER2_A2,BinSpect,0.13,325000
+ST_HER2_H1,HVG (non-spatial),0.03,613000
+ST_HER2_H1,Moran log,0.02,613000
+ST_HER2_H1,Geary log,0.07,613000
+ST_HER2_H1,Moran raw counts,0.02,613000
+ST_HER2_H1,Residual Moran,0.03,613000
+ST_HER2_H1,Refit Moran,9.13,613000
+ST_HER2_H1,SPARK-X,0.02,613000
+ST_HER2_H1,SPARK-X + depth covariate,0.02,613000
+ST_HER2_H1,SPARK-X lognorm,0.02,613000
+ST_HER2_H1,Hotspot,0.21,613000
+ST_HER2_H1,SpatialDE,10.91,613000
+ST_HER2_H1,Spanve,0.25,613000
+ST_HER2_H1,SpaGFT,0.63,613000
+ST_HER2_H1,BinSpect,0.14,613000
+ST_HER2_H1,Moran log k=4,0.02,613000
+ST_HER2_H1,Moran log k=10,0.02,613000
+ST_HER2_H1,Moran log k=20,0.02,613000
+ST_HER2_H1,Residual Moran k=4,0.03,613000
+ST_HER2_H1,Residual Moran k=10,0.03,613000
+ST_HER2_H1,Residual Moran k=20,0.03,613000
+ST_HER2_H1,Hotspot k=6,0.25,613000
+ST_HER2_H1,Hotspot k=10,0.25,613000
+ST_HER2_H1,Hotspot normal model,0.33,613000
+osmFISH_SScortex,Moran log k=4,0.01,165000
+osmFISH_SScortex,Moran log k=10,0.02,165000
+osmFISH_SScortex,Moran log k=20,0.02,165000
+osmFISH_SScortex,Residual Moran k=4,0.01,165000
+osmFISH_SScortex,Residual Moran k=10,0.02,165000
+osmFISH_SScortex,Residual Moran k=20,0.02,165000
+osmFISH_SScortex,Hotspot k=6,0.45,165000
+osmFISH_SScortex,Hotspot k=10,0.46,165000
+osmFISH_SScortex,Hotspot normal model,0.45,165000
+osmFISH_SScortex,HVG (non-spatial),0.0,165000
+osmFISH_SScortex,Moran log,0.01,165000
+osmFISH_SScortex,Geary log,0.03,165000
+osmFISH_SScortex,Moran raw counts,0.01,165000
+osmFISH_SScortex,Residual Moran,0.02,165000
+osmFISH_SScortex,Refit Moran,3.54,165000
+osmFISH_SScortex,SPARK-X,0.01,165000
+osmFISH_SScortex,SPARK-X + depth covariate,0.01,165000
+osmFISH_SScortex,SPARK-X lognorm,0.01,165000
+osmFISH_SScortex,Hotspot,0.11,165000
+osmFISH_SScortex,Spanve,0.26,165000
+osmFISH_SScortex,SpaGFT,1.6,165000
+osmFISH_SScortex,BinSpect,0.02,165000
+ST_HER2_B1,HVG (non-spatial),0.03,295000
+ST_HER2_B1,Moran log,0.01,295000
+ST_HER2_B1,Geary log,0.03,295000
+ST_HER2_B1,Moran raw counts,0.01,295000
+ST_HER2_B1,Residual Moran,0.01,295000
+ST_HER2_B1,Refit Moran,4.1,295000
+ST_HER2_B1,SPARK-X,0.01,295000
+ST_HER2_B1,SPARK-X + depth covariate,0.01,295000
+ST_HER2_B1,SPARK-X lognorm,0.01,295000
+ST_HER2_B1,Hotspot,0.15,295000
+ST_HER2_B1,SpatialDE,8.96,295000
+ST_HER2_B1,Spanve,0.3,295000
+ST_HER2_B1,SpaGFT,0.48,295000
+ST_HER2_B1,BinSpect,0.1,295000
+ST_HER2_B1,Moran log k=4,0.01,295000
+ST_HER2_B1,Moran log k=10,0.01,295000
+ST_HER2_B1,Moran log k=20,0.01,295000
+ST_HER2_B1,Residual Moran k=4,0.01,295000
+ST_HER2_B1,Residual Moran k=10,0.01,295000
+ST_HER2_B1,Residual Moran k=20,0.02,295000
+ST_HER2_B1,Hotspot k=6,0.35,295000
+ST_HER2_B1,Hotspot k=10,0.34,295000
+ST_HER2_B1,Hotspot normal model,0.29,295000
+SlideSeq_cerebellum_purkinje,HVG (non-spatial),0.01,168653
+SlideSeq_cerebellum_purkinje,Moran log,0.01,168653
+SlideSeq_cerebellum_purkinje,Geary log,0.02,168653
+SlideSeq_cerebellum_purkinje,Moran raw counts,0.01,168653
+SlideSeq_cerebellum_purkinje,Residual Moran,0.01,168653
+SlideSeq_cerebellum_purkinje,Refit Moran,2.14,168653
+SlideSeq_cerebellum_purkinje,SPARK-X,0.01,168653
+SlideSeq_cerebellum_purkinje,SPARK-X + depth covariate,0.01,168653
+SlideSeq_cerebellum_purkinje,SPARK-X lognorm,0.01,168653
+SlideSeq_cerebellum_purkinje,Hotspot,0.31,168653
+SlideSeq_cerebellum_purkinje,SpatialDE,3.38,168653
+SlideSeq_cerebellum_purkinje,Spanve,0.05,168653
+SlideSeq_cerebellum_purkinje,SpaGFT,0.29,168653
+SlideSeq_cerebellum_purkinje,BinSpect,0.03,168653
+SlideSeq_cerebellum_purkinje,Moran log k=4,0.01,168653
+SlideSeq_cerebellum_purkinje,Moran log k=10,0.01,168653
+SlideSeq_cerebellum_purkinje,Moran log k=20,0.01,168653
+SlideSeq_cerebellum_purkinje,Residual Moran k=4,0.01,168653
+SlideSeq_cerebellum_purkinje,Residual Moran k=10,0.01,168653
+SlideSeq_cerebellum_purkinje,Residual Moran k=20,0.01,168653
+SlideSeq_cerebellum_purkinje,Hotspot k=6,0.21,168653
+SlideSeq_cerebellum_purkinje,Hotspot k=10,0.36,168653
+SlideSeq_cerebellum_purkinje,Hotspot normal model,0.38,168653
+seqFISHplus_cortex_fov5,HVG (non-spatial),0.03,281000
+seqFISHplus_cortex_fov5,Moran log,0.01,281000
+seqFISHplus_cortex_fov5,Geary log,0.03,281000
+seqFISHplus_cortex_fov5,Moran raw counts,0.01,281000
+seqFISHplus_cortex_fov5,Residual Moran,0.01,281000
+seqFISHplus_cortex_fov5,Refit Moran,4.22,281000
+seqFISHplus_cortex_fov5,SPARK-X,0.01,281000
+seqFISHplus_cortex_fov5,SPARK-X + depth covariate,0.01,281000
+seqFISHplus_cortex_fov5,SPARK-X lognorm,0.01,281000
+seqFISHplus_cortex_fov5,Hotspot,0.1,281000
+seqFISHplus_cortex_fov5,SpatialDE,8.51,281000
+seqFISHplus_cortex_fov5,Spanve,0.18,281000
+seqFISHplus_cortex_fov5,SpaGFT,0.61,281000
+seqFISHplus_cortex_fov5,BinSpect,0.1,281000
+seqFISHplus_cortex_fov5,Moran log k=4,0.01,281000
+seqFISHplus_cortex_fov5,Moran log k=10,0.01,281000
+seqFISHplus_cortex_fov5,Moran log k=20,0.01,281000
+seqFISHplus_cortex_fov5,Residual Moran k=4,0.01,281000
+seqFISHplus_cortex_fov5,Residual Moran k=10,0.01,281000
+seqFISHplus_cortex_fov5,Residual Moran k=20,0.01,281000
+seqFISHplus_cortex_fov5,Hotspot k=6,0.22,281000
+seqFISHplus_cortex_fov5,Hotspot k=10,0.23,281000
+seqFISHplus_cortex_fov5,Hotspot normal model,0.27,281000
+ST_BCL_layer2,HVG (non-spatial),0.03,251000
+ST_BCL_layer2,Moran log,0.01,251000
+ST_BCL_layer2,Geary log,0.03,251000
+ST_BCL_layer2,Moran raw counts,0.01,251000
+ST_BCL_layer2,Residual Moran,0.01,251000
+ST_BCL_layer2,Refit Moran,3.88,251000
+ST_BCL_layer2,SPARK-X,0.01,251000
+ST_BCL_layer2,SPARK-X + depth covariate,0.01,251000
+ST_BCL_layer2,SPARK-X lognorm,0.01,251000
+ST_BCL_layer2,Hotspot,0.25,251000
+ST_BCL_layer2,SpatialDE,10.03,251000
+ST_BCL_layer2,Spanve,0.27,251000
+ST_BCL_layer2,SpaGFT,0.57,251000
+ST_BCL_layer2,BinSpect,0.12,251000
+ST_BCL_layer2,Moran log k=4,0.01,251000
+ST_BCL_layer2,Moran log k=10,0.01,251000
+ST_BCL_layer2,Moran log k=20,0.01,251000
+ST_BCL_layer2,Residual Moran k=4,0.01,251000
+ST_BCL_layer2,Residual Moran k=10,0.01,251000
+ST_BCL_layer2,Residual Moran k=20,0.01,251000
+ST_BCL_layer2,Hotspot k=6,0.23,251000
+ST_BCL_layer2,Hotspot k=10,0.34,251000
+ST_BCL_layer2,Hotspot normal model,0.27,251000
+ST_SCC_P2_1,HVG (non-spatial),0.03,666000
+ST_SCC_P2_1,Moran log,0.02,666000
+ST_SCC_P2_1,Geary log,0.07,666000
+ST_SCC_P2_1,Moran raw counts,0.02,666000
+ST_SCC_P2_1,Residual Moran,0.03,666000
+ST_SCC_P2_1,Refit Moran,15.65,666000
+ST_SCC_P2_1,SPARK-X,0.03,666000
+ST_SCC_P2_1,SPARK-X + depth covariate,0.03,666000
+ST_SCC_P2_1,SPARK-X lognorm,0.03,666000
+ST_SCC_P2_1,Hotspot,0.53,666000
+ST_SCC_P2_1,SpatialDE,17.95,666000
+ST_SCC_P2_1,Spanve,0.87,666000
+ST_SCC_P2_1,SpaGFT,0.67,666000
+ST_SCC_P2_1,BinSpect,0.13,666000
+ST_SCC_P2_1,Moran log k=4,0.02,666000
+ST_SCC_P2_1,Moran log k=10,0.03,666000
+ST_SCC_P2_1,Moran log k=20,0.03,666000
+ST_SCC_P2_1,Residual Moran k=4,0.03,666000
+ST_SCC_P2_1,Residual Moran k=10,0.03,666000
+ST_SCC_P2_1,Residual Moran k=20,0.03,666000
+ST_SCC_P2_1,Hotspot k=6,0.25,666000
+ST_SCC_P2_1,Hotspot k=10,0.36,666000
+ST_SCC_P2_1,Hotspot normal model,0.43,666000
