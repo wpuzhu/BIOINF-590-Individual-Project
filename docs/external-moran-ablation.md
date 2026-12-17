@@ -1,5 +1,7 @@
 # Experiment B on external public simulations
 
+> [Steps 5–6 audit and six new tissue sections](../spatial_benchmark/audit/README.md). Archived constant-exposure results kept log Moran library-adjusted. The updated runner applies the selected exposure to both methods; corrected external results are pending.
+
 ## Original Experiment B
 
 The original experiment used the repository's synthetic count generator. Eight seeds (9100–9107) crossed full or quarter depth, standard or stressed geometry, and mixed or all-null truth, giving 64 scenarios. Each used a 20 × 20 grid before masking and 240 genes. The mixed panels contained 200 null genes and ten genes for each of four spatial patterns: gradients, curved layers, focal patterns and small focal patterns. The stressed arm included an irregular mask, a depth step, and a dispersion shift by location. All methods received the simulator's exposure. The same seed was reused for its associated conditions, so 64 scenarios does not imply 64 independent replicates. [Original design and results](confirmatory-benchmark.md)

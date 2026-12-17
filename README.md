@@ -1,5 +1,7 @@
 # BIOINF 590 | Which spatial genes should we follow up?
 
+> [Steps 5–6 audit and six new tissue sections](spatial_benchmark/audit/README.md). Archived constant-exposure results kept log Moran library-adjusted. The updated runner applies the selected exposure to both methods; corrected external results are pending.
+
 **Can we recover spatial expression patterns missed by a strong detector without promoting sequencing-depth effects or displacing better candidates?** This repository studies section-wide spatially variable genes (SVGs). A high score prioritizes a gene for inspection; it does not locate a biomarker or establish clinical relevance.
 
 [Read the research walkthrough](docs/study.md) · [Reproduce results](spatial_benchmark/README.md) · [Score a new section](docs/pipeline.md) · [Literature](docs/literature.md)

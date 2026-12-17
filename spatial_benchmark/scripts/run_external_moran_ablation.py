@@ -1,5 +1,6 @@
 """Run the Experiment B factorial on Li et al.'s published scDesign3 inputs."""
 import argparse
+import sys
 import hashlib
 import json
 from pathlib import Path
@@ -10,6 +11,7 @@ import pandas as pd
 from scipy import sparse
 from sklearn.metrics import average_precision_score
 
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from run_refit_hotspot import matched_scores
 from stbench.methods import bh, knn_weights, morans_i
 
@@ -65,7 +67,7 @@ def main():
                 if args.exposure == "constant":
                     e = np.full(len(spots), e.mean())
                 observed, probs = ({}, {}) if args.log_moran_only else matched_scores(sample, e, xy, seed, 199)
-                log = np.log1p(1e4 * sample / (exposure[spots, None] * depth))
+                log = np.log1p(1e4 * sample / e[:, None])
                 observed["Log Moran"], probs["Log Moran"] = morans_i(log, knn_weights(xy))
                 truth = labels[cols] > 0
                 info = dict(dataset=name.removesuffix(".h5ad"), depth=depth, all_null=all_null,
@@ -86,7 +88,7 @@ def main():
     pd.DataFrame(ranks).to_csv(args.out / "ranking.csv", index=False)
     (args.out / "design.json").write_text(json.dumps(dict(
         source="https://zenodo.org/records/18193366",
-        input_files=provenance, draws=199, bh_level=.10, positive_strengths=LEVELS,
+        log_offset="same as residual", input_files=provenance, draws=199, bh_level=.10, positive_strengths=LEVELS,
         exposure=("full synthetic count-layer totals scaled with depth"
                   if args.exposure == "library" else "constant mean synthetic library size"),
         panel="zero spatial variance copy and one positive copy per template; zero copies only for all-null",
