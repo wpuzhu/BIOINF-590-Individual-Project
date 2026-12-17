@@ -2,6 +2,7 @@
 \usepackage[letterpaper,margin=.9in]{geometry}
 \usepackage{graphicx,booktabs,amsmath,xcolor}
 \definecolor{sea}{HTML}{08656A}
+\usepackage[numbers,sort&compress]{natbib}
 \usepackage[colorlinks=true,allcolors=sea]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
@@ -149,7 +150,7 @@ At 5\%, no pairing improved net recovery. At 10\%, Scan added one marker to Mora
 \subsection{Cortex and olfactory bulb show the limits of the reserve}
 Across six human dorsolateral prefrontal cortex sections \cite{may}, SpatialDE recovered the most markers at 20 genes (51 of 66). At 50 genes, multiscale Scan added one occurrence each to Hotspot, Moran, adjusted SPARK-X, and nnSVG. For Hotspot this required two replacements. None of those four baselines gained at 20.
 
-In two mouse olfactory bulb sections \cite{prost}, no pairing improved net recovery at any cutoff. Hotspot and Moran already recovered all 18 occurrences at 5\%. At 1\%, both had room to improve, yet even the Fourier scores, which individually found eight occurrences, added no net markers. Strong individual performance alone does not predict a useful addition.
+In two mouse olfactory bulb sections \cite{stahl}, no pairing improved net recovery at any cutoff. Hotspot and Moran already recovered all 18 occurrences at 5\%. At 1\%, both had room to improve, yet even the Fourier scores, which individually found eight occurrences, added no net markers. Strong individual performance alone does not predict a useful addition.
 
 \clearpage
 \section{Interpretation and limitations}
@@ -179,7 +180,7 @@ The matched experiment used SPARK 1.1.1, SpatialDE 1.1.3, and nnSVG 1.10.0. Larg
 \begin{tabular}{@{}p{.23\linewidth}p{.69\linewidth}@{}}
 \toprule
 Method & Input, ranking statistic and likely sensitivity\\\midrule
-Residual Moran / Geary & Unit-length Pearson residuals; adjacent products or negative squared differences on six directed nearest neighbors. Local continuity.\\
+Residual Moran / Geary \cite{moran,geary} & Unit-length Pearson residuals; adjacent products or negative squared differences on six directed nearest neighbors. Local continuity.\\
 Hotspot \cite{hot} & Counts and exposure, DANB model, unweighted six-neighbor graph. Rank by autocorrelation $Z$.\\
 SPARK-X \cite{sx} & Raw counts with multiple coordinate kernels; rank by negative log combined $p$. Also fit with intercept and scaled exposure. Different conditioning targets.\\
 SpatialDE \cite{de} & NaiveDE variance stabilization and log-depth regression; rank by fitted spatial versus null log-likelihood difference.\\
@@ -235,7 +236,7 @@ Poisson-lognormal & Uniform & .879 & .918 & .039 [.028, .049]\\
 Intervals resample paired seeds 5,000 times. The difference under lognormal noise grew largely because log-Moran declined. This is a test of multiplicative exposure, not proof that library normalization always removes only technical variation.
 
 \paragraph{Pooling tests with different null hypotheses.}
-In a separate 12-seed Poisson pilot with eight positives among 40 genes, Cauchy combination \cite{acat} of depth-adjusted local and trend tests gave AP .958 and mean false discovery proportion .096 at nominal BH 10\%. Adding an unadjusted local test gave AP .942 and mean FDP .798. Here FDP counts selected rate-null genes divided by the number selected, or zero if no calls. We focus on ranks below. A fixed list carries no automatic error guarantee.
+In a separate 12-seed Poisson pilot with eight positives among 40 genes, Cauchy combination \cite{acat} of depth-adjusted local and trend tests gave AP .958 and mean false discovery proportion .096 at nominal BH 10\% \cite{bh}. Adding an unadjusted local test gave AP .942 and mean FDP .798. Here FDP counts selected rate-null genes divided by the number selected, or zero if no calls. We focus on ranks below. A fixed list carries no automatic error guarantee.
 \subsection{Generation of the six matched panels}
 In the six-pattern extension we generated 500 uniform locations on a unit square per seed. Exposure was proportional to $\exp[2(x_i-.5)+\epsilon_i]$ with independent Gaussian noise of standard deviation .25 and mean exposure one. Eight rates drawn uniformly from .4 to 3 and eight NB sizes from 2 to 15 were reused across classes, including nulls. We permuted gene order. Each of 48 positives among 256 genes had
 \[
@@ -244,7 +245,7 @@ In the six-pattern extension we generated 500 uniform locations on a unit square
 \]
 These constraints align expected totals and relative signal variance. They do not equate detection difficulty: a narrow peak and a broad gradient distribute that variance differently. A smooth depth map favors a correctly specified offset; axis waves favor an axis dictionary. We therefore distinguish random-direction and axis waves and test coordinate changes with the same counts.
 \subsection{Sensitivity to public simulation methods}
-\textbf{Independent templates.} The archived scDesign3 pilot used four public simulations from Li et al.\ \cite{li}: breast Visium, hippocampus Slide-seqV2, colon Xenium and cortex MERFISH. The layouts and expression templates come from tissue. The counts and truth labels are synthetic. A gene labeled null by the generator need not have a constant rate relative to a spatially varying sum of synthetic genes. The archived constant-depth comparison lacks a matched correction; it cannot settle which normalization is preferable. Realistic anatomy helps but does not resolve this mismatch.
+\textbf{Independent templates.} The archived scDesign3 \cite{scdesign3} pilot used four public simulations from Li et al.\ \cite{li}: breast Visium, hippocampus Slide-seqV2, colon Xenium and cortex MERFISH. The layouts and expression templates come from tissue. The counts and truth labels are synthetic. A gene labeled null by the generator need not have a constant rate relative to a spatially varying sum of synthetic genes. The archived constant-depth comparison lacks a matched correction; it cannot settle which normalization is preferable. Realistic anatomy helps but does not resolve this mismatch.
 
 \textbf{Different resampling mechanism.} We also ran two routines from SRTsim 0.99.7 \cite{srt} on the six synthetic panels: NB marginal fitting with zero inflation disabled and same-location rank resampling. For nine scores we then used observed totals. Against inherited labels, AP was .740 for both Hotspot and Moran (rounded), .704 for Geary and .447 for axis Fourier. Trend still recovered all gradients; Scan recovered 83.3\% of patches.
 The SRTsim comparison changes both counts and exposure estimates while preserving much of the template ordering. Inherited labels need not satisfy the new rate null.
@@ -368,7 +369,7 @@ These intervals describe variation across simulated panels for a fixed compariso
 \section{Individual rankings and specialist effects in tissue}\label{tissue}
 \textbf{Cortex.} Six DLPFC sections \cite{may}, 500 positions per section and 11 reference genes plus 245 background genes. The panel is enriched by construction. We evaluated the top 20 and 50 genes. Seven baseline configurations crossed with six specialists give 42 comparisons at each budget.
 
-\textbf{Mouse olfactory bulb and HER2-positive breast.} Two bulb sections \cite{prost} and four breast sections \cite{her}. We used the full set detected at 5\% or more of positions per section, and top 1\%, 5\%, and 10\% cutoffs rounded down to whole genes. There were 18 eligible bulb and 37 breast marker occurrences. Each budget tests three neighborhood baselines times six specialists. Dashes denote models not run at this scale, never a zero or omission based on performance.
+\textbf{Mouse olfactory bulb and HER2-positive breast.} Two bulb sections \cite{stahl}, with reference markers from PROST \cite{prost} and four breast sections \cite{her}. We used the full set detected at 5\% or more of positions per section, and top 1\%, 5\%, and 10\% cutoffs rounded down to whole genes. There were 18 eligible bulb and 37 breast marker occurrences. Each budget tests three neighborhood baselines times six specialists. Dashes denote models not run at this scale, never a zero or omission based on performance.
 \begin{center}
 \small
 \begin{tabular}{@{}lrrrrrrrr@{}}
@@ -391,30 +392,14 @@ nnSVG & 49 & 58 & -- & -- & -- & -- & -- & -- \\
 \bottomrule
 \end{tabular}
 \end{center}
-\begin{center}\includegraphics[width=.82\linewidth]{tissue.pdf}\end{center}
+\begin{center}\includegraphics[width=.76\linewidth]{tissue.pdf}\end{center}
 
 Each cell is the net change from the row baseline. Blue adds reference occurrences, red loses them. Axis and Dir. denote the two Fourier scores. The repository contains every cutoff, including all zero cells and per-section replacement counts.
 For $d$ substitutions, the expected net gain from uniform draws among eligible genes outside the original list ($P$) is $d|P\cap G|/|P|-L$, holding the number of displaced markers $L$ fixed. For Hotspot at 1\% in breast tissue, this expectation was +.016. It is a descriptive comparison, not a significance test.
 
 \clearpage
-\begin{thebibliography}{99}
-\setlength{\itemsep}{4pt}
-\bibitem{li} Li et al. Systematic benchmarking of computational methods to identify spatially variable genes. \textit{Genome Biology (2025)}. \doi{10.1186/s13059-025-03731-2}. \sch{Systematic+benchmarking+of+computational+methods+to+identify+spatially+variable+genes}
-\bibitem{castl} Yu et al. Castl: robust identification of spatially variable genes in spatial transcriptomics via an ensemble-based framework. \textit{Briefings in Bioinformatics (2026)}. \doi{10.1093/bib/bbag074}. \sch{Castl+robust+identification+of+spatially+variable+genes+in+spatial+transcriptomics+via+an+ensemble-based+framework}
-\bibitem{zhao} Zhao et al. Modeling zero inflation is not necessary for spatial transcriptomics. \textit{Genome Biology (2022)}. \doi{10.1186/s13059-022-02684-0}. \sch{Modeling+zero+inflation+is+not+necessary+for+spatial+transcriptomics}
-\bibitem{deseq} Love, Huber and Anders. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. \textit{Genome Biology (2014)}. \doi{10.1186/s13059-014-0550-8}. \sch{Moderated+estimation+of+fold+change+and+dispersion+for+RNA-seq+data+with+DESeq2}
-\bibitem{sct} Hafemeister and Satija. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. \textit{Genome Biology (2019)}. \doi{10.1186/s13059-019-1874-1}. \sch{Normalization+and+variance+stabilization+of+single-cell+RNA-seq+data+using+regularized+negative+binomial+regression}
-\bibitem{spanorm} Salim et al. SpaNorm: spatially-aware normalization for spatial transcriptomics data. \textit{Genome Biology (2025)}. \doi{10.1186/s13059-025-03565-y}. \sch{SpaNorm+spatially-aware+normalization+for+spatial+transcriptomics+data}
-\bibitem{bhuva} Bhuva et al. Library size confounds biology in spatial transcriptomics data. \textit{Genome Biology (2024)}. \doi{10.1186/s13059-024-03241-7}. \sch{Library+size+confounds+biology+in+spatial+transcriptomics+data}
-\bibitem{hot} DeTomaso and Yosef. Hotspot identifies informative gene modules across modalities of single-cell genomics. \textit{Cell Systems (2021)}. \doi{10.1016/j.cels.2021.04.005}. \sch{Hotspot+identifies+informative+gene+modules+across+modalities+of+single-cell+genomics}
-\bibitem{sx} Zhu et al. SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies. \textit{Genome Biology (2021)}. \doi{10.1186/s13059-021-02404-0}. \sch{SPARK-X+non-parametric+modeling+enables+scalable+and+robust+detection+of+spatial+expression+patterns+for+large+spatial+transcriptomic+studies}
-\bibitem{de} Svensson, Teichmann and Stegle. SpatialDE: identification of spatially variable genes. \textit{Nature Methods (2018)}. \doi{10.1038/nmeth.4636}. \sch{SpatialDE+identification+of+spatially+variable+genes}
-\bibitem{nn} Weber et al. nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes. \textit{Nature Communications (2023)}. \doi{10.1038/s41467-023-39748-z}. \sch{nnSVG+for+the+scalable+identification+of+spatially+variable+genes+using+nearest-neighbor+Gaussian+processes}
-\bibitem{acat} Liu and Xie. Cauchy combination test: a powerful test with analytic p-value calculation under arbitrary dependency structures. \textit{JASA (2020)}. \doi{10.1080/01621459.2018.1554485}. \sch{Cauchy+combination+test+a+powerful+test+with+analytic+p-value+calculation+under+arbitrary+dependency+structures}
-\bibitem{srt} Zhu, Shang and Zhou. SRTsim: spatial pattern preserving simulations for spatially resolved transcriptomics. \textit{Genome Biology (2023)}. \doi{10.1186/s13059-023-02879-z}. \sch{SRTsim+spatial+pattern+preserving+simulations+for+spatially+resolved+transcriptomics}
-\bibitem{may} Maynard et al. Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. \textit{Nature Neuroscience (2021)}. \doi{10.1038/s41593-020-00787-0}. \sch{Transcriptome-scale+spatial+gene+expression+in+the+human+dorsolateral+prefrontal+cortex}
-\bibitem{prost} Liang et al. PROST: quantitative identification of spatially variable genes and domain detection in spatial transcriptomics. \textit{Nature Communications (2024)}. \doi{10.1038/s41467-024-44835-w}. \sch{PROST+quantitative+identification+of+spatially+variable+genes+and+domain+detection+in+spatial+transcriptomics}
-\bibitem{her} Andersson et al. Spatial deconvolution of HER2-positive breast cancer delineates tumor-associated cell type interactions. \textit{Nature Communications (2021)}. \doi{10.1038/s41467-021-26271-2}. \sch{Spatial+deconvolution+of+HER2-positive+breast+cancer+delineates+tumor-associated+cell+type+interactions}
-\end{thebibliography}
+\footnotesize
+\setlength{\bibsep}{3pt}
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
 \end{document}
-

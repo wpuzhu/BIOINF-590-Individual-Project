@@ -13,7 +13,7 @@
 
 ## Reproduction
 
-Use a clean working directory. Follow [original study](../specialists/README.md) to generate exact/ and brain/ (including work folders and marker files); run [tissue fetch](../audit/fetch.py) in the working directory. Copy all scripts here including safe.py and report.tex there. Python 3.12, NumPy, pandas, SciPy, scikit-learn, matplotlib, anndata, hotspotsc 1.1.3, SpatialDE 1.1.3 and NaiveDE. SpatialDE requires scipy.misc.derivative (use SciPy 1.14.1 and compatible NumPy); gp.py restores removed array aliases for q-value calculation. R 4.4.3 from the [explicit lock](../environments/r_official_linux64.explicit.txt) with GenomeInfoDbData 1.2.13, SPARK 1.1.1 as in [setup](../environments/README_r_official.md), **use the locked nnSVG 1.10.0** and BRISC 1.0.6. Serial nnSVG skips forced garbage collection before timing each individual fit; the statistic is unchanged. Obtain the [CRAN mirror of SRTsim](https://github.com/cran/SRTsim) version 0.99.7.
+Use a clean working directory. Follow [original study](../specialists/README.md) to generate exact/ and brain/ (including work folders and marker files); run [tissue fetch](../audit/fetch.py) in the working directory. Copy all scripts here including safe.py and report.tex plus refs.bib there. Python 3.12, NumPy, pandas, SciPy, scikit-learn, matplotlib, anndata, hotspotsc 1.1.3, SpatialDE 1.1.3 and NaiveDE. SpatialDE requires scipy.misc.derivative (use SciPy 1.14.1 and compatible NumPy); gp.py restores removed array aliases for q-value calculation. R 4.4.3 from the [explicit lock](../environments/r_official_linux64.explicit.txt) with GenomeInfoDbData 1.2.13, SPARK 1.1.1 as in [setup](../environments/README_r_official.md), **use the locked nnSVG 1.10.0** and BRISC 1.0.6. Serial nnSVG skips forced garbage collection before timing each individual fit; the statistic is unchanged. Obtain the [CRAN mirror of SRTsim](https://github.com/cran/SRTsim) version 0.99.7.
 
 ```bash
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMBA_NUM_THREADS=1
@@ -27,6 +27,8 @@ python ranking.py
 python analyse.py
 python markers.py
 python tables.py
+pdflatex report.tex
+bibtex report
 pdflatex report.tex
 pdflatex report.tex
 ```
