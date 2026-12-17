@@ -1,0 +1,332 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.9in]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor}
+\definecolor{sea}{HTML}{08656A}
+\usepackage[colorlinks=true,allcolors=sea]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\sch}[1]{\href{https://scholar.google.com/scholar?q=#1}{Scholar}}
+\title{When should a spatial gene detector give up a slot?\\[4pt]\large Generalists, pattern specialists and the cost of changing a fixed shortlist}
+\author{BIOINF 590 Individual Project}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We evaluated ensembles by asking which true signals enter a fixed list and which are displaced. Pattern-specific recovery varied substantially across detectors, yet only five of 132 weight settings selected a pair over a single method under our development rule. In a previous directional reserve experiment, 30 simulated panels containing waves gained 11 true hits in total, whereas 30 panels without waves lost three. On measured breast tissue, a directional reserve increased top-1\% marker recovery from 5 to 7 of 37 occurrences for Hotspot. Two other baselines gained the same two occurrences. The gain disappeared at broader cutoffs. These results support inspecting specialist nominations separately and measuring their incremental contribution at a prespecified budget.
+\end{abstract}
+\section{The decision and the evidence}
+A laboratory that can follow up $K$ genes cannot expand its list whenever a detector proposes something new. For baseline $B$, replacement list $E$ and reference set $G$, our primary contrast is
+\[
+ \Delta_K=|(E\setminus B)\cap G|-|(B\setminus E)\cap G|,\qquad |B|=|E|=K.
+\]
+We also report how many entries changed. A zero contrast can mean identical lists or many substitutions with no net gain. In simulation $G$ is the known positive set; in measured tissue it contains selected reference markers. Unlisted tissue genes are not thereby false positives.
+
+The study asks whether detectors test compatible targets, which patterns each recovers, and whether specialisation improves a real shortlist. Published SVG benchmarks motivate broad comparisons \cite{li}; Castl motivates testing combinations directly \cite{castl}. We retain the possibility of selecting a single method. Our reserve procedure and its numerical thresholds are exploratory project choices.
+
+\clearpage
+\section{What is a comparable input?}
+\subsection{Count model and competing detectors}
+For spot $i$ and gene $g$ we posit $E(Y_{ig}\mid s_i,z_i)=\mu_{ig}=s_i\lambda_g(z_i)$ and $\mathrm{Var}(Y_{ig}\mid s_i,z_i)=\mu_{ig}+\phi_g\mu_{ig}^2$. Here $s_i>0$ measures exposure, $\lambda_g$ is the rate per exposure unit, and $\phi_g$ is excess dispersion (negative-binomial size $1/\phi_g$). The Poisson limit is $\phi_g=0$. Multiplying all exposures by a constant divides rates by the same constant. The rate null is $\lambda_g(z_i)=q_g$ everywhere; it permits spatially varying raw counts.
+
+Zhao et al. found Poisson and negative-binomial models useful across spatial assays \cite{zhao}. DESeq2 provides a precedent for size factors and gene-level dispersion \cite{deseq}. Regularised NB regression motivates residual normalisation \cite{sct}, while SpaNorm allows spatially varying library-size effects \cite{spanorm}. These studies support a working model, not a known offset: tissue composition and RNA content can affect totals \cite{bhuva}. A fixed log-depth coefficient of one and moment-estimated dispersions are assumptions here. They do not reproduce the shrinkage procedures of those packages.
+
+\small
+\begin{tabular}{@{}p{.23\linewidth}p{.69\linewidth}@{}}
+\toprule
+Method & Input, ranking statistic and likely sensitivity\\\midrule
+Residual Moran / Geary & Unit-length Pearson residuals; adjacent products or negative squared differences on six directed nearest neighbours. Local continuity.\\
+Hotspot \cite{hot} & Counts and exposure, DANB model, unweighted six-neighbour graph. Rank by autocorrelation $Z$.\\
+SPARK-X \cite{sx} & Raw counts with multiple coordinate kernels; rank by negative log combined $p$. Also fit with intercept and scaled exposure. Different conditioning targets.\\
+SpatialDE \cite{de} & NaiveDE variance stabilisation and log-depth regression; rank by fitted spatial versus null log-likelihood difference.\\
+nnSVG \cite{nn} & $\log_2(1+Y/(s/\bar s))$, nearest-neighbour Gaussian process, 10 neighbours requested. Rank by likelihood-ratio statistic.\\
+Trend / quadratic & Residual energy on centred coordinates; add $x^2,xy,y^2$ to allow curved variation.\\
+Scan / multiscale & Maximum absolute neighbour sum divided by $\sqrt{k}$; compare $k=10,40$ with $5,10,20,40,80$.\\
+Fourier / directional & Axis projections versus searching 12 directions and 11 frequencies. The directional score also changes residual scaling.\\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\clearpage
+\subsection{Depth is a diagnostic for ensemble compatibility}
+The matched Moran experiment fixes the graph and the centred autocorrelation statistic. The two inputs are log-normalised counts and Pearson residuals,
+\[
+ \hat\mu_{ig}=s_i\frac{\sum_jY_{jg}}{\sum_js_j},\qquad
+ r_{ig}=\frac{Y_{ig}-\hat\mu_{ig}}{\sqrt{\hat\mu_{ig}+\hat\phi_g\hat\mu_{ig}^2}}.
+\]
+Across 36 NB panels (40 positives among 240 genes), mean average precision (AP) was .800 for residuals and .532 for logs using observed totals. With constant exposure the corresponding averages were .277 and .344. This reversal did not hold universally. Stress changes geometry, dispersion and depth together.
+
+To vary the map while preserving its histogram, we permuted the same exposure values across 360 random positions. Each of 32 seeds used 40 sinusoidal signals and 200 nulls. An independent control count had conditional mean $100s_i$. In the Poisson-lognormal arm independent, mean-one rate multipliers had log standard deviation .7. Both methods received the same control counts. AP sums precision weighted by successive increases in recall.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Noise & Depth map & Log & Residual & Difference [95\% interval]\\\midrule
+Poisson & Uniform & .967 & .981 & .014 [.010, .019]\\
+& Permuted & .889 & .971 & .083 [.073, .093]\\
+& Spatial & .567 & .977 & .410 [.385, .435]\\
+Poisson-lognormal & Uniform & .879 & .918 & .039 [.028, .049]\\
+& Permuted & .766 & .862 & .097 [.078, .114]\\
+& Spatial & .508 & .860 & .352 [.333, .373]\\
+\bottomrule
+\end{tabular}
+\end{center}
+Intervals resample paired seeds 5,000 times. The difference under lognormal noise grew largely because log-Moran declined. This is a test of multiplicative exposure, not proof that library normalisation always removes only technical variation.
+
+\paragraph{Why not pool all significance values?}
+In a separate 12-seed Poisson pilot with eight positives among 40 genes, Cauchy combination \cite{acat} of depth-adjusted local and trend tests gave AP .958 and mean false discovery proportion .096 at nominal BH 10\%. Adding an unadjusted local test gave AP .942 and mean FDP .798. Here FDP counts selected rate-null genes divided by the number selected, or zero if no calls. We focus on ranks below. A fixed list carries no automatic error guarantee.
+
+\clearpage
+\section{How much does the generator decide?}
+\subsection{Controls with known truth}
+In the six-pattern extension we generated 500 uniform locations on a unit square per seed. Exposure was proportional to $\exp[2(x_i-.5)+\epsilon_i]$ with independent Gaussian noise of standard deviation .25 and mean exposure one. Eight rates drawn uniformly from .4 to 3 and eight NB sizes from 2 to 15 were reused across classes, including nulls. We permuted gene order. Each of 48 positives among 256 genes had
+\[
+ \mu_{ig}=s_i q_g(1+.24h_{ig}),\qquad
+ \sum_i s_i h_{ig}=0,\quad \sum_i s_i h_{ig}^2=\sum_i s_i .
+\]
+These constraints align expected totals and relative signal variance. They do not equate detection difficulty: a narrow peak and a broad gradient distribute that variance differently. A smooth depth map favours a correctly specified offset; axis waves favour an axis dictionary. We therefore distinguish random-direction and axis waves and test coordinate changes with the same counts.
+
+\subsection{Two public simulation checks}
+\textbf{Independent templates.} The archived scDesign3 pilot used four public simulations from Li et al.\ \cite{li}: breast Visium, hippocampus Slide-seqV2, colon Xenium and cortex MERFISH. The layouts and expression templates come from tissue. The counts and truth labels are synthetic. A gene labelled null by the generator need not have a constant rate relative to a spatially varying sum of synthetic genes. The archived constant-depth comparison lacks a matched correction; it cannot settle which normalisation is preferable. Realistic anatomy helps but does not resolve this mismatch.
+
+\textbf{Different resampling mechanism.} We also ran two routines from SRTsim 0.99.7 \cite{srt} on the six synthetic panels: NB marginal fitting with zero inflation disabled and same-location rank resampling. For nine scores we then used observed totals. Against inherited labels, AP was .740 for both Hotspot and Moran (rounded), .704 for Geary and .447 for axis Fourier. Trend still recovered all gradients; Scan recovered 83.3\% of patches.
+
+This check changes both counts and offsets, retains the original spatial ordering up to ties, and cannot guarantee preservation of the rate null. It assesses sensitivity, not independent replication. A stronger test would fit a generator to separate measured sections, validate its depth, mean--variance and spatial correlation distributions, then inject known effects with matched exposure information.
+
+\clearpage
+\section{What changes when we turn the slide?}
+Axis Fourier was the original stress case because rotating coordinates changes the available sine and cosine directions. Pairwise Euclidean distances, by contrast, stay fixed. A linear trend with both coordinates spans the same space under rotation. Kernel mixtures, finite direction grids and approximate neighbour orderings need empirical checks even if some components are distance-based.
+
+We rotated the first two panels through $11.25^\circ$ and $45^\circ$, preserving counts, depth, gene labels and scale. Each row averages four paired contrasts to the original. Spearman $\rho$ compares all ranks; overlap counts retained top-48 entries; $\Delta$AP is rotated minus original. The two panels use frequencies 2 and 4; frequency 6 is untested here.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Score & $\rho$ & Overlap / 48 & $\Delta$AP\\\midrule
+Fourier & 0.132 & 14.00 & -0.126 \\
+Geary & 1.000 & 48.00 & 0.000 \\
+Hotspot & 1.000 & 48.00 & 0.000 \\
+Moran & 1.000 & 48.00 & 0.000 \\
+Multi-scan & 1.000 & 48.00 & 0.000 \\
+Quadratic & 1.000 & 48.00 & 0.000 \\
+SPARK-X raw & 1.000 & 48.00 & 0.000 \\
+SPARK-X adjusted & 0.482 & 32.25 & -0.025 \\
+Scan & 1.000 & 48.00 & 0.000 \\
+SpatialDE & 1.000 & 48.00 & 0.000 \\
+Trend & 1.000 & 48.00 & 0.000 \\
+Directional & 0.798 & 39.75 & -0.014 \\
+nnSVG & 0.910 & 40.50 & 0.016 \\
+\bottomrule
+\end{tabular}
+\end{center}
+A stable list can be consistently wrong: raw SPARK-X retains its list despite weak recovery of rate signals. The adjusted version changes more. These are observations about particular configurations, not evidence of a software error. Rotation stability is desirable for a section-wide screen unless a direction has a biological interpretation that was fixed before measurement.
+
+\paragraph{Specialist changes.}
+We expanded all three families before testing reserves. Quadratic trend fits curvature; multi-scan tests more neighbourhood sizes; directional Fourier searches angles spaced by $15^\circ$ at frequencies 2 to 7 by half steps. The directional variant also uses normalised $(Y-\hat\mu)/\sqrt{s}$ rather than NB residuals and changes how projections are pooled. An improvement cannot be attributed to angles alone. Larger searches may increase chance maxima; keeping the old and new scores side by side measures the trade-off.
+
+\clearpage
+\section{Should we combine whole rankings?}
+This experiment uses the earlier five-pattern panels, not the six-pattern extension. Each has eight positives per class among 256 genes; $K=40$. We tried all six singles and all 15 unordered pairs on 18 development panels. The 30 test panels were separate from selection, but have now been inspected. The grid is exploratory.
+
+For a gene with percentile scores $p_j$ (larger is stronger), let
+\[
+ F_\alpha=\alpha\max_j p_j+(1-\alpha)\operatorname{mean}_j p_j,\qquad
+ U_w=w\operatorname{mean}_c R_c+(1-w)\min_c R_c,
+\]
+where $R_c$ is top-40 recall for pattern $c$ averaged over panels. Thus $\alpha$ changes which genes enter; $w$ changes how we value broad coverage. We adopt the best pair only if it beats the best single by at least .010 on development utility. This margin is a practical choice, not a significance test.
+
+\includegraphics[width=\linewidth]{weights.pdf}
+
+We crossed 11 values of $\alpha$ from 0 to 1 by .1 with the same values of $w$ plus .75. Hotspot was selected 108 times, Moran 19, Moran+Geary three, and Moran+Trend twice. The settings reuse the same data; these are not 132 independent trials. A zero test difference often reflects choosing the single itself.
+
+At $\alpha=.4,w=.75$, Moran+Geary cleared the margin by just .000069 and gained .01042 on test. At $.4,.9$ it lost .00008. At $1,1$, Moran+Trend gained .02250, but this objective ignores the worst pattern. Choosing that setting after inspecting test results would overstate performance.
+
+\clearpage
+\subsection{Every candidate at the original weights}
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Candidate & Development $U_{.75}$ & Test $U_{.75}$\\\midrule
+Moran+Geary & 0.648 & 0.649 \\
+Hotspot & 0.641 & 0.637 \\
+Geary+Hotspot & 0.639 & 0.645 \\
+Moran & 0.637 & 0.649 \\
+Moran+Hotspot & 0.633 & 0.647 \\
+Geary & 0.631 & 0.628 \\
+Moran+Scan & 0.592 & 0.609 \\
+Geary+Scan & 0.592 & 0.602 \\
+Scan+Hotspot & 0.591 & 0.610 \\
+Geary+Trend & 0.575 & 0.568 \\
+Moran+Trend & 0.567 & 0.566 \\
+Trend+Hotspot & 0.557 & 0.564 \\
+Moran+Fourier & 0.532 & 0.539 \\
+Geary+Fourier & 0.531 & 0.542 \\
+Fourier+Hotspot & 0.520 & 0.536 \\
+Trend+Scan & 0.515 & 0.512 \\
+Scan & 0.492 & 0.496 \\
+Fourier+Scan & 0.465 & 0.477 \\
+Trend+Fourier & 0.458 & 0.468 \\
+Trend & 0.416 & 0.419 \\
+Fourier & 0.308 & 0.323 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $\alpha=.7,w=.75$, Moran+Geary achieved .647917 on development versus Hotspot's .640625. The .007292 advantage was below .010, so the rule retained Hotspot. The earlier shortlist of rows was not the complete search. The package methods were outside this historical selection experiment; they enter the matched pattern and reserve comparisons below.
+
+\paragraph{Why test another construction?}
+A whole-list combination can move many genes to recover a few missed signals. In the earlier test, averaging all six percentile ranks yielded 26.43 hits per 40 versus 27.33 for Hotspot and 27.63 for Moran. A limited reserve instead asks how many additional positives a specialist supplies when most baseline entries are protected.
+
+\clearpage
+\section{Which specialists earn their places?}
+\subsection{A fixed rule for every pairing}
+For a baseline ranking $B$, allow nominations from its top half. Take the top $r=\operatorname{round}(K/8)$ eligible genes according to the specialist (ties at half round to even). Fill the remaining positions in baseline order, skipping duplicates. A nominated gene already in the core uses a reservation but changes no membership. We never remove strong genes before fitting a detector.
+
+For example, with $K=48$ the specialist can nominate six genes. If four are already in the original list, only two genes change. If one entrant and one displaced gene are positives, net gain is zero. We also calculate a random benchmark. For $d$ replacements, eligible non-core set $P$ and $L$ displaced positives, its expected change is $d|P\cap G|/|P|-L$. This keeps the same displaced tail and does not provide a significance test.
+
+\subsection{Earlier directional experiment}
+A previous Hotspot reserve experiment across 30 wave-containing simulations raised total recovery from 822 to 833: 15 positives entered and four left. Across 30 panels without waves it fell from 735 to 732. This motivated testing other specialists and baselines. It does not tell us when an unknown section contains a relevant wave.
+
+\subsection{What qualifies as a generalist?}
+We use average precision to evaluate the whole ordering and report both mean and lowest pattern recall at a fixed budget. A detector with one excellent class and a poor minimum is a specialist even if its mean is competitive. The minimum depends on the classes and can be noisy.
+
+In the broader 36-panel audit at strength .24, axis Fourier recovered 96.9\% of axis waves but only 32.3\% of random-direction waves. Trend recovered 100\% of gradients and Scan 89.2\% of patches. At strength .12, Scan recovered 52.4\% of patches. This audit included only the six original scores. The next table reruns the first six panels at .24 with all comparators; different denominators explain differences between tables.
+
+\clearpage
+\subsection{Matched comparison including SPARK-X, SpatialDE and nnSVG}
+\small\renewcommand{\arraystretch}{1}
+Six panels, two at each of frequencies 2, 4 and 6. Each recall column is a percentage based on 48 positive occurrences of that shape across panels. Wave denotes random direction; Axis denotes an axis wave. The last two columns summarise the six shape columns. AP averages panel-level average precision.
+
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Score & AP & Gradient & Layer & Patch & Ring & Wave & Axis & Mean & Worst\\\midrule
+Hotspot & 0.771 & 68.8 & 77.1 & 68.8 & 72.9 & 56.2 & 70.8 & 69.1 & 56.2 \\
+Moran & 0.770 & 64.6 & 77.1 & 66.7 & 70.8 & 62.5 & 68.8 & 68.4 & 62.5 \\
+Geary & 0.737 & 64.6 & 75.0 & 70.8 & 72.9 & 56.2 & 66.7 & 67.7 & 56.2 \\
+Quadratic & 0.693 & 97.9 & 91.7 & 70.8 & 64.6 & 6.2 & 29.2 & 60.1 & 6.2 \\
+nnSVG & 0.646 & 60.4 & 58.3 & 62.5 & 62.5 & 60.4 & 41.7 & 57.6 & 41.7 \\
+SpatialDE & 0.654 & 72.9 & 68.8 & 62.5 & 43.8 & 50.0 & 39.6 & 56.2 & 39.6 \\
+SPARK-X adjusted & 0.638 & 72.9 & 64.6 & 68.8 & 54.2 & 20.8 & 56.2 & 56.2 & 20.8 \\
+Scan & 0.611 & 79.2 & 60.4 & 83.3 & 64.6 & 14.6 & 27.1 & 54.9 & 14.6 \\
+Trend & 0.627 & 100.0 & 93.8 & 45.8 & 52.1 & 16.7 & 16.7 & 54.2 & 16.7 \\
+Multi-scan & 0.590 & 72.9 & 62.5 & 81.2 & 60.4 & 27.1 & 18.8 & 53.8 & 18.8 \\
+Directional & 0.518 & 10.4 & 16.7 & 27.1 & 39.6 & 75.0 & 95.8 & 44.1 & 10.4 \\
+Fourier & 0.450 & 35.4 & 29.2 & 25.0 & 22.9 & 20.8 & 95.8 & 38.2 & 20.8 \\
+SPARK-X raw & 0.217 & 29.2 & 27.1 & 10.4 & 6.2 & 8.3 & 10.4 & 15.3 & 6.2 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+Hotspot had the highest mean recall; Moran had the highest minimum. Their AP difference is too small to establish superiority. Geary was close on average. nnSVG was competitive on random-direction waves but recovered fewer axis waves. Adjusted SPARK-X and SpatialDE had similar means and different weakest classes. Raw SPARK-X targets unadjusted counts, so its low rate recovery does not imply poor performance for its own target.
+
+Quadratic trend raised patch recall from 45.8 to 70.8\% but lost some gradients. Multi-scan did not improve patch recall. Directional Fourier improved random-direction waves from 20.8 to 75.0\% while recovering few gradients.
+
+\paragraph{Net additional positives across six panels (288 available).}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Base & Hits & Linear & Quad. & Scan & Multi & Axis & Dir.\\\midrule
+Hotspot &199&4&4&0&$-1$&1&3\\
+Moran &197&3&2&2&$-1$&1&2\\
+Geary &195&4&3&2&1&4&3\\
+nnSVG &166&3&3&5&4&12&9\\
+SpatialDE &162&2&2&0&5&10&9\\
+SPARK-X adjusted &162&3&3&2&3&5&7\\
+SPARK-X raw &44&13&14&22&20&10&20\\
+\bottomrule
+\end{tabular}
+\end{center}
+The largest improvement need not give the strongest final list. Axis Fourier adds 12 hits to nnSVG, but 178 remains below 199 for Hotspot alone. For Moran, Scan gained two and displaced no positives; directional Fourier gained six but displaced four. Net changes alone conceal that difference.
+
+\normalsize
+
+\clearpage
+\normalsize\renewcommand{\arraystretch}{1.13}
+\section{Primary check: specialist nominations in measured tissue}
+\subsection{The same reserve, three different opportunity sets}
+We count marker--section occurrences, not unique genes or independent patients. Each section uses its own ranking. We do not pool raw scores across tissues.
+
+\textbf{Cortex.} Six DLPFC sections \cite{may}, 500 positions per section and 11 reference genes plus 245 background genes. The panel is enriched by construction. We report top 20 and 50. Seven baseline configurations crossed with six specialists give 42 comparisons at each budget.
+
+\textbf{Mouse olfactory bulb and HER2-positive breast.} Two bulb sections \cite{prost} and four breast sections \cite{her}. We used the full set detected at 5\% or more of positions per section, and floor-rounded top 1, 5 and 10\% budgets. There were 18 eligible bulb and 37 breast marker occurrences. Each budget tests three neighbourhood baselines times six specialists. Dashes denote models not run at this scale, never a zero or omission based on performance.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Cortex /66}&\multicolumn{3}{c}{Bulb /18}&\multicolumn{3}{c}{Breast /37}\\
+Score &20&50&1\%&5\%&10\%&1\%&5\%&10\%\\\midrule
+Fourier & 31 & 37 & 8 & 13 & 15 & 2 & 5 & 8 \\
+Geary & 48 & 56 & 6 & 17 & 18 & 4 & 13 & 19 \\
+Hotspot & 46 & 58 & 6 & 18 & 18 & 5 & 15 & 22 \\
+Moran & 48 & 58 & 7 & 18 & 18 & 3 & 14 & 20 \\
+Multi-scan & 31 & 52 & 2 & 4 & 4 & 2 & 7 & 12 \\
+Quadratic & 43 & 56 & 4 & 5 & 7 & 3 & 7 & 15 \\
+SPARK-X raw & 38 & 50 & -- & -- & -- & -- & -- & -- \\
+SPARK-X adjusted & 46 & 58 & -- & -- & -- & -- & -- & -- \\
+Scan & 34 & 55 & 3 & 5 & 8 & 1 & 8 & 16 \\
+SpatialDE & 51 & 56 & -- & -- & -- & -- & -- & -- \\
+Trend & 41 & 48 & 1 & 2 & 3 & 2 & 10 & 15 \\
+Directional & 39 & 49 & 8 & 16 & 18 & 5 & 12 & 12 \\
+nnSVG & 49 & 58 & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+SpatialDE recovered the most cortical markers at 20 (51), while four methods tied at 58 for 50. Directional and axis Fourier each recovered eight bulb occurrences at 1\%, above any neighbourhood baseline. This is not enough to predict reserve gains: the top-half filter and the number of nominations determine which of those markers can actually enter.
+
+\clearpage
+\subsection{Do specialists add markers or just change the list?}
+\includegraphics[width=\linewidth]{tissue.pdf}
+
+Each cell is the net change from the row baseline. Blue adds reference occurrences, red loses them. Axis and Dir. denote the two Fourier scores. The repository contains every cutoff, including all zero cells and per-section replacement counts.
+
+\textbf{Breast.} At 1\%, directional nominations increased Hotspot from 5 to 7, Moran from 3 to 5 and Geary from 4 to 6. Each gained COL1A1 in A1 and KRT18 in B1. These are the same two events, not six independent confirmations. Hotspot made 11 replacements with two gains and no labelled losses; uniform eligible substitution with the same displaced genes would average +.016. This comparison was selected from many; it does not establish periodic biology. At 5\% no pairing improved recovery. At 10\%, Moran+Scan gained one, Moran+axis lost one, and Geary+directional lost one.
+
+\textbf{Cortex.} Multi-scan added one marker at 50 to Hotspot, Moran, adjusted SPARK-X and nnSVG. For Hotspot only two substitutions were needed. At 20 there was no net improvement over these four methods or SpatialDE.
+
+\textbf{Bulb.} No pairing improved net recovery at any cutoff. At 5\% Hotspot and Moran already reached 18 of 18. At 1\% there was room to improve, so saturation cannot explain all zero results.
+
+\clearpage
+\section{What we can defend}
+The most consistent evidence is that the choice of baseline, pattern and budget determines the value of a specialist. We would start with a broad ranking, retain a separate table of specialist nominations and show exactly what would be displaced. The present results do not justify automatically substituting those genes on every section.
+
+\paragraph{Sources of uncertainty.}
+The same class dictionary informed both simulations and specialist design. The matched extension has only six panels. Two classes are periodic, giving waves extra influence. Reported differences are descriptive and the small test set has been examined repeatedly. No selection-adjusted confidence claim follows from the grid. Marker panels are incomplete and may favour abundant or familiar genes. A reference gain does not prove spatial specificity; a displaced unlabelled gene may be biologically important. In particular, the two breast additions could reflect cell composition or tissue boundaries. The enriched cortex panel cannot estimate genome-wide precision.
+
+\paragraph{Next validation.}
+Freeze the shortlist size, candidate pool, reserve fraction and primary contrast before opening new donors. Use donor-level paired gains and losses, include a random reserve and compare to the strongest baseline alone. Separate angle search from residual scaling and frequency range in a factorial check. Compare raw and adjusted scores under corresponding raw and rate labels. Validate the depth proxy with independent measurements when available.
+
+\paragraph{Future only.}
+Adaptive specialist activation would require a diagnostic learned outside the evaluation donors and a locked decision rule. The earlier Step 10, domain discovery and local biomarker validation, answers a different question about where a gene is enriched. Neither is part of the present section-wide detector evaluation.
+
+\paragraph{Reproducibility.}
+\href{https://github.com/wpuzhu/BIOINF-590-Individual-Project/tree/main/spatial_benchmark/extension}{Project code, per-section results, parameter sweeps and tables}. The matched extension uses SPARK 1.1.1, SpatialDE 1.1.3 and nnSVG 1.10.0. Results from older software or different panels have not been spliced into the matched comparison.
+\clearpage
+\small
+\begin{thebibliography}{99}
+\bibitem{li} Li et al. Systematic benchmarking of computational methods to identify spatially variable genes. Genome Biology (2025). \doi{10.1186/s13059-025-03731-2}.
+\bibitem{castl} Yu et al. Castl. Briefings in Bioinformatics (2026). \doi{10.1093/bib/bbag074}.
+\bibitem{zhao} Zhao et al. Modeling zero inflation is not necessary for spatial transcriptomics. Genome Biology (2022). \doi{10.1186/s13059-022-02684-0}. \sch{Zhao+Modeling+zero+inflation+spatial+transcriptomics}
+\bibitem{deseq} Love, Huber and Anders. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biology (2014). \doi{10.1186/s13059-014-0550-8}. \sch{Love+Huber+Anders+DESeq2}
+\bibitem{sct} Hafemeister and Satija. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biology (2019). \doi{10.1186/s13059-019-1874-1}. \sch{Hafemeister+Satija+negative+binomial+regression}
+\bibitem{spanorm} Salim et al. SpaNorm. Genome Biology (2025). \doi{10.1186/s13059-025-03565-y}. \sch{Salim+SpaNorm+spatial}
+\bibitem{bhuva} Bhuva et al. Library size confounds biology in spatial transcriptomics data. Genome Biology (2024). \doi{10.1186/s13059-024-03241-7}. \sch{Bhuva+library+size+spatial}
+\bibitem{hot} DeTomaso and Yosef. Hotspot identifies informative gene modules across modalities of single-cell genomics. Cell Systems (2021). \doi{10.1016/j.cels.2021.04.005}.
+\bibitem{sx} Zhu et al. SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies. Genome Biology (2021). \doi{10.1186/s13059-021-02404-0}.
+\bibitem{de} Svensson, Teichmann and Stegle. SpatialDE: identification of spatially variable genes. Nature Methods (2018). \doi{10.1038/nmeth.4636}.
+\bibitem{nn} Weber et al. nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes. Nature Communications (2023). \doi{10.1038/s41467-023-39748-z}.
+\bibitem{acat} Liu and Xie. Cauchy combination test: a powerful test with analytic p-value calculation under arbitrary dependency structures. JASA (2020). \doi{10.1080/01621459.2018.1554485}.
+\bibitem{srt} Zhu, Shang and Zhou. SRTsim: spatial pattern preserving simulations for spatially resolved transcriptomics. Genome Biology (2023). \doi{10.1186/s13059-023-02879-z}.
+\bibitem{may} Maynard et al. Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. Nature Neuroscience (2021). \doi{10.1038/s41593-020-00787-0}.
+\bibitem{prost} Liang et al. PROST. Nature Communications (2024). \doi{10.1038/s41467-024-44835-w}.
+\bibitem{her} Andersson et al. Spatial deconvolution of HER2-positive breast cancer delineates tumor-associated cell type interactions. Nature Communications (2021). \doi{10.1038/s41467-021-26271-2}.
+\end{thebibliography}
+\end{document}

@@ -1,8 +1,19 @@
-# BIOINF 590 | When do spatial gene rankings change?
+# BIOINF 590 | When should a specialist change a spatial gene shortlist?
 
-We study how sequencing depth and pattern geometry affect which genes enter a follow-up list, then check those rankings against tissue markers and regional annotations.
+We measure which spatially variable genes a specialist adds and which ones it displaces at a fixed follow-up budget. The study concerns whole sections. Adaptive activation and domain-specific localisation are future work.
 
-**Start here:** [Five rounds of evidence](docs/study.md) · [Code and replication](spatial_benchmark/README.md) · [Original controlled experiments](spatial_benchmark/audit/README.md)
+**Start here:** [Report](spatial_benchmark/extension/report.pdf) · [Overleaf project](spatial_benchmark/extension/overleaf.zip) · [Code and data guide](spatial_benchmark/extension/README.md)
+
+| Question | Observation | Results |
+|---|---|---|
+| Who covers multiple shapes? | Hotspot led mean recall and Moran led minimum recall on six matched panels with 13 scores. | [Shapes](spatial_benchmark/extension/patterns.csv) |
+| Do rotations matter? | Axis Fourier retained 14/48 vs 39.75 for directional Fourier on average. | [All methods](spatial_benchmark/extension/rotations.csv) |
+| Should we fuse rankings? | Only 5 of 132 weight settings selected a pair under a .010 development margin. | [Weight sweep](spatial_benchmark/extension/weights.svg) |
+| Do reserves help in tissue? | Two shared breast marker additions at 1%, no net gains at 5%. No net gains in bulb. Small cortical changes. | [Tissue](spatial_benchmark/extension/tissue.svg) · [All sections](spatial_benchmark/extension/sections.csv) |
+
+## Earlier controls and provenance
+
+Earlier analyses: [Five rounds of evidence](docs/study.md) · [Code and replication](spatial_benchmark/README.md) · [Original controlled experiments](spatial_benchmark/audit/README.md)
 
 | Question | Main observation | Evidence |
 |---|---|---|
@@ -10,7 +21,6 @@ We study how sequencing depth and pattern geometry affect which genes enter a fo
 | Does the generator predetermine the result? | Under Poisson-lognormal noise the gap with independent depth measurements grew from .097 to .352 when the same depth distribution became spatial. | [Alternative models](spatial_benchmark/audit/independent.csv) |
 | Does the coordinate frame matter? | Rotating identical data 45 degrees cut axis Fourier AP from .674 to .254. | [Rotation check](spatial_benchmark/audit/rotation.csv) |
 | Does a shorter list change the story? | At 1% three neighbourhood scores recovered 6–7 of 18 bulb markers; at 10% all recovered 18. | [Section results](spatial_benchmark/audit/budgets.csv) |
-| Does a marker localise? | EPCAM had higher normalised expression in invasive regions in four sections under two weighting schemes. | [Regional comparisons](spatial_benchmark/audit/regional_contrasts.csv) |
 
 These are exploratory checks. Simulation labels, semi-synthetic controls and tissue annotations answer different questions. The [external pilot](docs/external-moran-ablation.md) lacks a corrected matched constant-exposure comparison.
 
