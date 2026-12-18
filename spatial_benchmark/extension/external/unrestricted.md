@@ -1,4 +1,6 @@
-# Does opening the lower half improve a specialist reserve?
+# Restricted and unrestricted specialist nominations
+
+[Current results](../../overview/README.md) · [Reproduction guide](../../README.md)
 
 [All 18 pairs at one eighth](unrestricted.csv) · [Eight fractions and individual runs](reserve_grid.zip)
 

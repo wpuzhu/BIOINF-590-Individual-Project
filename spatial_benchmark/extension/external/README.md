@@ -1,4 +1,6 @@
-# Specialist shortlists under two simulation designs
+# External simulations: labeled panels and cortex resampling
+
+[Current results](../../overview/README.md) · [Reproduction guide](../../README.md)
 
 [Follow-up: unrestricted versus restricted reserve](unrestricted.md)
 

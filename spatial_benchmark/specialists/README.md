@@ -1,8 +1,10 @@
-# Can a specialist recover what a broad SVG detector misses?
+# Earlier specialist experiments and input preparation
+
+[Current results](../overview/README.md) · [Reproduction guide](../README.md)
 
 [Development](development.csv) · [Test outcomes](evaluation.csv) · [Specialist trial](reserve.csv) · [Previous calibration study](../abcd/README.md)
 
-**Presentation:** start with the depth confounding experiment, establish the biological target, then ask which signals survive a fixed follow-up budget. Separate ranking from p-value calibration. Close with the cost of adding a specialist when its target pattern is absent.
+**Earlier presentation:** start with the depth confounding experiment, establish the biological target, then ask which signals survive a fixed follow-up budget. Separate ranking from p-value calibration. Close with the cost of adding a specialist when its target pattern is absent.
 
 ## 1. Match the methods before comparing them
 

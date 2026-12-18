@@ -1,29 +1,23 @@
-# BIOINF 590 | When should a specialist change a spatial gene shortlist?
+# BIOINF 590 · Specialist methods for spatial gene discovery
 
-[Measured cortex resampled with SRTsim and four scDesign3 comparisons](spatial_benchmark/extension/external/README.md)
+A laboratory can follow up only a fixed number of genes. When a specialist promotes one candidate, another may lose its place. This benchmark tracks both sides of that exchange for whole-section spatially variable gene (SVG) rankings.
 
-We measure which spatially variable genes a specialist adds and which ones it displaces at a fixed follow-up budget. The study concerns whole sections. Adaptive activation and domain-specific localisation are future work.
+**[Results at a glance](spatial_benchmark/overview/README.md)** · [All pair comparisons](spatial_benchmark/overview/pairs.csv) · [Reproduce the study](spatial_benchmark/README.md)
 
-**Start here:** [Report](spatial_benchmark/extension/report.pdf) · [Overleaf project](spatial_benchmark/extension/overleaf.zip) · [Code and data guide](spatial_benchmark/extension/README.md)
+Specialists recovered patterns that broader methods missed in controlled simulations. Those gains depended on the data, the exposure assumption and the number of genes selected. Opening the specialist reserve to the entire ranking did not consistently improve recovery across the two external simulation designs.
 
-| Question | Observation | Results |
+## Read the evidence in order
+
+| Stage | Main comparison | Evidence |
 |---|---|---|
-| Who covers multiple shapes? | Hotspot led mean recall and Moran led minimum recall on six matched panels with 13 scores. | [Shapes](spatial_benchmark/extension/patterns.csv) |
-| Do rotations matter? | Axis Fourier retained 14/48 vs 39.75 for directional Fourier on average. | [All methods](spatial_benchmark/extension/rotations.csv) |
-| Combining full rankings | At α = 0.7, Moran + Geary recovered 27.80 true genes per 40 vs. 27.63 for Moran. A Trend reserve added five positives across 30 panels. | [Recovery](spatial_benchmark/extension/recovery.svg) · [Matched comparisons](spatial_benchmark/extension/strategies.csv) |
-| Do reserves help in tissue? | Two shared breast marker additions at 1%, no net gains at 5%. No net gains in bulb. Small cortical changes. | [Tissue](spatial_benchmark/extension/tissue.svg) · [All sections](spatial_benchmark/extension/sections.csv) |
+| 1. Pattern coverage | 13 scores on six simulated panels; coordinate rotation on two | [Pattern recall](spatial_benchmark/extension/patterns.csv) · [Rotation](spatial_benchmark/extension/rotations.csv) |
+| 2. Shortlist decisions | Full fusion and restricted nominations on the same 30 five-pattern panels | [Gains and losses](spatial_benchmark/extension/strategies.csv) |
+| 3. External simulation | Four labeled scDesign3 panels with two exposures and two depths | [Design and results](spatial_benchmark/extension/external/README.md) |
+| 4. Measured tissue | Cortex, breast and olfactory bulb markers; SRTsim resampling of cortex | [Section results](spatial_benchmark/extension/sections.csv) · [Cortex comparison](spatial_benchmark/extension/external/totals.csv) |
+| 5. Eligibility and budget | 18 pairs, eight reservation fractions, restricted versus unrestricted | [Analysis](spatial_benchmark/extension/external/unrestricted.md) · [Detailed runs](spatial_benchmark/extension/external/reserve_grid.zip) |
 
-## Earlier controls and provenance
+## Report and supporting material
 
-Earlier analyses: [Five rounds of evidence](docs/study.md) · [Code and replication](spatial_benchmark/README.md) · [Original controlled experiments](spatial_benchmark/audit/README.md)
+The [PDF](spatial_benchmark/extension/report.pdf), [LaTeX source](spatial_benchmark/extension/report.tex) and [Overleaf archive](spatial_benchmark/extension/overleaf.zip) predate the measured-cortex SRTsim, expanded scDesign3 and unrestricted reserve analyses. Use the results above for the latest comparisons.
 
-| Question | Main observation | Evidence |
-|---|---|---|
-| Is the depth result consistent? | Residual minus log Moran AP with observed totals: +.194 to +.321 across four settings. | [Paired comparisons](spatial_benchmark/audit/paired.csv) |
-| Does the generator predetermine the result? | Under Poisson-lognormal noise the gap with independent depth measurements grew from .097 to .352 when the same depth distribution became spatial. | [Alternative models](spatial_benchmark/audit/independent.csv) |
-| Does the coordinate frame matter? | Rotating identical data 45 degrees cut axis Fourier AP from .674 to .254. | [Rotation check](spatial_benchmark/audit/rotation.csv) |
-| Does a shorter list change the story? | At 1% three neighbourhood scores recovered 6–7 of 18 bulb markers; at 10% all recovered 18. | [Section results](spatial_benchmark/audit/budgets.csv) |
-
-These are exploratory checks. Simulation labels, semi-synthetic controls and tissue annotations answer different questions. The [external pilot](docs/external-moran-ablation.md) lacks a corrected matched constant-exposure comparison.
-
-[Historical experiments and branch provenance](docs/history.md) · [Data catalog](docs/resources.md) · [Literature](docs/literature.md)
+[Data catalog](docs/resources.md) · [Literature](docs/literature.md) · [Depth and robustness checks](docs/study.md) · [Historical experiments](docs/history.md)

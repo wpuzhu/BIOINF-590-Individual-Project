@@ -1,4 +1,6 @@
-# Five checks on spatial gene rankings
+# Supporting evidence: five checks on spatial gene rankings
+
+[Current results](../spatial_benchmark/overview/README.md) · [Reproduction guide](../spatial_benchmark/README.md)
 
 [Project home](../README.md) · [Replication](../spatial_benchmark/README.md)
 

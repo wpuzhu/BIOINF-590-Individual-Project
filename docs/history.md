@@ -1,12 +1,14 @@
 # Archived research directions
 
+[Current results](../spatial_benchmark/overview/README.md) · [Reproduction guide](../spatial_benchmark/README.md)
+
 Superseded by [the five-round analysis](study.md). Retained for reproducibility only.
 
 # From depth confounding to selective SVG discovery
 
 [Home](../README.md) · [Reproduction index](../spatial_benchmark/README.md)
 
-Use these six steps as the presentation order. Experiment letters in older documents are local to those studies. AP is average precision; FDP is the fraction of selected genes that are false, set to zero for no calls. FDR is expected FDP. Top-k lists spend a fixed budget and carry no FDR guarantee.
+These six steps describe the earlier presentation order. Experiment letters in older documents are local to those studies. AP is average precision; FDP is the fraction of selected genes that are false, set to zero for no calls. FDR is expected FDP. Top-k lists spend a fixed budget and carry no FDR guarantee.
 
 ### 1. Begin with an ambiguity in measured tissue
 
