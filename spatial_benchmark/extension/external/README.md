@@ -1,5 +1,7 @@
 # Specialist shortlists under two simulation designs
 
+[Follow-up: unrestricted versus restricted reserve](unrestricted.md)
+
 [All totals](totals.csv) · [Per-section results, including all draws](runs.zip)
 
 The earlier SRTsim analysis used synthetic patterns. Here we start from measured cortex. The second experiment reanalyzes four published scDesign3 simulations with known labels. We compare the same nine individual scores and 18 generalist–specialist combinations under two ranking rules, without tuning on either dataset.
