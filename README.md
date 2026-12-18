@@ -1,4 +1,6 @@
-# BIOINF 590 · Specialist methods for spatial gene discovery
+# Evaluating the Complementarity of Spatially Variable Gene Detection Methods
+
+BIOINF 590 · [Multi-specialist results: 1+1 through 1+4](spatial_benchmark/extension/multi/README.md)
 
 A laboratory can follow up only a fixed number of genes. When a specialist promotes one candidate, another may lose its place. This benchmark tracks both sides of that exchange for whole-section spatially variable gene (SVG) rankings.
 
@@ -15,9 +17,10 @@ Specialists recovered patterns that broader methods missed in controlled simulat
 | 3. External simulation | Four labeled scDesign3 panels with two exposures and two depths | [Design and results](spatial_benchmark/extension/external/README.md) |
 | 4. Measured tissue | Cortex, breast and olfactory bulb markers; SRTsim resampling of cortex | [Section results](spatial_benchmark/extension/sections.csv) · [Cortex comparison](spatial_benchmark/extension/external/totals.csv) |
 | 5. Eligibility and budget | 18 pairs, eight reservation fractions, restricted versus unrestricted | [Analysis](spatial_benchmark/extension/external/unrestricted.md) · [Detailed runs](spatial_benchmark/extension/external/reserve_grid.zip) |
+| 6. Multiple specialists | Fixed-budget comparison of all specialist subsets of sizes 1–4 | [Summary](spatial_benchmark/extension/multi/summary.csv) · [Controlled-panel selection](spatial_benchmark/extension/multi/transfer_primary.csv) |
 
 ## Report and supporting material
 
-The [PDF](spatial_benchmark/extension/report.pdf), [LaTeX source](spatial_benchmark/extension/report.tex) and [Overleaf archive](spatial_benchmark/extension/overleaf.zip) predate the measured-cortex SRTsim, expanded scDesign3 and unrestricted reserve analyses. Use the results above for the latest comparisons.
+The [PDF](spatial_benchmark/extension/report.pdf), [LaTeX source](spatial_benchmark/extension/report.tex) and [Overleaf archive](spatial_benchmark/extension/overleaf.zip) predate the measured-cortex SRTsim, expanded scDesign3 and unrestricted reserve and multi-specialist analyses. Use the results above for the latest comparisons.
 
 [Data catalog](docs/resources.md) · [Literature](docs/literature.md) · [Depth and robustness checks](docs/study.md) · [Historical experiments](docs/history.md)
