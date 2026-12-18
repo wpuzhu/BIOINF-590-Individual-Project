@@ -1,5 +1,7 @@
 # Which specialists deserve a place on a fixed SVG shortlist?
 
+[Measured cortex resampled with SRTsim and four scDesign3 comparisons](external/README.md)
+
 [Return home](../../README.md) · [Compiled report](report.pdf) · [Overleaf archive](overleaf.zip) · [Tissue plot](tissue.svg) · [Report source](report.tex) · [Recovery plot](recovery.svg)
 
 ## What is actually matched?

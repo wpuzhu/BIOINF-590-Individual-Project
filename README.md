@@ -1,5 +1,7 @@
 # BIOINF 590 | When should a specialist change a spatial gene shortlist?
 
+[Measured cortex resampled with SRTsim and four scDesign3 comparisons](spatial_benchmark/extension/external/README.md)
+
 We measure which spatially variable genes a specialist adds and which ones it displaces at a fixed follow-up budget. The study concerns whole sections. Adaptive activation and domain-specific localisation are future work.
 
 **Start here:** [Report](spatial_benchmark/extension/report.pdf) · [Overleaf project](spatial_benchmark/extension/overleaf.zip) · [Code and data guide](spatial_benchmark/extension/README.md)
